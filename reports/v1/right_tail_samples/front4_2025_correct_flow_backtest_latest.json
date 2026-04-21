@@ -1,0 +1,1590 @@
+{
+  "created_at": "2026-04-20T23:35:27",
+  "mode": "2025_right_tail_found_then_big_cut_then_true_vs_fake_front4_backtest",
+  "important_note": "right_tail_found uses existing candidate-pool topK hindsight evaluation: best topK ticket has front_hits>=4 or high_grade. It is system-candidate-pool-found, not a standalone pre-draw binary detector.",
+  "period": {
+    "phase": "2025_right_tail_found",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "topk_levels": "1,5,20,100,500",
+  "right_tail_found_issue_count": 28,
+  "right_tail_found_issue_ids": [
+    "25005",
+    "25010",
+    "25014",
+    "25015",
+    "25023",
+    "25028",
+    "25035",
+    "25040",
+    "25042",
+    "25043",
+    "25045",
+    "25054",
+    "25055",
+    "25056",
+    "25064",
+    "25066",
+    "25070",
+    "25076",
+    "25083",
+    "25089",
+    "25104",
+    "25118",
+    "25119",
+    "25124",
+    "25129",
+    "25137",
+    "25142",
+    "25143"
+  ],
+  "right_tail_hit_patterns": {
+    "25005": "4+0",
+    "25010": "4+0",
+    "25014": "4+0",
+    "25015": "4+1",
+    "25023": "4+0",
+    "25028": "4+1",
+    "25035": "4+0",
+    "25040": "4+0",
+    "25042": "4+0",
+    "25043": "4+0",
+    "25045": "4+1",
+    "25054": "4+1",
+    "25055": "4+2",
+    "25056": "4+0",
+    "25064": "4+1",
+    "25066": "4+0",
+    "25070": "4+0",
+    "25076": "4+0",
+    "25083": "4+1",
+    "25089": "4+0",
+    "25104": "4+0",
+    "25118": "4+1",
+    "25119": "4+0",
+    "25124": "4+1",
+    "25129": "4+1",
+    "25137": "4+1",
+    "25142": "4+1",
+    "25143": "4+0"
+  },
+  "skeleton_flow": {
+    "skeleton_candidate_id": "clean_release_adjusted",
+    "skeleton_level": 2000,
+    "support_window": 5000,
+    "extension_level": "all",
+    "blocker_rules_source": "E:\\911\\data\\reports\\right_tail_samples\\front4_iterative_blocker_sweeper_latest.json",
+    "blocker_rule_count": 30
+  },
+  "baseline_direct_front4_summary": {
+    "issue_count": 28,
+    "top1": 0,
+    "top10": 0,
+    "top50": 0,
+    "top100": 1,
+    "top500": 2,
+    "top1000": 4,
+    "top2000": 7,
+    "top5000": 12,
+    "median_rank": 6910.0,
+    "avg_rank": 9358.714,
+    "best_rank": 67,
+    "worst_rank": 39317
+  },
+  "after_big_cut_summary": {
+    "issue_count": 28,
+    "top1": 0,
+    "top10": 0,
+    "top50": 0,
+    "top100": 1,
+    "top500": 2,
+    "top1000": 4,
+    "top2000": 7,
+    "top5000": 13,
+    "median_rank": 7077.0,
+    "avg_rank": 8686.393,
+    "best_rank": 67,
+    "worst_rank": 29124
+  },
+  "after_full_flow_summary": {
+    "issue_count": 0,
+    "top1": 0,
+    "top10": 0,
+    "top50": 0,
+    "top100": 0,
+    "top500": 0,
+    "top1000": 0,
+    "top2000": 0,
+    "top5000": 0,
+    "median_rank": null,
+    "avg_rank": null,
+    "best_rank": null,
+    "worst_rank": null
+  },
+  "baseline_buckets": {
+    "top1": 0,
+    "top3": 0,
+    "top5": 0,
+    "top10": 0,
+    "top50": 0,
+    "top100": 1,
+    "top500": 2,
+    "top1000": 4
+  },
+  "after_big_cut_buckets": {
+    "top1": 0,
+    "top3": 0,
+    "top5": 0,
+    "top10": 0,
+    "top50": 0,
+    "top100": 1,
+    "top500": 2,
+    "top1000": 4
+  },
+  "after_full_flow_buckets": {
+    "top1": 0,
+    "top3": 0,
+    "top5": 0,
+    "top10": 0,
+    "top50": 0,
+    "top100": 0,
+    "top500": 0,
+    "top1000": 0
+  },
+  "truth_killed_by_big_cut_count": 0,
+  "truth_killed_by_full_flow_count": 28,
+  "truth_killed_by_full_flow_issue_ids": [
+    "25005",
+    "25010",
+    "25014",
+    "25015",
+    "25023",
+    "25028",
+    "25035",
+    "25040",
+    "25042",
+    "25043",
+    "25045",
+    "25054",
+    "25055",
+    "25056",
+    "25064",
+    "25066",
+    "25070",
+    "25076",
+    "25083",
+    "25089",
+    "25104",
+    "25118",
+    "25119",
+    "25124",
+    "25129",
+    "25137",
+    "25142",
+    "25143"
+  ],
+  "rank_rows": [
+    {
+      "issue_id": "25005",
+      "draw_date": "2025-01-11",
+      "truth_front": [
+        5,
+        6,
+        8,
+        31,
+        32
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "baseline_window",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        5,
+        6,
+        8,
+        16,
+        31
+      ],
+      "near_ticket_back": [
+        3,
+        10
+      ],
+      "baseline_rank": 5237,
+      "baseline_best_true_front4": [
+        5,
+        6,
+        8,
+        32
+      ],
+      "after_big_cut_rank": 4901,
+      "after_big_cut_best_true_front4": [
+        5,
+        6,
+        8,
+        32
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 48078,
+      "big_cut_kept_front_share": 0.148100002,
+      "eligible_skeleton_count_after_big_cut": 35759,
+      "blocker_killed_skeleton_count": 52336,
+      "full_survivor_count": 18,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25010",
+      "draw_date": "2025-01-22",
+      "truth_front": [
+        5,
+        21,
+        28,
+        30,
+        32
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "entity_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        5,
+        6,
+        21,
+        28,
+        32
+      ],
+      "near_ticket_back": [
+        3,
+        10
+      ],
+      "baseline_rank": 27899,
+      "baseline_best_true_front4": [
+        5,
+        21,
+        28,
+        30
+      ],
+      "after_big_cut_rank": 23946,
+      "after_big_cut_best_true_front4": [
+        5,
+        21,
+        28,
+        32
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46025,
+      "big_cut_kept_front_share": 0.141775919,
+      "eligible_skeleton_count_after_big_cut": 35275,
+      "blocker_killed_skeleton_count": 52337,
+      "full_survivor_count": 17,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25014",
+      "draw_date": "2025-02-12",
+      "truth_front": [
+        5,
+        19,
+        22,
+        29,
+        35
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "entity_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        3,
+        5,
+        19,
+        22,
+        35
+      ],
+      "near_ticket_back": [
+        6,
+        9
+      ],
+      "baseline_rank": 14473,
+      "baseline_best_true_front4": [
+        5,
+        19,
+        22,
+        29
+      ],
+      "after_big_cut_rank": 13034,
+      "after_big_cut_best_true_front4": [
+        5,
+        19,
+        22,
+        29
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46331,
+      "big_cut_kept_front_share": 0.142718524,
+      "eligible_skeleton_count_after_big_cut": 35245,
+      "blocker_killed_skeleton_count": 52329,
+      "full_survivor_count": 23,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25015",
+      "draw_date": "2025-02-15",
+      "truth_front": [
+        7,
+        10,
+        24,
+        31,
+        35
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "risk_balanced",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        7,
+        10,
+        19,
+        24,
+        31
+      ],
+      "near_ticket_back": [
+        2,
+        8
+      ],
+      "baseline_rank": 7856,
+      "baseline_best_true_front4": [
+        7,
+        10,
+        24,
+        31
+      ],
+      "after_big_cut_rank": 7281,
+      "after_big_cut_best_true_front4": [
+        7,
+        10,
+        24,
+        31
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46821,
+      "big_cut_kept_front_share": 0.144227926,
+      "eligible_skeleton_count_after_big_cut": 36144,
+      "blocker_killed_skeleton_count": 52284,
+      "full_survivor_count": 49,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25023",
+      "draw_date": "2025-03-05",
+      "truth_front": [
+        10,
+        20,
+        22,
+        24,
+        25
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "entity_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        5,
+        10,
+        20,
+        22,
+        24
+      ],
+      "near_ticket_back": [
+        4,
+        10
+      ],
+      "baseline_rank": 1180,
+      "baseline_best_true_front4": [
+        20,
+        22,
+        24,
+        25
+      ],
+      "after_big_cut_rank": 1177,
+      "after_big_cut_best_true_front4": [
+        20,
+        22,
+        24,
+        25
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 45855,
+      "big_cut_kept_front_share": 0.141252249,
+      "eligible_skeleton_count_after_big_cut": 34905,
+      "blocker_killed_skeleton_count": 52317,
+      "full_survivor_count": 33,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25028",
+      "draw_date": "2025-03-17",
+      "truth_front": [
+        6,
+        8,
+        20,
+        25,
+        29
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "baseline_window",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        6,
+        7,
+        8,
+        20,
+        25
+      ],
+      "near_ticket_back": [
+        3,
+        10
+      ],
+      "baseline_rank": 14881,
+      "baseline_best_true_front4": [
+        6,
+        8,
+        25,
+        29
+      ],
+      "after_big_cut_rank": 13402,
+      "after_big_cut_best_true_front4": [
+        6,
+        8,
+        25,
+        29
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 47794,
+      "big_cut_kept_front_share": 0.147225166,
+      "eligible_skeleton_count_after_big_cut": 35815,
+      "blocker_killed_skeleton_count": 52294,
+      "full_survivor_count": 39,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25035",
+      "draw_date": "2025-04-02",
+      "truth_front": [
+        22,
+        25,
+        28,
+        29,
+        30
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "tail_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        1,
+        22,
+        25,
+        28,
+        29
+      ],
+      "near_ticket_back": [
+        3,
+        10
+      ],
+      "baseline_rank": 39317,
+      "baseline_best_true_front4": [
+        22,
+        25,
+        28,
+        30
+      ],
+      "after_big_cut_rank": 29124,
+      "after_big_cut_best_true_front4": [
+        22,
+        25,
+        28,
+        30
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46392,
+      "big_cut_kept_front_share": 0.142906429,
+      "eligible_skeleton_count_after_big_cut": 35324,
+      "blocker_killed_skeleton_count": 52343,
+      "full_survivor_count": 9,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25040",
+      "draw_date": "2025-04-14",
+      "truth_front": [
+        2,
+        8,
+        16,
+        31,
+        32
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "repeat_safe",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        2,
+        5,
+        8,
+        16,
+        31
+      ],
+      "near_ticket_back": [
+        3,
+        10
+      ],
+      "baseline_rank": 1367,
+      "baseline_best_true_front4": [
+        2,
+        8,
+        31,
+        32
+      ],
+      "after_big_cut_rank": 1275,
+      "after_big_cut_best_true_front4": [
+        2,
+        8,
+        31,
+        32
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 45899,
+      "big_cut_kept_front_share": 0.141387787,
+      "eligible_skeleton_count_after_big_cut": 37106,
+      "blocker_killed_skeleton_count": 52324,
+      "full_survivor_count": 21,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25042",
+      "draw_date": "2025-04-19",
+      "truth_front": [
+        6,
+        8,
+        11,
+        18,
+        20
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "entity_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        6,
+        8,
+        11,
+        18,
+        22
+      ],
+      "near_ticket_back": [
+        3,
+        10
+      ],
+      "baseline_rank": 3522,
+      "baseline_best_true_front4": [
+        6,
+        8,
+        11,
+        20
+      ],
+      "after_big_cut_rank": 3258,
+      "after_big_cut_best_true_front4": [
+        6,
+        8,
+        11,
+        20
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 45014,
+      "big_cut_kept_front_share": 0.138661623,
+      "eligible_skeleton_count_after_big_cut": 34430,
+      "blocker_killed_skeleton_count": 52281,
+      "full_survivor_count": 49,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25043",
+      "draw_date": "2025-04-21",
+      "truth_front": [
+        3,
+        16,
+        20,
+        21,
+        27
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "tail_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        3,
+        6,
+        16,
+        20,
+        21
+      ],
+      "near_ticket_back": [
+        3,
+        10
+      ],
+      "baseline_rank": 6224,
+      "baseline_best_true_front4": [
+        3,
+        16,
+        21,
+        27
+      ],
+      "after_big_cut_rank": 25028,
+      "after_big_cut_best_true_front4": [
+        3,
+        16,
+        20,
+        21
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46119,
+      "big_cut_kept_front_share": 0.142065477,
+      "eligible_skeleton_count_after_big_cut": 34651,
+      "blocker_killed_skeleton_count": 52298,
+      "full_survivor_count": 31,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25045",
+      "draw_date": "2025-04-26",
+      "truth_front": [
+        8,
+        11,
+        21,
+        23,
+        27
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "entity_structure_first",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        3,
+        8,
+        11,
+        21,
+        27
+      ],
+      "near_ticket_back": [
+        3,
+        10
+      ],
+      "baseline_rank": 764,
+      "baseline_best_true_front4": [
+        8,
+        11,
+        23,
+        27
+      ],
+      "after_big_cut_rank": 728,
+      "after_big_cut_best_true_front4": [
+        8,
+        11,
+        23,
+        27
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 44293,
+      "big_cut_kept_front_share": 0.136440647,
+      "eligible_skeleton_count_after_big_cut": 33328,
+      "blocker_killed_skeleton_count": 52315,
+      "full_survivor_count": 23,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25054",
+      "draw_date": "2025-05-17",
+      "truth_front": [
+        3,
+        12,
+        16,
+        21,
+        29
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "risk_balanced",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        3,
+        16,
+        21,
+        25,
+        29
+      ],
+      "near_ticket_back": [
+        2,
+        8
+      ],
+      "baseline_rank": 9582,
+      "baseline_best_true_front4": [
+        3,
+        12,
+        16,
+        21
+      ],
+      "after_big_cut_rank": 8724,
+      "after_big_cut_best_true_front4": [
+        3,
+        12,
+        16,
+        21
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46243,
+      "big_cut_kept_front_share": 0.142447448,
+      "eligible_skeleton_count_after_big_cut": 36352,
+      "blocker_killed_skeleton_count": 52325,
+      "full_survivor_count": 30,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25055",
+      "draw_date": "2025-05-19",
+      "truth_front": [
+        8,
+        10,
+        25,
+        29,
+        30
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_hit_pattern": "4+2",
+      "near_ticket_front": [
+        2,
+        8,
+        10,
+        25,
+        29
+      ],
+      "near_ticket_back": [
+        1,
+        2
+      ],
+      "baseline_rank": 566,
+      "baseline_best_true_front4": [
+        8,
+        10,
+        25,
+        30
+      ],
+      "after_big_cut_rank": 566,
+      "after_big_cut_best_true_front4": [
+        8,
+        10,
+        25,
+        30
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 47018,
+      "big_cut_kept_front_share": 0.144834767,
+      "eligible_skeleton_count_after_big_cut": 37473,
+      "blocker_killed_skeleton_count": 52289,
+      "full_survivor_count": 36,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25056",
+      "draw_date": "2025-05-21",
+      "truth_front": [
+        12,
+        15,
+        28,
+        29,
+        32
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        12,
+        15,
+        20,
+        28,
+        29
+      ],
+      "near_ticket_back": [
+        1,
+        2
+      ],
+      "baseline_rank": 9181,
+      "baseline_best_true_front4": [
+        12,
+        15,
+        29,
+        32
+      ],
+      "after_big_cut_rank": 8277,
+      "after_big_cut_best_true_front4": [
+        12,
+        15,
+        29,
+        32
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 47190,
+      "big_cut_kept_front_share": 0.145364597,
+      "eligible_skeleton_count_after_big_cut": 38618,
+      "blocker_killed_skeleton_count": 52329,
+      "full_survivor_count": 25,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25064",
+      "draw_date": "2025-06-09",
+      "truth_front": [
+        5,
+        10,
+        18,
+        20,
+        34
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "tail_structure_first",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        5,
+        10,
+        18,
+        20,
+        29
+      ],
+      "near_ticket_back": [
+        1,
+        2
+      ],
+      "baseline_rank": 4076,
+      "baseline_best_true_front4": [
+        5,
+        10,
+        20,
+        34
+      ],
+      "after_big_cut_rank": 3961,
+      "after_big_cut_best_true_front4": [
+        5,
+        10,
+        20,
+        34
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 47080,
+      "big_cut_kept_front_share": 0.145025752,
+      "eligible_skeleton_count_after_big_cut": 37343,
+      "blocker_killed_skeleton_count": 52325,
+      "full_survivor_count": 18,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25066",
+      "draw_date": "2025-06-14",
+      "truth_front": [
+        15,
+        18,
+        27,
+        28,
+        34
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "tail_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        15,
+        18,
+        20,
+        28,
+        34
+      ],
+      "near_ticket_back": [
+        1,
+        2
+      ],
+      "baseline_rank": 7596,
+      "baseline_best_true_front4": [
+        15,
+        18,
+        28,
+        34
+      ],
+      "after_big_cut_rank": 6873,
+      "after_big_cut_best_true_front4": [
+        15,
+        18,
+        28,
+        34
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46508,
+      "big_cut_kept_front_share": 0.143263757,
+      "eligible_skeleton_count_after_big_cut": 36702,
+      "blocker_killed_skeleton_count": 52332,
+      "full_survivor_count": 16,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25070",
+      "draw_date": "2025-06-23",
+      "truth_front": [
+        8,
+        9,
+        15,
+        20,
+        22
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "tail_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        8,
+        15,
+        20,
+        22,
+        29
+      ],
+      "near_ticket_back": [
+        1,
+        2
+      ],
+      "baseline_rank": 1434,
+      "baseline_best_true_front4": [
+        8,
+        9,
+        15,
+        20
+      ],
+      "after_big_cut_rank": 1370,
+      "after_big_cut_best_true_front4": [
+        8,
+        9,
+        15,
+        20
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46439,
+      "big_cut_kept_front_share": 0.143051209,
+      "eligible_skeleton_count_after_big_cut": 35940,
+      "blocker_killed_skeleton_count": 52293,
+      "full_survivor_count": 50,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25076",
+      "draw_date": "2025-07-07",
+      "truth_front": [
+        11,
+        18,
+        22,
+        25,
+        29
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "tail_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        18,
+        20,
+        22,
+        25,
+        29
+      ],
+      "near_ticket_back": [
+        1,
+        2
+      ],
+      "baseline_rank": 67,
+      "baseline_best_true_front4": [
+        11,
+        18,
+        22,
+        25
+      ],
+      "after_big_cut_rank": 67,
+      "after_big_cut_best_true_front4": [
+        11,
+        18,
+        22,
+        25
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46620,
+      "big_cut_kept_front_share": 0.143608763,
+      "eligible_skeleton_count_after_big_cut": 35325,
+      "blocker_killed_skeleton_count": 52326,
+      "full_survivor_count": 21,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25083",
+      "draw_date": "2025-07-23",
+      "truth_front": [
+        12,
+        17,
+        18,
+        20,
+        34
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "baseline_window",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        12,
+        15,
+        18,
+        20,
+        34
+      ],
+      "near_ticket_back": [
+        5,
+        11
+      ],
+      "baseline_rank": 9837,
+      "baseline_best_true_front4": [
+        17,
+        18,
+        20,
+        34
+      ],
+      "after_big_cut_rank": 8494,
+      "after_big_cut_best_true_front4": [
+        17,
+        18,
+        20,
+        34
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 44711,
+      "big_cut_kept_front_share": 0.137728258,
+      "eligible_skeleton_count_after_big_cut": 33146,
+      "blocker_killed_skeleton_count": 52329,
+      "full_survivor_count": 21,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25089",
+      "draw_date": "2025-08-06",
+      "truth_front": [
+        2,
+        11,
+        12,
+        32,
+        34
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "baseline_window",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        2,
+        11,
+        12,
+        20,
+        34
+      ],
+      "near_ticket_back": [
+        5,
+        11
+      ],
+      "baseline_rank": 15492,
+      "baseline_best_true_front4": [
+        2,
+        11,
+        32,
+        34
+      ],
+      "after_big_cut_rank": 13836,
+      "after_big_cut_best_true_front4": [
+        2,
+        11,
+        32,
+        34
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 47812,
+      "big_cut_kept_front_share": 0.147280613,
+      "eligible_skeleton_count_after_big_cut": 38702,
+      "blocker_killed_skeleton_count": 52298,
+      "full_survivor_count": 42,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25104",
+      "draw_date": "2025-09-10",
+      "truth_front": [
+        2,
+        6,
+        9,
+        22,
+        34
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "baseline_window",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        2,
+        9,
+        22,
+        32,
+        34
+      ],
+      "near_ticket_back": [
+        1,
+        4
+      ],
+      "baseline_rank": 22485,
+      "baseline_best_true_front4": [
+        2,
+        6,
+        9,
+        22
+      ],
+      "after_big_cut_rank": 17273,
+      "after_big_cut_best_true_front4": [
+        2,
+        6,
+        9,
+        22
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46188,
+      "big_cut_kept_front_share": 0.142278026,
+      "eligible_skeleton_count_after_big_cut": 34758,
+      "blocker_killed_skeleton_count": 52327,
+      "full_survivor_count": 24,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25118",
+      "draw_date": "2025-10-18",
+      "truth_front": [
+        2,
+        8,
+        9,
+        12,
+        21
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "baseline_window",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        2,
+        9,
+        12,
+        14,
+        21
+      ],
+      "near_ticket_back": [
+        1,
+        5
+      ],
+      "baseline_rank": 14827,
+      "baseline_best_true_front4": [
+        2,
+        9,
+        12,
+        21
+      ],
+      "after_big_cut_rank": 11897,
+      "after_big_cut_best_true_front4": [
+        2,
+        9,
+        12,
+        21
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 45080,
+      "big_cut_kept_front_share": 0.13886493,
+      "eligible_skeleton_count_after_big_cut": 31580,
+      "blocker_killed_skeleton_count": 52296,
+      "full_survivor_count": 35,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25119",
+      "draw_date": "2025-10-20",
+      "truth_front": [
+        8,
+        15,
+        27,
+        29,
+        31
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        8,
+        10,
+        15,
+        29,
+        31
+      ],
+      "near_ticket_back": [
+        4,
+        5
+      ],
+      "baseline_rank": 13508,
+      "baseline_best_true_front4": [
+        8,
+        15,
+        29,
+        31
+      ],
+      "after_big_cut_rank": 10641,
+      "after_big_cut_best_true_front4": [
+        8,
+        15,
+        29,
+        31
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 45353,
+      "big_cut_kept_front_share": 0.139705882,
+      "eligible_skeleton_count_after_big_cut": 32737,
+      "blocker_killed_skeleton_count": 52315,
+      "full_survivor_count": 40,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25124",
+      "draw_date": "2025-11-01",
+      "truth_front": [
+        6,
+        9,
+        14,
+        26,
+        27
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "repeat_safe",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        2,
+        6,
+        9,
+        14,
+        27
+      ],
+      "near_ticket_back": [
+        2,
+        8
+      ],
+      "baseline_rank": 3235,
+      "baseline_best_true_front4": [
+        6,
+        9,
+        14,
+        27
+      ],
+      "after_big_cut_rank": 3012,
+      "after_big_cut_best_true_front4": [
+        6,
+        9,
+        14,
+        27
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 45015,
+      "big_cut_kept_front_share": 0.138664703,
+      "eligible_skeleton_count_after_big_cut": 32147,
+      "blocker_killed_skeleton_count": 52326,
+      "full_survivor_count": 28,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25129",
+      "draw_date": "2025-11-12",
+      "truth_front": [
+        3,
+        9,
+        14,
+        28,
+        35
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "tail_structure_first",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        8,
+        9,
+        14,
+        28,
+        35
+      ],
+      "near_ticket_back": [
+        2,
+        8
+      ],
+      "baseline_rank": 101,
+      "baseline_best_true_front4": [
+        9,
+        14,
+        28,
+        35
+      ],
+      "after_big_cut_rank": 101,
+      "after_big_cut_best_true_front4": [
+        9,
+        14,
+        28,
+        35
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 43988,
+      "big_cut_kept_front_share": 0.135501121,
+      "eligible_skeleton_count_after_big_cut": 32201,
+      "blocker_killed_skeleton_count": 52318,
+      "full_survivor_count": 28,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25137",
+      "draw_date": "2025-12-01",
+      "truth_front": [
+        7,
+        8,
+        9,
+        11,
+        22
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "baseline_window",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        2,
+        7,
+        8,
+        9,
+        11
+      ],
+      "near_ticket_back": [
+        4,
+        5
+      ],
+      "baseline_rank": 3679,
+      "baseline_best_true_front4": [
+        8,
+        9,
+        11,
+        22
+      ],
+      "after_big_cut_rank": 3580,
+      "after_big_cut_best_true_front4": [
+        8,
+        9,
+        11,
+        22
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46938,
+      "big_cut_kept_front_share": 0.144588334,
+      "eligible_skeleton_count_after_big_cut": 37837,
+      "blocker_killed_skeleton_count": 52323,
+      "full_survivor_count": 22,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25142",
+      "draw_date": "2025-12-13",
+      "truth_front": [
+        9,
+        10,
+        14,
+        27,
+        29
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "entity_structure_first",
+      "near_hit_pattern": "4+1",
+      "near_ticket_front": [
+        9,
+        14,
+        16,
+        27,
+        29
+      ],
+      "near_ticket_back": [
+        2,
+        8
+      ],
+      "baseline_rank": 19965,
+      "baseline_best_true_front4": [
+        10,
+        14,
+        27,
+        29
+      ],
+      "after_big_cut_rank": 17942,
+      "after_big_cut_best_true_front4": [
+        10,
+        14,
+        27,
+        29
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 47227,
+      "big_cut_kept_front_share": 0.145478573,
+      "eligible_skeleton_count_after_big_cut": 37836,
+      "blocker_killed_skeleton_count": 52307,
+      "full_survivor_count": 29,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25143",
+      "draw_date": "2025-12-15",
+      "truth_front": [
+        3,
+        4,
+        18,
+        24,
+        29
+      ],
+      "right_tail_found_by_candidate_pool": true,
+      "near_candidate_id": "tail_structure_first",
+      "near_hit_pattern": "4+0",
+      "near_ticket_front": [
+        4,
+        9,
+        18,
+        24,
+        29
+      ],
+      "near_ticket_back": [
+        2,
+        8
+      ],
+      "baseline_rank": 3693,
+      "baseline_best_true_front4": [
+        4,
+        18,
+        24,
+        29
+      ],
+      "after_big_cut_rank": 3451,
+      "after_big_cut_best_true_front4": [
+        4,
+        18,
+        24,
+        29
+      ],
+      "after_full_flow_rank": null,
+      "after_full_flow_best_true_front4": null,
+      "truth_survives_big_cut": true,
+      "truth_survives_full_flow": false,
+      "big_cut_kept_front_count": 46732,
+      "big_cut_kept_front_share": 0.143953769,
+      "eligible_skeleton_count_after_big_cut": 37861,
+      "blocker_killed_skeleton_count": 52328,
+      "full_survivor_count": 18,
+      "applied_blocker_rule_count": 30,
+      "missing_atoms": []
+    }
+  ],
+  "runtime_sec": 440.249
+}

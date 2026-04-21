@@ -1,0 +1,51 @@
+app:
+  name: 大乐透预测系统
+  log_level: INFO
+
+project:
+  name: 大乐透预测系统
+  core_target: 预测一等奖
+  stage_target: 后区命中准确率长期稳定达到50%以上
+  best_target: 后区命中准确率尽量逼近80%
+
+paths:
+  data_dir: data
+  raw_dir: data/raw
+  logs_dir: data/logs
+
+system:
+  cpu_name: "11th Gen Intel(R) Core(TM) i5-11600KF @ 3.90GHz"
+  cpu_cores: 6
+  cpu_threads: 12
+  ram_gb: 15.88
+  gpu_name: "NVIDIA GeForce RTX 3060 Ti"
+  gpu_memory_mb: 8192
+  work_drive: "E:"
+  suggested_train_workers: 10
+  suggested_crawl_workers: 10
+
+crawler:
+  base_url: "https://datachart.500.com"
+  history_path: "/dlt/history/newinc/history.php"
+  latest_page: "/dlt/history/history.shtml"
+  outball_path: "/dlt/history/newinc/outball.php"
+  encoding: "gb2312"
+  timeout: 30
+  verify_ssl: false
+  max_workers: 10
+  parser_version: "crawler-only-v1"
+
+mobile_console:
+  host: "0.0.0.0"
+  port: 8765
+  openai_model: "gpt-5-mini"
+  access_key: ""
+  bridge_window_title: "Codex"
+  bridge_input_x_ratio: 0.60
+  bridge_input_y_ratio: 0.88
+  bridge_crop_left_ratio: 0.15
+  bridge_crop_top_ratio: 0.03
+  bridge_crop_right_ratio: 0.995
+  bridge_crop_bottom_ratio: 0.995
+  bridge_read_x_ratio: 0.55
+  bridge_read_y_ratio: 0.35

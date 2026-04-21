@@ -1,0 +1,30 @@
+{
+  "updated_at": "2026-04-21 19:32:08",
+  "branch": "main",
+  "commit": "3d91d18d7484ed749a2090bb220cde77b6e3078a",
+  "project": "911",
+  "current_mainline": "RightTail Mainline v1",
+  "must_read": [
+    "规则书.txt",
+    "开发记录.txt",
+    "项目总览.md",
+    "README_FOR_GPT.md",
+    "CHATGPT_INDEX.md"
+  ],
+  "entrypoints": [
+    "scripts/run_right_tail_mainline_v1.py",
+    "scripts/run_gptpro_v2_audit.py"
+  ],
+  "formal_data": [
+    "data/raw/dlt_clean_20260420_26041_merged.json",
+    "data/raw/dlt_clean_20260420_26041_merged.csv"
+  ],
+  "quarantine_data": [
+    "data/quarantine/dlt_clean_20260420_26042_dummy_for_prediction.json"
+  ],
+  "do_not_run_without_user_authorization": [
+    "scripts/run_right_tail_mainline_v1.py",
+    "scripts/run_gptpro_v2_audit.py",
+    "any script that overwrites latest reports"
+  ]
+}

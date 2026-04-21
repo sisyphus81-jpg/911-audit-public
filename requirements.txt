@@ -1,0 +1,15 @@
+numpy
+pandas
+scikit-learn
+xgboost
+catboost
+optuna
+lightgbm
+torch
+fastapi
+uvicorn
+pillow
+pyperclip
+pywinauto
+pywin32
+comtypes

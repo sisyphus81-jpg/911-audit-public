@@ -1,0 +1,6872 @@
+{
+  "created_at": "2026-04-20T19:25:11",
+  "source_file": "E:\\911\\data\\raw\\dlt_clean_20260418_023310.json",
+  "source_hash": "69ebabe2bbb4f61896449d8e1300e9a2435c63abc1d68e8fdd7ae3720023d3a0",
+  "base_report": "E:\\911\\data\\reports\\window_combo_entity_feature_exact\\window_combo_entity_feature_exact_latest.json",
+  "period": {
+    "phase": "validation",
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "base_window_keys": [
+    "draw4",
+    "draw52",
+    "draw57",
+    "draw53",
+    "draw56",
+    "draw54",
+    "draw55"
+  ],
+  "base_tail_feature_keys": [
+    "front_tail_len",
+    "front_tail_mask",
+    "combined_tail_group_count",
+    "cross_zone_bridge"
+  ],
+  "base_entity_feature_keys": [
+    "combined_entity_run_len",
+    "front_entity_run_pattern"
+  ],
+  "candidate_ids": [
+    "raw5_direct",
+    "baseline_window",
+    "tail_structure_first",
+    "entity_structure_first",
+    "repeat_safe",
+    "clean_release_adjusted",
+    "back_singleton_adjusted",
+    "risk_balanced"
+  ],
+  "front5_space_count": 324632,
+  "right_tail_issue_ids": [
+    "26002",
+    "26003",
+    "26004",
+    "26006",
+    "26010",
+    "26030",
+    "26033"
+  ],
+  "candidate_summary": [
+    {
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "all_issues": {
+        "issue_count": 40,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 176918.0,
+        "avg_rank": 158620.3,
+        "best_rank": 1302,
+        "worst_rank": 308843
+      },
+      "right_tail_samples": {
+        "issue_count": 7,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 106835.0,
+        "avg_rank": 127276.714,
+        "best_rank": 1302,
+        "worst_rank": 258624
+      }
+    },
+    {
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "all_issues": {
+        "issue_count": 40,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 176918.0,
+        "avg_rank": 158620.3,
+        "best_rank": 1302,
+        "worst_rank": 308843
+      },
+      "right_tail_samples": {
+        "issue_count": 7,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 106835.0,
+        "avg_rank": 127276.714,
+        "best_rank": 1302,
+        "worst_rank": 258624
+      }
+    },
+    {
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "all_issues": {
+        "issue_count": 40,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 153868.5,
+        "avg_rank": 152983.675,
+        "best_rank": 1262,
+        "worst_rank": 318080
+      },
+      "right_tail_samples": {
+        "issue_count": 7,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 54884.0,
+        "avg_rank": 88134.571,
+        "best_rank": 1262,
+        "worst_rank": 253685
+      }
+    },
+    {
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "all_issues": {
+        "issue_count": 40,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 1,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 154614.0,
+        "avg_rank": 155660.125,
+        "best_rank": 787,
+        "worst_rank": 324411
+      },
+      "right_tail_samples": {
+        "issue_count": 7,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 1,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 45681.0,
+        "avg_rank": 82631.286,
+        "best_rank": 787,
+        "worst_rank": 226117
+      }
+    },
+    {
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "all_issues": {
+        "issue_count": 40,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 0,
+        "top10000": 0,
+        "median_rank": 143602.0,
+        "avg_rank": 157740.5,
+        "best_rank": 15478,
+        "worst_rank": 322480
+      },
+      "right_tail_samples": {
+        "issue_count": 7,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 0,
+        "top10000": 0,
+        "median_rank": 47681.0,
+        "avg_rank": 73119.429,
+        "best_rank": 19873,
+        "worst_rank": 167776
+      }
+    },
+    {
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "all_issues": {
+        "issue_count": 40,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 104750.0,
+        "avg_rank": 142869.1,
+        "best_rank": 3934,
+        "worst_rank": 324598
+      },
+      "right_tail_samples": {
+        "issue_count": 7,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 82282.0,
+        "avg_rank": 69235.0,
+        "best_rank": 3934,
+        "worst_rank": 115823
+      }
+    },
+    {
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "all_issues": {
+        "issue_count": 40,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 1,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 154614.0,
+        "avg_rank": 155660.125,
+        "best_rank": 787,
+        "worst_rank": 324411
+      },
+      "right_tail_samples": {
+        "issue_count": 7,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 1,
+        "top5000": 1,
+        "top10000": 1,
+        "median_rank": 45681.0,
+        "avg_rank": 82631.286,
+        "best_rank": 787,
+        "worst_rank": 226117
+      }
+    },
+    {
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "all_issues": {
+        "issue_count": 40,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 0,
+        "top10000": 0,
+        "median_rank": 143602.0,
+        "avg_rank": 157740.5,
+        "best_rank": 15478,
+        "worst_rank": 322480
+      },
+      "right_tail_samples": {
+        "issue_count": 7,
+        "top50": 0,
+        "top100": 0,
+        "top500": 0,
+        "top1000": 0,
+        "top5000": 0,
+        "top10000": 0,
+        "median_rank": 47681.0,
+        "avg_rank": 73119.429,
+        "best_rank": 19873,
+        "worst_rank": 167776
+      }
+    }
+  ],
+  "best_right_tail_single_config": {
+    "candidate_id": "entity_structure_first",
+    "right_tail_samples": {
+      "issue_count": 7,
+      "top50": 0,
+      "top100": 0,
+      "top500": 0,
+      "top1000": 1,
+      "top5000": 1,
+      "top10000": 1,
+      "median_rank": 45681.0,
+      "avg_rank": 82631.286,
+      "best_rank": 787,
+      "worst_rank": 226117
+    },
+    "all_issues": {
+      "issue_count": 40,
+      "top50": 0,
+      "top100": 0,
+      "top500": 0,
+      "top1000": 1,
+      "top5000": 1,
+      "top10000": 1,
+      "median_rank": 154614.0,
+      "avg_rank": 155660.125,
+      "best_rank": 787,
+      "worst_rank": 324411
+    }
+  },
+  "right_tail_best_across_candidates_summary": {
+    "issue_count": 7,
+    "top50": 0,
+    "top100": 0,
+    "top500": 0,
+    "top1000": 1,
+    "top5000": 3,
+    "top10000": 3,
+    "median_rank": 19845.0,
+    "avg_rank": 37453.714,
+    "best_rank": 787,
+    "worst_rank": 106659
+  },
+  "right_tail_best_across_candidates_rows": [
+    {
+      "phase": "validation",
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_front5_index": 144929,
+      "truth_front5_rank": 106659,
+      "truth_front5_score": -14.653445,
+      "near_front": [
+        4,
+        8,
+        13,
+        15,
+        31
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 705,
+      "near_front5_score_same_candidate": -11.314333,
+      "near_minus_truth_front5_score": 3.339112
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_front5_index": 248789,
+      "truth_front5_rank": 42423,
+      "truth_front5_score": -14.573326,
+      "near_front": [
+        2,
+        4,
+        9,
+        11,
+        16
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "repeat_safe",
+      "near_front5_rank_same_candidate": 532,
+      "near_front5_score_same_candidate": -11.998831,
+      "near_minus_truth_front5_score": 2.574495
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_front5_index": 140915,
+      "truth_front5_rank": 3934,
+      "truth_front5_score": -11.820974,
+      "near_front": [
+        3,
+        5,
+        18,
+        23,
+        32
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_front5_rank_same_candidate": 1000,
+      "near_front5_score_same_candidate": -11.257734,
+      "near_minus_truth_front5_score": 0.56324
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_front5_index": 140860,
+      "truth_front5_rank": 787,
+      "truth_front5_score": -12.861984,
+      "near_front": [
+        2,
+        5,
+        18,
+        23,
+        35
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 116,
+      "near_front5_score_same_candidate": -12.16823,
+      "near_minus_truth_front5_score": 0.693754
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_front5_index": 155424,
+      "truth_front5_rank": 1302,
+      "truth_front5_score": -16.56723
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_front5_index": 131341,
+      "truth_front5_rank": 87226,
+      "truth_front5_score": -14.558575,
+      "near_front": [
+        2,
+        5,
+        13,
+        22,
+        28
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "entity_structure_first",
+      "near_front5_rank_same_candidate": 241,
+      "near_front5_score_same_candidate": -10.993198,
+      "near_minus_truth_front5_score": 3.565376
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_front5_index": 321584,
+      "truth_front5_rank": 19845,
+      "truth_front5_score": -17.114491
+    }
+  ],
+  "issue_detail_rows": [
+    {
+      "phase": "validation",
+      "issue_id": "26001",
+      "draw_date": "2026-01-03",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        9,
+        23,
+        27,
+        32
+      ],
+      "truth_front5_index": 259284,
+      "truth_front5_rank": 180771,
+      "truth_front5_score": -17.978613
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26001",
+      "draw_date": "2026-01-03",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        9,
+        23,
+        27,
+        32
+      ],
+      "truth_front5_index": 259284,
+      "truth_front5_rank": 180771,
+      "truth_front5_score": -17.978613
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26001",
+      "draw_date": "2026-01-03",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        9,
+        23,
+        27,
+        32
+      ],
+      "truth_front5_index": 259284,
+      "truth_front5_rank": 151354,
+      "truth_front5_score": -17.465096
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26001",
+      "draw_date": "2026-01-03",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        9,
+        23,
+        27,
+        32
+      ],
+      "truth_front5_index": 259284,
+      "truth_front5_rank": 126252,
+      "truth_front5_score": -16.416935
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26001",
+      "draw_date": "2026-01-03",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        9,
+        23,
+        27,
+        32
+      ],
+      "truth_front5_index": 259284,
+      "truth_front5_rank": 140963,
+      "truth_front5_score": -15.790936
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26001",
+      "draw_date": "2026-01-03",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        9,
+        23,
+        27,
+        32
+      ],
+      "truth_front5_index": 259284,
+      "truth_front5_rank": 99958,
+      "truth_front5_score": -14.62347
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26001",
+      "draw_date": "2026-01-03",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        9,
+        23,
+        27,
+        32
+      ],
+      "truth_front5_index": 259284,
+      "truth_front5_rank": 126252,
+      "truth_front5_score": -16.416935
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26001",
+      "draw_date": "2026-01-03",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        9,
+        23,
+        27,
+        32
+      ],
+      "truth_front5_index": 259284,
+      "truth_front5_rank": 140963,
+      "truth_front5_score": -15.790936
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_front5_index": 144929,
+      "truth_front5_rank": 243662,
+      "truth_front5_score": -18.42972
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_front5_index": 144929,
+      "truth_front5_rank": 243662,
+      "truth_front5_score": -18.42972,
+      "near_front": [
+        4,
+        8,
+        13,
+        15,
+        31
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 26488,
+      "near_front5_score_same_candidate": -17.154539,
+      "near_minus_truth_front5_score": 1.275181
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_front5_index": 144929,
+      "truth_front5_rank": 202468,
+      "truth_front5_score": -17.910599,
+      "near_front": [
+        4,
+        8,
+        13,
+        15,
+        31
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 118,
+      "near_front5_score_same_candidate": -13.868483,
+      "near_minus_truth_front5_score": 4.042116
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_front5_index": 144929,
+      "truth_front5_rank": 177065,
+      "truth_front5_score": -16.84757,
+      "near_front": [
+        4,
+        8,
+        13,
+        15,
+        31
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 53,
+      "near_front5_score_same_candidate": -12.805454,
+      "near_minus_truth_front5_score": 4.042116
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_front5_index": 144929,
+      "truth_front5_rank": 146241,
+      "truth_front5_score": -15.816891,
+      "near_front": [
+        4,
+        8,
+        13,
+        15,
+        31
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 19959,
+      "near_front5_score_same_candidate": -14.056061,
+      "near_minus_truth_front5_score": 1.76083
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_front5_index": 144929,
+      "truth_front5_rank": 106659,
+      "truth_front5_score": -14.653445,
+      "near_front": [
+        4,
+        8,
+        13,
+        15,
+        31
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 705,
+      "near_front5_score_same_candidate": -11.314333,
+      "near_minus_truth_front5_score": 3.339112
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_front5_index": 144929,
+      "truth_front5_rank": 177065,
+      "truth_front5_score": -16.84757,
+      "near_front": [
+        4,
+        8,
+        13,
+        15,
+        31
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 53,
+      "near_front5_score_same_candidate": -12.805454,
+      "near_minus_truth_front5_score": 4.042116
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_front5_index": 144929,
+      "truth_front5_rank": 146241,
+      "truth_front5_score": -15.816891,
+      "near_front": [
+        4,
+        8,
+        13,
+        15,
+        31
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 19959,
+      "near_front5_score_same_candidate": -14.056061,
+      "near_minus_truth_front5_score": 1.76083
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_front5_index": 248789,
+      "truth_front5_rank": 42842,
+      "truth_front5_score": -17.298153
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_front5_index": 248789,
+      "truth_front5_rank": 42842,
+      "truth_front5_score": -17.298153,
+      "near_front": [
+        2,
+        4,
+        9,
+        11,
+        16
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "repeat_safe",
+      "near_front5_rank_same_candidate": 36504,
+      "near_front5_score_same_candidate": -17.251606,
+      "near_minus_truth_front5_score": 0.046547
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_front5_index": 248789,
+      "truth_front5_rank": 54884,
+      "truth_front5_score": -16.710325,
+      "near_front": [
+        2,
+        4,
+        9,
+        11,
+        16
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "repeat_safe",
+      "near_front5_rank_same_candidate": 3905,
+      "near_front5_score_same_candidate": -14.60844,
+      "near_minus_truth_front5_score": 2.101885
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_front5_index": 248789,
+      "truth_front5_rank": 80478,
+      "truth_front5_score": -16.042601,
+      "near_front": [
+        2,
+        4,
+        9,
+        11,
+        16
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "repeat_safe",
+      "near_front5_rank_same_candidate": 2019,
+      "near_front5_score_same_candidate": -13.468104,
+      "near_minus_truth_front5_score": 2.574496
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_front5_index": 248789,
+      "truth_front5_rank": 42423,
+      "truth_front5_score": -14.573326,
+      "near_front": [
+        2,
+        4,
+        9,
+        11,
+        16
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "repeat_safe",
+      "near_front5_rank_same_candidate": 532,
+      "near_front5_score_same_candidate": -11.998831,
+      "near_minus_truth_front5_score": 2.574495
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_front5_index": 248789,
+      "truth_front5_rank": 77571,
+      "truth_front5_score": -14.258279,
+      "near_front": [
+        2,
+        4,
+        9,
+        11,
+        16
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "repeat_safe",
+      "near_front5_rank_same_candidate": 2723,
+      "near_front5_score_same_candidate": -11.683783,
+      "near_minus_truth_front5_score": 2.574496
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_front5_index": 248789,
+      "truth_front5_rank": 80478,
+      "truth_front5_score": -16.042601,
+      "near_front": [
+        2,
+        4,
+        9,
+        11,
+        16
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "repeat_safe",
+      "near_front5_rank_same_candidate": 2019,
+      "near_front5_score_same_candidate": -13.468104,
+      "near_minus_truth_front5_score": 2.574496
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_front5_index": 248789,
+      "truth_front5_rank": 42423,
+      "truth_front5_score": -14.573326,
+      "near_front": [
+        2,
+        4,
+        9,
+        11,
+        16
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "repeat_safe",
+      "near_front5_rank_same_candidate": 532,
+      "near_front5_score_same_candidate": -11.998831,
+      "near_minus_truth_front5_score": 2.574495
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_front5_index": 140915,
+      "truth_front5_rank": 217827,
+      "truth_front5_score": -18.247532
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_front5_index": 140915,
+      "truth_front5_rank": 217827,
+      "truth_front5_score": -18.247532,
+      "near_front": [
+        3,
+        5,
+        18,
+        23,
+        32
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_front5_rank_same_candidate": 111030,
+      "near_front5_score_same_candidate": -17.684292,
+      "near_minus_truth_front5_score": 0.56324
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_front5_index": 140915,
+      "truth_front5_rank": 19121,
+      "truth_front5_score": -15.547683,
+      "near_front": [
+        3,
+        5,
+        18,
+        23,
+        32
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_front5_rank_same_candidate": 10008,
+      "near_front5_score_same_candidate": -14.984443,
+      "near_minus_truth_front5_score": 0.56324
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_front5_index": 140915,
+      "truth_front5_rank": 15281,
+      "truth_front5_score": -14.421886,
+      "near_front": [
+        3,
+        5,
+        18,
+        23,
+        32
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_front5_rank_same_candidate": 7264,
+      "near_front5_score_same_candidate": -13.858646,
+      "near_minus_truth_front5_score": 0.56324
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_front5_index": 140915,
+      "truth_front5_rank": 19873,
+      "truth_front5_score": -13.904522,
+      "near_front": [
+        3,
+        5,
+        18,
+        23,
+        32
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_front5_rank_same_candidate": 12019,
+      "near_front5_score_same_candidate": -13.341282,
+      "near_minus_truth_front5_score": 0.56324
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_front5_index": 140915,
+      "truth_front5_rank": 3934,
+      "truth_front5_score": -11.820974,
+      "near_front": [
+        3,
+        5,
+        18,
+        23,
+        32
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_front5_rank_same_candidate": 1000,
+      "near_front5_score_same_candidate": -11.257734,
+      "near_minus_truth_front5_score": 0.56324
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_front5_index": 140915,
+      "truth_front5_rank": 15281,
+      "truth_front5_score": -14.421886,
+      "near_front": [
+        3,
+        5,
+        18,
+        23,
+        32
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_front5_rank_same_candidate": 7264,
+      "near_front5_score_same_candidate": -13.858646,
+      "near_minus_truth_front5_score": 0.56324
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_front5_index": 140915,
+      "truth_front5_rank": 19873,
+      "truth_front5_score": -13.904522,
+      "near_front": [
+        3,
+        5,
+        18,
+        23,
+        32
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "clean_release_adjusted",
+      "near_front5_rank_same_candidate": 12019,
+      "near_front5_score_same_candidate": -13.341282,
+      "near_minus_truth_front5_score": 0.56324
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26005",
+      "draw_date": "2026-01-12",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        16,
+        23,
+        35
+      ],
+      "truth_front5_index": 65089,
+      "truth_front5_rank": 46811,
+      "truth_front5_score": -17.305679
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26005",
+      "draw_date": "2026-01-12",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        16,
+        23,
+        35
+      ],
+      "truth_front5_index": 65089,
+      "truth_front5_rank": 46811,
+      "truth_front5_score": -17.305679
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26005",
+      "draw_date": "2026-01-12",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        16,
+        23,
+        35
+      ],
+      "truth_front5_index": 65089,
+      "truth_front5_rank": 285757,
+      "truth_front5_score": -19.136129
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26005",
+      "draw_date": "2026-01-12",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        16,
+        23,
+        35
+      ],
+      "truth_front5_index": 65089,
+      "truth_front5_rank": 266523,
+      "truth_front5_score": -17.950012
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26005",
+      "draw_date": "2026-01-12",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        16,
+        23,
+        35
+      ],
+      "truth_front5_index": 65089,
+      "truth_front5_rank": 309535,
+      "truth_front5_score": -19.270708
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26005",
+      "draw_date": "2026-01-12",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        16,
+        23,
+        35
+      ],
+      "truth_front5_index": 65089,
+      "truth_front5_rank": 255962,
+      "truth_front5_score": -16.731541
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26005",
+      "draw_date": "2026-01-12",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        16,
+        23,
+        35
+      ],
+      "truth_front5_index": 65089,
+      "truth_front5_rank": 266523,
+      "truth_front5_score": -17.950012
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26005",
+      "draw_date": "2026-01-12",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        16,
+        23,
+        35
+      ],
+      "truth_front5_index": 65089,
+      "truth_front5_rank": 309535,
+      "truth_front5_score": -19.270708
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_front5_index": 140860,
+      "truth_front5_rank": 106835,
+      "truth_front5_score": -17.65881
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_front5_index": 140860,
+      "truth_front5_rank": 106835,
+      "truth_front5_score": -17.65881,
+      "near_front": [
+        2,
+        5,
+        18,
+        23,
+        35
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 14971,
+      "near_front5_score_same_candidate": -16.965055,
+      "near_minus_truth_front5_score": 0.693754
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_front5_index": 140860,
+      "truth_front5_rank": 1262,
+      "truth_front5_score": -14.062164,
+      "near_front": [
+        2,
+        5,
+        18,
+        23,
+        35
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 177,
+      "near_front5_score_same_candidate": -13.36841,
+      "near_minus_truth_front5_score": 0.693754
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_front5_index": 140860,
+      "truth_front5_rank": 787,
+      "truth_front5_score": -12.861984,
+      "near_front": [
+        2,
+        5,
+        18,
+        23,
+        35
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 116,
+      "near_front5_score_same_candidate": -12.16823,
+      "near_minus_truth_front5_score": 0.693754
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_front5_index": 140860,
+      "truth_front5_rank": 47681,
+      "truth_front5_score": -14.620557,
+      "near_front": [
+        2,
+        5,
+        18,
+        23,
+        35
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 100404,
+      "near_front5_score_same_candidate": -15.333344,
+      "near_minus_truth_front5_score": -0.712787
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_front5_index": 140860,
+      "truth_front5_rank": 11150,
+      "truth_front5_score": -12.46364,
+      "near_front": [
+        2,
+        5,
+        18,
+        23,
+        35
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 138886,
+      "near_front5_score_same_candidate": -14.903666,
+      "near_minus_truth_front5_score": -2.440026
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_front5_index": 140860,
+      "truth_front5_rank": 787,
+      "truth_front5_score": -12.861984,
+      "near_front": [
+        2,
+        5,
+        18,
+        23,
+        35
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 116,
+      "near_front5_score_same_candidate": -12.16823,
+      "near_minus_truth_front5_score": 0.693754
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_front5_index": 140860,
+      "truth_front5_rank": 47681,
+      "truth_front5_score": -14.620557,
+      "near_front": [
+        2,
+        5,
+        18,
+        23,
+        35
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "tail_structure_first",
+      "near_front5_rank_same_candidate": 100404,
+      "near_front5_score_same_candidate": -15.333344,
+      "near_minus_truth_front5_score": -0.712787
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26007",
+      "draw_date": "2026-01-17",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        3,
+        13,
+        20,
+        26
+      ],
+      "truth_front5_index": 35828,
+      "truth_front5_rank": 253619,
+      "truth_front5_score": -18.605808
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26007",
+      "draw_date": "2026-01-17",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        3,
+        13,
+        20,
+        26
+      ],
+      "truth_front5_index": 35828,
+      "truth_front5_rank": 253619,
+      "truth_front5_score": -18.605808
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26007",
+      "draw_date": "2026-01-17",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        3,
+        13,
+        20,
+        26
+      ],
+      "truth_front5_index": 35828,
+      "truth_front5_rank": 193750,
+      "truth_front5_score": -17.941586
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26007",
+      "draw_date": "2026-01-17",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        3,
+        13,
+        20,
+        26
+      ],
+      "truth_front5_index": 35828,
+      "truth_front5_rank": 158986,
+      "truth_front5_score": -16.732185
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26007",
+      "draw_date": "2026-01-17",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        3,
+        13,
+        20,
+        26
+      ],
+      "truth_front5_index": 35828,
+      "truth_front5_rank": 277181,
+      "truth_front5_score": -18.262486
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26007",
+      "draw_date": "2026-01-17",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        3,
+        13,
+        20,
+        26
+      ],
+      "truth_front5_index": 35828,
+      "truth_front5_rank": 225874,
+      "truth_front5_score": -16.249758
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26007",
+      "draw_date": "2026-01-17",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        3,
+        13,
+        20,
+        26
+      ],
+      "truth_front5_index": 35828,
+      "truth_front5_rank": 158986,
+      "truth_front5_score": -16.732185
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26007",
+      "draw_date": "2026-01-17",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        3,
+        13,
+        20,
+        26
+      ],
+      "truth_front5_index": 35828,
+      "truth_front5_rank": 277181,
+      "truth_front5_score": -18.262486
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26008",
+      "draw_date": "2026-01-19",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        6,
+        17,
+        21,
+        33
+      ],
+      "truth_front5_index": 101532,
+      "truth_front5_rank": 307633,
+      "truth_front5_score": -19.276464
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26008",
+      "draw_date": "2026-01-19",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        6,
+        17,
+        21,
+        33
+      ],
+      "truth_front5_index": 101532,
+      "truth_front5_rank": 307633,
+      "truth_front5_score": -19.276464
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26008",
+      "draw_date": "2026-01-19",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        6,
+        17,
+        21,
+        33
+      ],
+      "truth_front5_index": 101532,
+      "truth_front5_rank": 256211,
+      "truth_front5_score": -18.592848
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26008",
+      "draw_date": "2026-01-19",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        6,
+        17,
+        21,
+        33
+      ],
+      "truth_front5_index": 101532,
+      "truth_front5_rank": 218342,
+      "truth_front5_score": -17.337795
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26008",
+      "draw_date": "2026-01-19",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        6,
+        17,
+        21,
+        33
+      ],
+      "truth_front5_index": 101532,
+      "truth_front5_rank": 211493,
+      "truth_front5_score": -16.786617
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26008",
+      "draw_date": "2026-01-19",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        6,
+        17,
+        21,
+        33
+      ],
+      "truth_front5_index": 101532,
+      "truth_front5_rank": 289959,
+      "truth_front5_score": -18.147867
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26008",
+      "draw_date": "2026-01-19",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        6,
+        17,
+        21,
+        33
+      ],
+      "truth_front5_index": 101532,
+      "truth_front5_rank": 218342,
+      "truth_front5_score": -17.337795
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26008",
+      "draw_date": "2026-01-19",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        6,
+        17,
+        21,
+        33
+      ],
+      "truth_front5_index": 101532,
+      "truth_front5_rank": 211493,
+      "truth_front5_score": -16.786617
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26009",
+      "draw_date": "2026-01-21",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        12,
+        13,
+        14,
+        33
+      ],
+      "truth_front5_index": 31377,
+      "truth_front5_rank": 104040,
+      "truth_front5_score": -17.657597
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26009",
+      "draw_date": "2026-01-21",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        12,
+        13,
+        14,
+        33
+      ],
+      "truth_front5_index": 31377,
+      "truth_front5_rank": 104040,
+      "truth_front5_score": -17.657597
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26009",
+      "draw_date": "2026-01-21",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        12,
+        13,
+        14,
+        33
+      ],
+      "truth_front5_index": 31377,
+      "truth_front5_rank": 308331,
+      "truth_front5_score": -20.082172
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26009",
+      "draw_date": "2026-01-21",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        12,
+        13,
+        14,
+        33
+      ],
+      "truth_front5_index": 31377,
+      "truth_front5_rank": 320241,
+      "truth_front5_score": -20.820839
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26009",
+      "draw_date": "2026-01-21",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        12,
+        13,
+        14,
+        33
+      ],
+      "truth_front5_index": 31377,
+      "truth_front5_rank": 321048,
+      "truth_front5_score": -20.576437
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26009",
+      "draw_date": "2026-01-21",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        12,
+        13,
+        14,
+        33
+      ],
+      "truth_front5_index": 31377,
+      "truth_front5_rank": 321627,
+      "truth_front5_score": -20.145435
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26009",
+      "draw_date": "2026-01-21",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        12,
+        13,
+        14,
+        33
+      ],
+      "truth_front5_index": 31377,
+      "truth_front5_rank": 320241,
+      "truth_front5_score": -20.820839
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26009",
+      "draw_date": "2026-01-21",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        12,
+        13,
+        14,
+        33
+      ],
+      "truth_front5_index": 31377,
+      "truth_front5_rank": 321048,
+      "truth_front5_score": -20.576437
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_front5_index": 155424,
+      "truth_front5_rank": 1302,
+      "truth_front5_score": -16.56723
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_front5_index": 155424,
+      "truth_front5_rank": 1302,
+      "truth_front5_score": -16.56723,
+      "near_front": [
+        2,
+        3,
+        5,
+        13,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 75,
+      "near_front5_score_same_candidate": -16.256035,
+      "near_minus_truth_front5_score": 0.311195
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_front5_index": 155424,
+      "truth_front5_rank": 23059,
+      "truth_front5_score": -15.888467,
+      "near_front": [
+        2,
+        3,
+        5,
+        13,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 2,
+      "near_front5_score_same_candidate": -12.291297,
+      "near_minus_truth_front5_score": 3.59717
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_front5_index": 155424,
+      "truth_front5_rank": 33010,
+      "truth_front5_score": -15.339745,
+      "near_front": [
+        2,
+        3,
+        5,
+        13,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 105,
+      "near_front5_score_same_candidate": -11.742575,
+      "near_minus_truth_front5_score": 3.59717
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_front5_index": 155424,
+      "truth_front5_rank": 54511,
+      "truth_front5_score": -14.88765,
+      "near_front": [
+        2,
+        3,
+        5,
+        13,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 4681,
+      "near_front5_score_same_candidate": -12.785283,
+      "near_minus_truth_front5_score": 2.102366
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_front5_index": 155424,
+      "truth_front5_rank": 82282,
+      "truth_front5_score": -14.425124,
+      "near_front": [
+        2,
+        3,
+        5,
+        13,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 3267,
+      "near_front5_score_same_candidate": -11.738758,
+      "near_minus_truth_front5_score": 2.686366
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_front5_index": 155424,
+      "truth_front5_rank": 33010,
+      "truth_front5_score": -15.339745,
+      "near_front": [
+        2,
+        3,
+        5,
+        13,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 105,
+      "near_front5_score_same_candidate": -11.742575,
+      "near_minus_truth_front5_score": 3.59717
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_front5_index": 155424,
+      "truth_front5_rank": 54511,
+      "truth_front5_score": -14.88765,
+      "near_front": [
+        2,
+        3,
+        5,
+        13,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 4681,
+      "near_front5_score_same_candidate": -12.785283,
+      "near_minus_truth_front5_score": 2.102366
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26011",
+      "draw_date": "2026-01-26",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        14,
+        21,
+        23,
+        29,
+        33
+      ],
+      "truth_front5_index": 213064,
+      "truth_front5_rank": 48633,
+      "truth_front5_score": -17.32238
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26011",
+      "draw_date": "2026-01-26",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        14,
+        21,
+        23,
+        29,
+        33
+      ],
+      "truth_front5_index": 213064,
+      "truth_front5_rank": 48633,
+      "truth_front5_score": -17.32238
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26011",
+      "draw_date": "2026-01-26",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        14,
+        21,
+        23,
+        29,
+        33
+      ],
+      "truth_front5_index": 213064,
+      "truth_front5_rank": 50687,
+      "truth_front5_score": -16.634249
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26011",
+      "draw_date": "2026-01-26",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        14,
+        21,
+        23,
+        29,
+        33
+      ],
+      "truth_front5_index": 213064,
+      "truth_front5_rank": 38318,
+      "truth_front5_score": -15.460954
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26011",
+      "draw_date": "2026-01-26",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        14,
+        21,
+        23,
+        29,
+        33
+      ],
+      "truth_front5_index": 213064,
+      "truth_front5_rank": 37604,
+      "truth_front5_score": -14.560848
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26011",
+      "draw_date": "2026-01-26",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        14,
+        21,
+        23,
+        29,
+        33
+      ],
+      "truth_front5_index": 213064,
+      "truth_front5_rank": 24965,
+      "truth_front5_score": -13.489711
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26011",
+      "draw_date": "2026-01-26",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        14,
+        21,
+        23,
+        29,
+        33
+      ],
+      "truth_front5_index": 213064,
+      "truth_front5_rank": 38318,
+      "truth_front5_score": -15.460954
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26011",
+      "draw_date": "2026-01-26",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        14,
+        21,
+        23,
+        29,
+        33
+      ],
+      "truth_front5_index": 213064,
+      "truth_front5_rank": 37604,
+      "truth_front5_score": -14.560848
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26012",
+      "draw_date": "2026-01-28",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        2,
+        9,
+        22,
+        25
+      ],
+      "truth_front5_index": 218523,
+      "truth_front5_rank": 165023,
+      "truth_front5_score": -18.014015
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26012",
+      "draw_date": "2026-01-28",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        2,
+        9,
+        22,
+        25
+      ],
+      "truth_front5_index": 218523,
+      "truth_front5_rank": 165023,
+      "truth_front5_score": -18.014015
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26012",
+      "draw_date": "2026-01-28",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        2,
+        9,
+        22,
+        25
+      ],
+      "truth_front5_index": 218523,
+      "truth_front5_rank": 118941,
+      "truth_front5_score": -17.316813
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26012",
+      "draw_date": "2026-01-28",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        2,
+        9,
+        22,
+        25
+      ],
+      "truth_front5_index": 218523,
+      "truth_front5_rank": 145540,
+      "truth_front5_score": -16.66897
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26012",
+      "draw_date": "2026-01-28",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        2,
+        9,
+        22,
+        25
+      ],
+      "truth_front5_index": 218523,
+      "truth_front5_rank": 138351,
+      "truth_front5_score": -15.906673
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26012",
+      "draw_date": "2026-01-28",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        2,
+        9,
+        22,
+        25
+      ],
+      "truth_front5_index": 218523,
+      "truth_front5_rank": 95976,
+      "truth_front5_score": -14.671463
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26012",
+      "draw_date": "2026-01-28",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        2,
+        9,
+        22,
+        25
+      ],
+      "truth_front5_index": 218523,
+      "truth_front5_rank": 145540,
+      "truth_front5_score": -16.66897
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26012",
+      "draw_date": "2026-01-28",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        2,
+        9,
+        22,
+        25
+      ],
+      "truth_front5_index": 218523,
+      "truth_front5_rank": 138351,
+      "truth_front5_score": -15.906673
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26013",
+      "draw_date": "2026-01-31",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        6,
+        23,
+        26
+      ],
+      "truth_front5_index": 52399,
+      "truth_front5_rank": 25165,
+      "truth_front5_score": -17.05657
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26013",
+      "draw_date": "2026-01-31",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        6,
+        23,
+        26
+      ],
+      "truth_front5_index": 52399,
+      "truth_front5_rank": 25165,
+      "truth_front5_score": -17.05657
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26013",
+      "draw_date": "2026-01-31",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        6,
+        23,
+        26
+      ],
+      "truth_front5_index": 52399,
+      "truth_front5_rank": 37723,
+      "truth_front5_score": -16.349958
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26013",
+      "draw_date": "2026-01-31",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        6,
+        23,
+        26
+      ],
+      "truth_front5_index": 52399,
+      "truth_front5_rank": 48523,
+      "truth_front5_score": -15.627861
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26013",
+      "draw_date": "2026-01-31",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        6,
+        23,
+        26
+      ],
+      "truth_front5_index": 52399,
+      "truth_front5_rank": 72410,
+      "truth_front5_score": -15.115628
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26013",
+      "draw_date": "2026-01-31",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        6,
+        23,
+        26
+      ],
+      "truth_front5_index": 52399,
+      "truth_front5_rank": 65676,
+      "truth_front5_score": -14.298042
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26013",
+      "draw_date": "2026-01-31",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        6,
+        23,
+        26
+      ],
+      "truth_front5_index": 52399,
+      "truth_front5_rank": 48523,
+      "truth_front5_score": -15.627861
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26013",
+      "draw_date": "2026-01-31",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        6,
+        23,
+        26
+      ],
+      "truth_front5_index": 52399,
+      "truth_front5_rank": 72410,
+      "truth_front5_score": -15.115628
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26014",
+      "draw_date": "2026-02-02",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        16,
+        18,
+        23,
+        34,
+        35
+      ],
+      "truth_front5_index": 171701,
+      "truth_front5_rank": 186739,
+      "truth_front5_score": -18.168749
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26014",
+      "draw_date": "2026-02-02",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        16,
+        18,
+        23,
+        34,
+        35
+      ],
+      "truth_front5_index": 171701,
+      "truth_front5_rank": 186739,
+      "truth_front5_score": -18.168749
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26014",
+      "draw_date": "2026-02-02",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        16,
+        18,
+        23,
+        34,
+        35
+      ],
+      "truth_front5_index": 171701,
+      "truth_front5_rank": 312067,
+      "truth_front5_score": -19.999199
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26014",
+      "draw_date": "2026-02-02",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        16,
+        18,
+        23,
+        34,
+        35
+      ],
+      "truth_front5_index": 171701,
+      "truth_front5_rank": 306971,
+      "truth_front5_score": -19.212391
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26014",
+      "draw_date": "2026-02-02",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        16,
+        18,
+        23,
+        34,
+        35
+      ],
+      "truth_front5_index": 171701,
+      "truth_front5_rank": 280785,
+      "truth_front5_score": -17.978903
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26014",
+      "draw_date": "2026-02-02",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        16,
+        18,
+        23,
+        34,
+        35
+      ],
+      "truth_front5_index": 171701,
+      "truth_front5_rank": 232159,
+      "truth_front5_score": -17.006214
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26014",
+      "draw_date": "2026-02-02",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        16,
+        18,
+        23,
+        34,
+        35
+      ],
+      "truth_front5_index": 171701,
+      "truth_front5_rank": 306971,
+      "truth_front5_score": -19.212391
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26014",
+      "draw_date": "2026-02-02",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        16,
+        18,
+        23,
+        34,
+        35
+      ],
+      "truth_front5_index": 171701,
+      "truth_front5_rank": 280785,
+      "truth_front5_score": -17.978903
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26015",
+      "draw_date": "2026-02-04",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        4,
+        10,
+        13,
+        17
+      ],
+      "truth_front5_index": 77555,
+      "truth_front5_rank": 262459,
+      "truth_front5_score": -18.653418
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26015",
+      "draw_date": "2026-02-04",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        4,
+        10,
+        13,
+        17
+      ],
+      "truth_front5_index": 77555,
+      "truth_front5_rank": 262459,
+      "truth_front5_score": -18.653418
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26015",
+      "draw_date": "2026-02-04",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        4,
+        10,
+        13,
+        17
+      ],
+      "truth_front5_index": 77555,
+      "truth_front5_rank": 192930,
+      "truth_front5_score": -17.965435
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26015",
+      "draw_date": "2026-02-04",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        4,
+        10,
+        13,
+        17
+      ],
+      "truth_front5_index": 77555,
+      "truth_front5_rank": 167345,
+      "truth_front5_score": -16.873802
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26015",
+      "draw_date": "2026-02-04",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        4,
+        10,
+        13,
+        17
+      ],
+      "truth_front5_index": 77555,
+      "truth_front5_rank": 226656,
+      "truth_front5_score": -16.84901
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26015",
+      "draw_date": "2026-02-04",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        4,
+        10,
+        13,
+        17
+      ],
+      "truth_front5_index": 77555,
+      "truth_front5_rank": 72618,
+      "truth_front5_score": -14.66545
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26015",
+      "draw_date": "2026-02-04",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        4,
+        10,
+        13,
+        17
+      ],
+      "truth_front5_index": 77555,
+      "truth_front5_rank": 167345,
+      "truth_front5_score": -16.873802
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26015",
+      "draw_date": "2026-02-04",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        4,
+        10,
+        13,
+        17
+      ],
+      "truth_front5_index": 77555,
+      "truth_front5_rank": 226656,
+      "truth_front5_score": -16.84901
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26016",
+      "draw_date": "2026-02-07",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        9,
+        12,
+        19,
+        24
+      ],
+      "truth_front5_index": 292461,
+      "truth_front5_rank": 265750,
+      "truth_front5_score": -18.601837
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26016",
+      "draw_date": "2026-02-07",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        9,
+        12,
+        19,
+        24
+      ],
+      "truth_front5_index": 292461,
+      "truth_front5_rank": 265750,
+      "truth_front5_score": -18.601837
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26016",
+      "draw_date": "2026-02-07",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        9,
+        12,
+        19,
+        24
+      ],
+      "truth_front5_index": 292461,
+      "truth_front5_rank": 191436,
+      "truth_front5_score": -17.90917
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26016",
+      "draw_date": "2026-02-07",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        9,
+        12,
+        19,
+        24
+      ],
+      "truth_front5_index": 292461,
+      "truth_front5_rank": 197885,
+      "truth_front5_score": -17.099586
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26016",
+      "draw_date": "2026-02-07",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        9,
+        12,
+        19,
+        24
+      ],
+      "truth_front5_index": 292461,
+      "truth_front5_rank": 220703,
+      "truth_front5_score": -16.796738
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26016",
+      "draw_date": "2026-02-07",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        9,
+        12,
+        19,
+        24
+      ],
+      "truth_front5_index": 292461,
+      "truth_front5_rank": 276583,
+      "truth_front5_score": -17.703875
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26016",
+      "draw_date": "2026-02-07",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        9,
+        12,
+        19,
+        24
+      ],
+      "truth_front5_index": 292461,
+      "truth_front5_rank": 197885,
+      "truth_front5_score": -17.099586
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26016",
+      "draw_date": "2026-02-07",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        9,
+        12,
+        19,
+        24
+      ],
+      "truth_front5_index": 292461,
+      "truth_front5_rank": 220703,
+      "truth_front5_score": -16.796738
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26017",
+      "draw_date": "2026-02-09",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        5,
+        10,
+        23,
+        31
+      ],
+      "truth_front5_index": 29896,
+      "truth_front5_rank": 74185,
+      "truth_front5_score": -17.517237
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26017",
+      "draw_date": "2026-02-09",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        5,
+        10,
+        23,
+        31
+      ],
+      "truth_front5_index": 29896,
+      "truth_front5_rank": 74185,
+      "truth_front5_score": -17.517237
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26017",
+      "draw_date": "2026-02-09",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        5,
+        10,
+        23,
+        31
+      ],
+      "truth_front5_index": 29896,
+      "truth_front5_rank": 156383,
+      "truth_front5_score": -17.611406
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26017",
+      "draw_date": "2026-02-09",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        5,
+        10,
+        23,
+        31
+      ],
+      "truth_front5_index": 29896,
+      "truth_front5_rank": 163779,
+      "truth_front5_score": -16.772871
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26017",
+      "draw_date": "2026-02-09",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        5,
+        10,
+        23,
+        31
+      ],
+      "truth_front5_index": 29896,
+      "truth_front5_rank": 170910,
+      "truth_front5_score": -16.247831
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26017",
+      "draw_date": "2026-02-09",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        5,
+        10,
+        23,
+        31
+      ],
+      "truth_front5_index": 29896,
+      "truth_front5_rank": 104537,
+      "truth_front5_score": -14.811233
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26017",
+      "draw_date": "2026-02-09",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        5,
+        10,
+        23,
+        31
+      ],
+      "truth_front5_index": 29896,
+      "truth_front5_rank": 163779,
+      "truth_front5_score": -16.772871
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26017",
+      "draw_date": "2026-02-09",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        5,
+        10,
+        23,
+        31
+      ],
+      "truth_front5_index": 29896,
+      "truth_front5_rank": 170910,
+      "truth_front5_score": -16.247831
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26018",
+      "draw_date": "2026-02-11",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        19,
+        30,
+        35
+      ],
+      "truth_front5_index": 217137,
+      "truth_front5_rank": 194718,
+      "truth_front5_score": -18.130196
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26018",
+      "draw_date": "2026-02-11",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        19,
+        30,
+        35
+      ],
+      "truth_front5_index": 217137,
+      "truth_front5_rank": 194718,
+      "truth_front5_score": -18.130196
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26018",
+      "draw_date": "2026-02-11",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        19,
+        30,
+        35
+      ],
+      "truth_front5_index": 217137,
+      "truth_front5_rank": 140885,
+      "truth_front5_score": -17.493166
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26018",
+      "draw_date": "2026-02-11",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        19,
+        30,
+        35
+      ],
+      "truth_front5_index": 217137,
+      "truth_front5_rank": 120444,
+      "truth_front5_score": -16.42061
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26018",
+      "draw_date": "2026-02-11",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        19,
+        30,
+        35
+      ],
+      "truth_front5_index": 217137,
+      "truth_front5_rank": 114399,
+      "truth_front5_score": -15.649171
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26018",
+      "draw_date": "2026-02-11",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        19,
+        30,
+        35
+      ],
+      "truth_front5_index": 217137,
+      "truth_front5_rank": 178628,
+      "truth_front5_score": -15.609409
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26018",
+      "draw_date": "2026-02-11",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        19,
+        30,
+        35
+      ],
+      "truth_front5_index": 217137,
+      "truth_front5_rank": 120444,
+      "truth_front5_score": -16.42061
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26018",
+      "draw_date": "2026-02-11",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        19,
+        30,
+        35
+      ],
+      "truth_front5_index": 217137,
+      "truth_front5_rank": 114399,
+      "truth_front5_score": -15.64917
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26019",
+      "draw_date": "2026-02-25",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        12,
+        13,
+        14,
+        16,
+        31
+      ],
+      "truth_front5_index": 48248,
+      "truth_front5_rank": 53769,
+      "truth_front5_score": -17.380638
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26019",
+      "draw_date": "2026-02-25",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        12,
+        13,
+        14,
+        16,
+        31
+      ],
+      "truth_front5_index": 48248,
+      "truth_front5_rank": 53769,
+      "truth_front5_score": -17.380638
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26019",
+      "draw_date": "2026-02-25",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        12,
+        13,
+        14,
+        16,
+        31
+      ],
+      "truth_front5_index": 48248,
+      "truth_front5_rank": 284736,
+      "truth_front5_score": -18.863546
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26019",
+      "draw_date": "2026-02-25",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        12,
+        13,
+        14,
+        16,
+        31
+      ],
+      "truth_front5_index": 48248,
+      "truth_front5_rank": 316013,
+      "truth_front5_score": -19.410948
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26019",
+      "draw_date": "2026-02-25",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        12,
+        13,
+        14,
+        16,
+        31
+      ],
+      "truth_front5_index": 48248,
+      "truth_front5_rank": 311133,
+      "truth_front5_score": -18.810274
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26019",
+      "draw_date": "2026-02-25",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        12,
+        13,
+        14,
+        16,
+        31
+      ],
+      "truth_front5_index": 48248,
+      "truth_front5_rank": 306064,
+      "truth_front5_score": -17.876911
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26019",
+      "draw_date": "2026-02-25",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        12,
+        13,
+        14,
+        16,
+        31
+      ],
+      "truth_front5_index": 48248,
+      "truth_front5_rank": 316013,
+      "truth_front5_score": -19.410948
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26019",
+      "draw_date": "2026-02-25",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        12,
+        13,
+        14,
+        16,
+        31
+      ],
+      "truth_front5_index": 48248,
+      "truth_front5_rank": 311133,
+      "truth_front5_score": -18.810274
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26020",
+      "draw_date": "2026-02-28",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        10,
+        21,
+        23,
+        29
+      ],
+      "truth_front5_index": 203672,
+      "truth_front5_rank": 106245,
+      "truth_front5_score": -17.683008
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26020",
+      "draw_date": "2026-02-28",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        10,
+        21,
+        23,
+        29
+      ],
+      "truth_front5_index": 203672,
+      "truth_front5_rank": 106245,
+      "truth_front5_score": -17.683008
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26020",
+      "draw_date": "2026-02-28",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        10,
+        21,
+        23,
+        29
+      ],
+      "truth_front5_index": 203672,
+      "truth_front5_rank": 85603,
+      "truth_front5_score": -17.055029
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26020",
+      "draw_date": "2026-02-28",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        10,
+        21,
+        23,
+        29
+      ],
+      "truth_front5_index": 203672,
+      "truth_front5_rank": 70091,
+      "truth_front5_score": -15.992681
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26020",
+      "draw_date": "2026-02-28",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        10,
+        21,
+        23,
+        29
+      ],
+      "truth_front5_index": 203672,
+      "truth_front5_rank": 90522,
+      "truth_front5_score": -15.399673
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26020",
+      "draw_date": "2026-02-28",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        10,
+        21,
+        23,
+        29
+      ],
+      "truth_front5_index": 203672,
+      "truth_front5_rank": 46237,
+      "truth_front5_score": -14.013694
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26020",
+      "draw_date": "2026-02-28",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        10,
+        21,
+        23,
+        29
+      ],
+      "truth_front5_index": 203672,
+      "truth_front5_rank": 70091,
+      "truth_front5_score": -15.992681
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26020",
+      "draw_date": "2026-02-28",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        1,
+        10,
+        21,
+        23,
+        29
+      ],
+      "truth_front5_index": 203672,
+      "truth_front5_rank": 90522,
+      "truth_front5_score": -15.399673
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26021",
+      "draw_date": "2026-03-02",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        8,
+        12,
+        14,
+        17
+      ],
+      "truth_front5_index": 191701,
+      "truth_front5_rank": 171174,
+      "truth_front5_score": -18.019222
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26021",
+      "draw_date": "2026-03-02",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        8,
+        12,
+        14,
+        17
+      ],
+      "truth_front5_index": 191701,
+      "truth_front5_rank": 171174,
+      "truth_front5_score": -18.019222
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26021",
+      "draw_date": "2026-03-02",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        8,
+        12,
+        14,
+        17
+      ],
+      "truth_front5_index": 191701,
+      "truth_front5_rank": 125713,
+      "truth_front5_score": -17.381557
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26021",
+      "draw_date": "2026-03-02",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        8,
+        12,
+        14,
+        17
+      ],
+      "truth_front5_index": 191701,
+      "truth_front5_rank": 98834,
+      "truth_front5_score": -16.251406
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26021",
+      "draw_date": "2026-03-02",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        8,
+        12,
+        14,
+        17
+      ],
+      "truth_front5_index": 191701,
+      "truth_front5_rank": 70451,
+      "truth_front5_score": -15.163103
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26021",
+      "draw_date": "2026-03-02",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        8,
+        12,
+        14,
+        17
+      ],
+      "truth_front5_index": 191701,
+      "truth_front5_rank": 80173,
+      "truth_front5_score": -14.396122
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26021",
+      "draw_date": "2026-03-02",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        8,
+        12,
+        14,
+        17
+      ],
+      "truth_front5_index": 191701,
+      "truth_front5_rank": 98834,
+      "truth_front5_score": -16.251406
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26021",
+      "draw_date": "2026-03-02",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        8,
+        12,
+        14,
+        17
+      ],
+      "truth_front5_index": 191701,
+      "truth_front5_rank": 70451,
+      "truth_front5_score": -15.163103
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26022",
+      "draw_date": "2026-03-04",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        9,
+        10,
+        18,
+        26
+      ],
+      "truth_front5_index": 311638,
+      "truth_front5_rank": 26699,
+      "truth_front5_score": -17.137737
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26022",
+      "draw_date": "2026-03-04",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        9,
+        10,
+        18,
+        26
+      ],
+      "truth_front5_index": 311638,
+      "truth_front5_rank": 26699,
+      "truth_front5_score": -17.137737
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26022",
+      "draw_date": "2026-03-04",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        9,
+        10,
+        18,
+        26
+      ],
+      "truth_front5_index": 311638,
+      "truth_front5_rank": 40457,
+      "truth_front5_score": -16.444592
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26022",
+      "draw_date": "2026-03-04",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        9,
+        10,
+        18,
+        26
+      ],
+      "truth_front5_index": 311638,
+      "truth_front5_rank": 60195,
+      "truth_front5_score": -15.818396
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26022",
+      "draw_date": "2026-03-04",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        9,
+        10,
+        18,
+        26
+      ],
+      "truth_front5_index": 311638,
+      "truth_front5_rank": 35934,
+      "truth_front5_score": -14.616872
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26022",
+      "draw_date": "2026-03-04",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        9,
+        10,
+        18,
+        26
+      ],
+      "truth_front5_index": 311638,
+      "truth_front5_rank": 76495,
+      "truth_front5_score": -14.377792
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26022",
+      "draw_date": "2026-03-04",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        9,
+        10,
+        18,
+        26
+      ],
+      "truth_front5_index": 311638,
+      "truth_front5_rank": 60195,
+      "truth_front5_score": -15.818396
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26022",
+      "draw_date": "2026-03-04",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        5,
+        9,
+        10,
+        18,
+        26
+      ],
+      "truth_front5_index": 311638,
+      "truth_front5_rank": 35934,
+      "truth_front5_score": -14.616872
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26023",
+      "draw_date": "2026-03-07",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        25,
+        26,
+        27,
+        28
+      ],
+      "truth_front5_index": 324582,
+      "truth_front5_rank": 172255,
+      "truth_front5_score": -18.04121
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26023",
+      "draw_date": "2026-03-07",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        25,
+        26,
+        27,
+        28
+      ],
+      "truth_front5_index": 324582,
+      "truth_front5_rank": 172255,
+      "truth_front5_score": -18.04121
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26023",
+      "draw_date": "2026-03-07",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        25,
+        26,
+        27,
+        28
+      ],
+      "truth_front5_index": 324582,
+      "truth_front5_rank": 318080,
+      "truth_front5_score": -19.87166
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26023",
+      "draw_date": "2026-03-07",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        25,
+        26,
+        27,
+        28
+      ],
+      "truth_front5_index": 324582,
+      "truth_front5_rank": 324411,
+      "truth_front5_score": -21.79858
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26023",
+      "draw_date": "2026-03-07",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        25,
+        26,
+        27,
+        28
+      ],
+      "truth_front5_index": 324582,
+      "truth_front5_rank": 322480,
+      "truth_front5_score": -20.355694
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26023",
+      "draw_date": "2026-03-07",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        25,
+        26,
+        27,
+        28
+      ],
+      "truth_front5_index": 324582,
+      "truth_front5_rank": 324598,
+      "truth_front5_score": -23.044567
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26023",
+      "draw_date": "2026-03-07",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        25,
+        26,
+        27,
+        28
+      ],
+      "truth_front5_index": 324582,
+      "truth_front5_rank": 324411,
+      "truth_front5_score": -21.79858
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26023",
+      "draw_date": "2026-03-07",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        25,
+        26,
+        27,
+        28
+      ],
+      "truth_front5_index": 324582,
+      "truth_front5_rank": 322480,
+      "truth_front5_score": -20.355694
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26024",
+      "draw_date": "2026-03-09",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        8,
+        10,
+        21
+      ],
+      "truth_front5_index": 127914,
+      "truth_front5_rank": 63342,
+      "truth_front5_score": -17.436594
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26024",
+      "draw_date": "2026-03-09",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        8,
+        10,
+        21
+      ],
+      "truth_front5_index": 127914,
+      "truth_front5_rank": 63342,
+      "truth_front5_score": -17.436594
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26024",
+      "draw_date": "2026-03-09",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        8,
+        10,
+        21
+      ],
+      "truth_front5_index": 127914,
+      "truth_front5_rank": 146820,
+      "truth_front5_score": -17.542624
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26024",
+      "draw_date": "2026-03-09",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        8,
+        10,
+        21
+      ],
+      "truth_front5_index": 127914,
+      "truth_front5_rank": 120412,
+      "truth_front5_score": -16.446932
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26024",
+      "draw_date": "2026-03-09",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        8,
+        10,
+        21
+      ],
+      "truth_front5_index": 127914,
+      "truth_front5_rank": 121460,
+      "truth_front5_score": -15.696395
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26024",
+      "draw_date": "2026-03-09",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        8,
+        10,
+        21
+      ],
+      "truth_front5_index": 127914,
+      "truth_front5_rank": 59651,
+      "truth_front5_score": -14.214901
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26024",
+      "draw_date": "2026-03-09",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        8,
+        10,
+        21
+      ],
+      "truth_front5_index": 127914,
+      "truth_front5_rank": 120412,
+      "truth_front5_score": -16.446932
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26024",
+      "draw_date": "2026-03-09",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        4,
+        8,
+        10,
+        21
+      ],
+      "truth_front5_index": 127914,
+      "truth_front5_rank": 121460,
+      "truth_front5_score": -15.696395
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26025",
+      "draw_date": "2026-03-11",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        15,
+        24,
+        28,
+        29
+      ],
+      "truth_front5_index": 304391,
+      "truth_front5_rank": 238611,
+      "truth_front5_score": -18.414057
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26025",
+      "draw_date": "2026-03-11",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        15,
+        24,
+        28,
+        29
+      ],
+      "truth_front5_index": 304391,
+      "truth_front5_rank": 238611,
+      "truth_front5_score": -18.414057
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26025",
+      "draw_date": "2026-03-11",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        15,
+        24,
+        28,
+        29
+      ],
+      "truth_front5_index": 304391,
+      "truth_front5_rank": 34944,
+      "truth_front5_score": -16.337818
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26025",
+      "draw_date": "2026-03-11",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        15,
+        24,
+        28,
+        29
+      ],
+      "truth_front5_index": 304391,
+      "truth_front5_rank": 43042,
+      "truth_front5_score": -15.605631
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26025",
+      "draw_date": "2026-03-11",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        15,
+        24,
+        28,
+        29
+      ],
+      "truth_front5_index": 304391,
+      "truth_front5_rank": 70488,
+      "truth_front5_score": -15.043301
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26025",
+      "draw_date": "2026-03-11",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        15,
+        24,
+        28,
+        29
+      ],
+      "truth_front5_index": 304391,
+      "truth_front5_rank": 104963,
+      "truth_front5_score": -14.754008
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26025",
+      "draw_date": "2026-03-11",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        15,
+        24,
+        28,
+        29
+      ],
+      "truth_front5_index": 304391,
+      "truth_front5_rank": 43042,
+      "truth_front5_score": -15.605631
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26025",
+      "draw_date": "2026-03-11",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        15,
+        24,
+        28,
+        29
+      ],
+      "truth_front5_index": 304391,
+      "truth_front5_rank": 70488,
+      "truth_front5_score": -15.043301
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26026",
+      "draw_date": "2026-03-14",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        10,
+        11,
+        22,
+        26,
+        32
+      ],
+      "truth_front5_index": 35030,
+      "truth_front5_rank": 192311,
+      "truth_front5_score": -18.125502
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26026",
+      "draw_date": "2026-03-14",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        10,
+        11,
+        22,
+        26,
+        32
+      ],
+      "truth_front5_index": 35030,
+      "truth_front5_rank": 192311,
+      "truth_front5_score": -18.125502
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26026",
+      "draw_date": "2026-03-14",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        10,
+        11,
+        22,
+        26,
+        32
+      ],
+      "truth_front5_index": 35030,
+      "truth_front5_rank": 207920,
+      "truth_front5_score": -18.028658
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26026",
+      "draw_date": "2026-03-14",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        10,
+        11,
+        22,
+        26,
+        32
+      ],
+      "truth_front5_index": 35030,
+      "truth_front5_rank": 208254,
+      "truth_front5_score": -17.217278
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26026",
+      "draw_date": "2026-03-14",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        10,
+        11,
+        22,
+        26,
+        32
+      ],
+      "truth_front5_index": 35030,
+      "truth_front5_rank": 155013,
+      "truth_front5_score": -15.984204
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26026",
+      "draw_date": "2026-03-14",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        10,
+        11,
+        22,
+        26,
+        32
+      ],
+      "truth_front5_index": 35030,
+      "truth_front5_rank": 190430,
+      "truth_front5_score": -15.617963
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26026",
+      "draw_date": "2026-03-14",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        10,
+        11,
+        22,
+        26,
+        32
+      ],
+      "truth_front5_index": 35030,
+      "truth_front5_rank": 208254,
+      "truth_front5_score": -17.217278
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26026",
+      "draw_date": "2026-03-14",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        10,
+        11,
+        22,
+        26,
+        32
+      ],
+      "truth_front5_index": 35030,
+      "truth_front5_rank": 155013,
+      "truth_front5_score": -15.984204
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26027",
+      "draw_date": "2026-03-16",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "truth_front5_index": 235991,
+      "truth_front5_rank": 12720,
+      "truth_front5_score": -16.963514
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26027",
+      "draw_date": "2026-03-16",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "truth_front5_index": 235991,
+      "truth_front5_rank": 12720,
+      "truth_front5_score": -16.963514
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26027",
+      "draw_date": "2026-03-16",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "truth_front5_index": 235991,
+      "truth_front5_rank": 52567,
+      "truth_front5_score": -16.806496
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26027",
+      "draw_date": "2026-03-16",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "truth_front5_index": 235991,
+      "truth_front5_rank": 275567,
+      "truth_front5_score": -18.040268
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26027",
+      "draw_date": "2026-03-16",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "truth_front5_index": 235991,
+      "truth_front5_rank": 237095,
+      "truth_front5_score": -16.98015
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26027",
+      "draw_date": "2026-03-16",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "truth_front5_index": 235991,
+      "truth_front5_rank": 300463,
+      "truth_front5_score": -17.646006
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26027",
+      "draw_date": "2026-03-16",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "truth_front5_index": 235991,
+      "truth_front5_rank": 275567,
+      "truth_front5_score": -18.040268
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26027",
+      "draw_date": "2026-03-16",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        10,
+        11,
+        12,
+        16
+      ],
+      "truth_front5_index": 235991,
+      "truth_front5_rank": 237095,
+      "truth_front5_score": -16.98015
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26028",
+      "draw_date": "2026-03-18",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        15,
+        27,
+        29,
+        30,
+        34
+      ],
+      "truth_front5_index": 273434,
+      "truth_front5_rank": 308843,
+      "truth_front5_score": -19.139622
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26028",
+      "draw_date": "2026-03-18",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        15,
+        27,
+        29,
+        30,
+        34
+      ],
+      "truth_front5_index": 273434,
+      "truth_front5_rank": 308843,
+      "truth_front5_score": -19.139622
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26028",
+      "draw_date": "2026-03-18",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        15,
+        27,
+        29,
+        30,
+        34
+      ],
+      "truth_front5_index": 273434,
+      "truth_front5_rank": 269631,
+      "truth_front5_score": -18.683479
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26028",
+      "draw_date": "2026-03-18",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        15,
+        27,
+        29,
+        30,
+        34
+      ],
+      "truth_front5_index": 273434,
+      "truth_front5_rank": 262956,
+      "truth_front5_score": -17.880507
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26028",
+      "draw_date": "2026-03-18",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        15,
+        27,
+        29,
+        30,
+        34
+      ],
+      "truth_front5_index": 273434,
+      "truth_front5_rank": 258019,
+      "truth_front5_score": -17.265873
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26028",
+      "draw_date": "2026-03-18",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        15,
+        27,
+        29,
+        30,
+        34
+      ],
+      "truth_front5_index": 273434,
+      "truth_front5_rank": 156411,
+      "truth_front5_score": -15.2438
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26028",
+      "draw_date": "2026-03-18",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        15,
+        27,
+        29,
+        30,
+        34
+      ],
+      "truth_front5_index": 273434,
+      "truth_front5_rank": 262956,
+      "truth_front5_score": -17.880507
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26028",
+      "draw_date": "2026-03-18",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        15,
+        27,
+        29,
+        30,
+        34
+      ],
+      "truth_front5_index": 273434,
+      "truth_front5_rank": 258019,
+      "truth_front5_score": -17.265873
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26029",
+      "draw_date": "2026-03-21",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        17,
+        33,
+        35
+      ],
+      "truth_front5_index": 84568,
+      "truth_front5_rank": 219290,
+      "truth_front5_score": -18.22843
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26029",
+      "draw_date": "2026-03-21",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        17,
+        33,
+        35
+      ],
+      "truth_front5_index": 84568,
+      "truth_front5_rank": 219290,
+      "truth_front5_score": -18.22843
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26029",
+      "draw_date": "2026-03-21",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        17,
+        33,
+        35
+      ],
+      "truth_front5_index": 84568,
+      "truth_front5_rank": 293874,
+      "truth_front5_score": -18.985083
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26029",
+      "draw_date": "2026-03-21",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        17,
+        33,
+        35
+      ],
+      "truth_front5_index": 84568,
+      "truth_front5_rank": 276986,
+      "truth_front5_score": -18.061022
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26029",
+      "draw_date": "2026-03-21",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        17,
+        33,
+        35
+      ],
+      "truth_front5_index": 84568,
+      "truth_front5_rank": 279496,
+      "truth_front5_score": -17.734781
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26029",
+      "draw_date": "2026-03-21",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        17,
+        33,
+        35
+      ],
+      "truth_front5_index": 84568,
+      "truth_front5_rank": 269755,
+      "truth_front5_score": -16.813911
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26029",
+      "draw_date": "2026-03-21",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        17,
+        33,
+        35
+      ],
+      "truth_front5_index": 84568,
+      "truth_front5_rank": 276986,
+      "truth_front5_score": -18.061022
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26029",
+      "draw_date": "2026-03-21",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        5,
+        17,
+        33,
+        35
+      ],
+      "truth_front5_index": 84568,
+      "truth_front5_rank": 279496,
+      "truth_front5_score": -17.734781
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_front5_index": 131341,
+      "truth_front5_rank": 258624,
+      "truth_front5_score": -18.44198
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_front5_index": 131341,
+      "truth_front5_rank": 258624,
+      "truth_front5_score": -18.44198,
+      "near_front": [
+        2,
+        5,
+        13,
+        22,
+        28
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "entity_structure_first",
+      "near_front5_rank_same_candidate": 82766,
+      "near_front5_score_same_candidate": -17.565601,
+      "near_minus_truth_front5_score": 0.876379
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_front5_index": 131341,
+      "truth_front5_rank": 253685,
+      "truth_front5_score": -18.324446,
+      "near_front": [
+        2,
+        5,
+        13,
+        22,
+        28
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "entity_structure_first",
+      "near_front5_rank_same_candidate": 773,
+      "near_front5_score_same_candidate": -14.082621,
+      "near_minus_truth_front5_score": 4.241825
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_front5_index": 131341,
+      "truth_front5_rank": 226117,
+      "truth_front5_score": -17.276117,
+      "near_front": [
+        2,
+        5,
+        13,
+        22,
+        28
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "entity_structure_first",
+      "near_front5_rank_same_candidate": 536,
+      "near_front5_score_same_candidate": -13.03429,
+      "near_minus_truth_front5_score": 4.241827
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_front5_index": 131341,
+      "truth_front5_rank": 167776,
+      "truth_front5_score": -16.06958,
+      "near_front": [
+        2,
+        5,
+        13,
+        22,
+        28
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "entity_structure_first",
+      "near_front5_rank_same_candidate": 304,
+      "near_front5_score_same_candidate": -11.827755,
+      "near_minus_truth_front5_score": 4.241825
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_front5_index": 131341,
+      "truth_front5_rank": 87226,
+      "truth_front5_score": -14.558575,
+      "near_front": [
+        2,
+        5,
+        13,
+        22,
+        28
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "entity_structure_first",
+      "near_front5_rank_same_candidate": 241,
+      "near_front5_score_same_candidate": -10.993198,
+      "near_minus_truth_front5_score": 3.565376
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_front5_index": 131341,
+      "truth_front5_rank": 226117,
+      "truth_front5_score": -17.276117,
+      "near_front": [
+        2,
+        5,
+        13,
+        22,
+        28
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "entity_structure_first",
+      "near_front5_rank_same_candidate": 536,
+      "near_front5_score_same_candidate": -13.03429,
+      "near_minus_truth_front5_score": 4.241827
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_front5_index": 131341,
+      "truth_front5_rank": 167776,
+      "truth_front5_score": -16.06958,
+      "near_front": [
+        2,
+        5,
+        13,
+        22,
+        28
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "entity_structure_first",
+      "near_front5_rank_same_candidate": 304,
+      "near_front5_score_same_candidate": -11.827755,
+      "near_minus_truth_front5_score": 4.241825
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26031",
+      "draw_date": "2026-03-25",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        8,
+        22,
+        29,
+        34
+      ],
+      "truth_front5_index": 310454,
+      "truth_front5_rank": 243753,
+      "truth_front5_score": -18.327763
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26031",
+      "draw_date": "2026-03-25",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        8,
+        22,
+        29,
+        34
+      ],
+      "truth_front5_index": 310454,
+      "truth_front5_rank": 243753,
+      "truth_front5_score": -18.327763
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26031",
+      "draw_date": "2026-03-25",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        8,
+        22,
+        29,
+        34
+      ],
+      "truth_front5_index": 310454,
+      "truth_front5_rank": 190458,
+      "truth_front5_score": -17.808641
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26031",
+      "draw_date": "2026-03-25",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        8,
+        22,
+        29,
+        34
+      ],
+      "truth_front5_index": 310454,
+      "truth_front5_rank": 150242,
+      "truth_front5_score": -16.682846
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26031",
+      "draw_date": "2026-03-25",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        8,
+        22,
+        29,
+        34
+      ],
+      "truth_front5_index": 310454,
+      "truth_front5_rank": 112734,
+      "truth_front5_score": -15.630792
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26031",
+      "draw_date": "2026-03-25",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        8,
+        22,
+        29,
+        34
+      ],
+      "truth_front5_index": 310454,
+      "truth_front5_rank": 175172,
+      "truth_front5_score": -15.474487
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26031",
+      "draw_date": "2026-03-25",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        8,
+        22,
+        29,
+        34
+      ],
+      "truth_front5_index": 310454,
+      "truth_front5_rank": 150242,
+      "truth_front5_score": -16.682846
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26031",
+      "draw_date": "2026-03-25",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        8,
+        22,
+        29,
+        34
+      ],
+      "truth_front5_index": 310454,
+      "truth_front5_rank": 112734,
+      "truth_front5_score": -15.630792
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26032",
+      "draw_date": "2026-03-28",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        4,
+        19,
+        26,
+        32
+      ],
+      "truth_front5_index": 245189,
+      "truth_front5_rank": 175343,
+      "truth_front5_score": -17.969246
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26032",
+      "draw_date": "2026-03-28",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        4,
+        19,
+        26,
+        32
+      ],
+      "truth_front5_index": 245189,
+      "truth_front5_rank": 175343,
+      "truth_front5_score": -17.969246
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26032",
+      "draw_date": "2026-03-28",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        4,
+        19,
+        26,
+        32
+      ],
+      "truth_front5_index": 245189,
+      "truth_front5_rank": 205070,
+      "truth_front5_score": -17.874992
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26032",
+      "draw_date": "2026-03-28",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        4,
+        19,
+        26,
+        32
+      ],
+      "truth_front5_index": 245189,
+      "truth_front5_rank": 222048,
+      "truth_front5_score": -17.171759
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26032",
+      "draw_date": "2026-03-28",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        4,
+        19,
+        26,
+        32
+      ],
+      "truth_front5_index": 245189,
+      "truth_front5_rank": 237320,
+      "truth_front5_score": -16.719982
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26032",
+      "draw_date": "2026-03-28",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        4,
+        19,
+        26,
+        32
+      ],
+      "truth_front5_index": 245189,
+      "truth_front5_rank": 124801,
+      "truth_front5_score": -14.861032
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26032",
+      "draw_date": "2026-03-28",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        4,
+        19,
+        26,
+        32
+      ],
+      "truth_front5_index": 245189,
+      "truth_front5_rank": 222048,
+      "truth_front5_score": -17.171759
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26032",
+      "draw_date": "2026-03-28",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        3,
+        4,
+        19,
+        26,
+        32
+      ],
+      "truth_front5_index": 245189,
+      "truth_front5_rank": 237320,
+      "truth_front5_score": -16.719982
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_front5_index": 321584,
+      "truth_front5_rank": 19845,
+      "truth_front5_score": -17.114491
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_front5_index": 321584,
+      "truth_front5_rank": 19845,
+      "truth_front5_score": -17.114491,
+      "near_front": [
+        3,
+        4,
+        5,
+        9,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 83,
+      "near_front5_score_same_candidate": -16.327349,
+      "near_minus_truth_front5_score": 0.787142
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_front5_index": 321584,
+      "truth_front5_rank": 62463,
+      "truth_front5_score": -16.920992,
+      "near_front": [
+        3,
+        4,
+        5,
+        9,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 296,
+      "near_front5_score_same_candidate": -13.709009,
+      "near_minus_truth_front5_score": 3.211983
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_front5_index": 321584,
+      "truth_front5_rank": 45681,
+      "truth_front5_score": -15.759623,
+      "near_front": [
+        3,
+        4,
+        5,
+        9,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 8947,
+      "near_front5_score_same_candidate": -14.100135,
+      "near_minus_truth_front5_score": 1.659488
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_front5_index": 321584,
+      "truth_front5_rank": 33331,
+      "truth_front5_score": -14.66708,
+      "near_front": [
+        3,
+        4,
+        5,
+        9,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 5356,
+      "near_front5_score_same_candidate": -13.015463,
+      "near_minus_truth_front5_score": 1.651617
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_front5_index": 321584,
+      "truth_front5_rank": 115823,
+      "truth_front5_score": -14.8548,
+      "near_front": [
+        3,
+        4,
+        5,
+        9,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 10882,
+      "near_front5_score_same_candidate": -12.705317,
+      "near_minus_truth_front5_score": 2.149483
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_front5_index": 321584,
+      "truth_front5_rank": 45681,
+      "truth_front5_score": -15.759623,
+      "near_front": [
+        3,
+        4,
+        5,
+        9,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 8947,
+      "near_front5_score_same_candidate": -14.100135,
+      "near_minus_truth_front5_score": 1.659488
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": true,
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_front5_index": 321584,
+      "truth_front5_rank": 33331,
+      "truth_front5_score": -14.66708,
+      "near_front": [
+        3,
+        4,
+        5,
+        9,
+        18
+      ],
+      "near_front_hits": 4,
+      "near_candidate_id": "baseline_window",
+      "near_front5_rank_same_candidate": 5356,
+      "near_front5_score_same_candidate": -13.015463,
+      "near_minus_truth_front5_score": 1.651617
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26034",
+      "draw_date": "2026-04-01",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        11,
+        12,
+        25,
+        26,
+        27
+      ],
+      "truth_front5_index": 113473,
+      "truth_front5_rank": 218191,
+      "truth_front5_score": -18.213097
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26034",
+      "draw_date": "2026-04-01",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        11,
+        12,
+        25,
+        26,
+        27
+      ],
+      "truth_front5_index": 113473,
+      "truth_front5_rank": 218191,
+      "truth_front5_score": -18.213097
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26034",
+      "draw_date": "2026-04-01",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        11,
+        12,
+        25,
+        26,
+        27
+      ],
+      "truth_front5_index": 113473,
+      "truth_front5_rank": 207059,
+      "truth_front5_score": -17.938997
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26034",
+      "draw_date": "2026-04-01",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        11,
+        12,
+        25,
+        26,
+        27
+      ],
+      "truth_front5_index": 113473,
+      "truth_front5_rank": 318773,
+      "truth_front5_score": -19.865917
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26034",
+      "draw_date": "2026-04-01",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        11,
+        12,
+        25,
+        26,
+        27
+      ],
+      "truth_front5_index": 113473,
+      "truth_front5_rank": 314799,
+      "truth_front5_score": -19.122854
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26034",
+      "draw_date": "2026-04-01",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        11,
+        12,
+        25,
+        26,
+        27
+      ],
+      "truth_front5_index": 113473,
+      "truth_front5_rank": 300237,
+      "truth_front5_score": -17.563393
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26034",
+      "draw_date": "2026-04-01",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        11,
+        12,
+        25,
+        26,
+        27
+      ],
+      "truth_front5_index": 113473,
+      "truth_front5_rank": 318773,
+      "truth_front5_score": -19.865917
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26034",
+      "draw_date": "2026-04-01",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        11,
+        12,
+        25,
+        26,
+        27
+      ],
+      "truth_front5_index": 113473,
+      "truth_front5_rank": 314799,
+      "truth_front5_score": -19.122854
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26035",
+      "draw_date": "2026-04-04",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        22,
+        30,
+        33,
+        34
+      ],
+      "truth_front5_index": 8595,
+      "truth_front5_rank": 273480,
+      "truth_front5_score": -18.533226
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26035",
+      "draw_date": "2026-04-04",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        22,
+        30,
+        33,
+        34
+      ],
+      "truth_front5_index": 8595,
+      "truth_front5_rank": 273480,
+      "truth_front5_score": -18.533226
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26035",
+      "draw_date": "2026-04-04",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        22,
+        30,
+        33,
+        34
+      ],
+      "truth_front5_index": 8595,
+      "truth_front5_rank": 27371,
+      "truth_front5_score": -16.173685
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26035",
+      "draw_date": "2026-04-04",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        22,
+        30,
+        33,
+        34
+      ],
+      "truth_front5_index": 8595,
+      "truth_front5_rank": 30133,
+      "truth_front5_score": -15.441139
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26035",
+      "draw_date": "2026-04-04",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        22,
+        30,
+        33,
+        34
+      ],
+      "truth_front5_index": 8595,
+      "truth_front5_rank": 25940,
+      "truth_front5_score": -14.531268
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26035",
+      "draw_date": "2026-04-04",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        22,
+        30,
+        33,
+        34
+      ],
+      "truth_front5_index": 8595,
+      "truth_front5_rank": 27418,
+      "truth_front5_score": -13.577966
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26035",
+      "draw_date": "2026-04-04",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        22,
+        30,
+        33,
+        34
+      ],
+      "truth_front5_index": 8595,
+      "truth_front5_rank": 30133,
+      "truth_front5_score": -15.441139
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26035",
+      "draw_date": "2026-04-04",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        2,
+        22,
+        30,
+        33,
+        34
+      ],
+      "truth_front5_index": 8595,
+      "truth_front5_rank": 25940,
+      "truth_front5_score": -14.531268
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26036",
+      "draw_date": "2026-04-06",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        7,
+        16,
+        26,
+        32
+      ],
+      "truth_front5_index": 106293,
+      "truth_front5_rank": 56114,
+      "truth_front5_score": -17.413931
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26036",
+      "draw_date": "2026-04-06",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        7,
+        16,
+        26,
+        32
+      ],
+      "truth_front5_index": 106293,
+      "truth_front5_rank": 56114,
+      "truth_front5_score": -17.413931
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26036",
+      "draw_date": "2026-04-06",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        7,
+        16,
+        26,
+        32
+      ],
+      "truth_front5_index": 106293,
+      "truth_front5_rank": 70200,
+      "truth_front5_score": -17.051878
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26036",
+      "draw_date": "2026-04-06",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        7,
+        16,
+        26,
+        32
+      ],
+      "truth_front5_index": 106293,
+      "truth_front5_rank": 56262,
+      "truth_front5_score": -16.029709
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26036",
+      "draw_date": "2026-04-06",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        7,
+        16,
+        26,
+        32
+      ],
+      "truth_front5_index": 106293,
+      "truth_front5_rank": 98529,
+      "truth_front5_score": -15.635081
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26036",
+      "draw_date": "2026-04-06",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        7,
+        16,
+        26,
+        32
+      ],
+      "truth_front5_index": 106293,
+      "truth_front5_rank": 101342,
+      "truth_front5_score": -14.780226
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26036",
+      "draw_date": "2026-04-06",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        7,
+        16,
+        26,
+        32
+      ],
+      "truth_front5_index": 106293,
+      "truth_front5_rank": 56262,
+      "truth_front5_score": -16.029709
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26036",
+      "draw_date": "2026-04-06",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        4,
+        7,
+        16,
+        26,
+        32
+      ],
+      "truth_front5_index": 106293,
+      "truth_front5_rank": 98529,
+      "truth_front5_score": -15.635081
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26037",
+      "draw_date": "2026-04-08",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        12,
+        13,
+        28,
+        32
+      ],
+      "truth_front5_index": 176679,
+      "truth_front5_rank": 86700,
+      "truth_front5_score": -17.581963
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26037",
+      "draw_date": "2026-04-08",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        12,
+        13,
+        28,
+        32
+      ],
+      "truth_front5_index": 176679,
+      "truth_front5_rank": 86700,
+      "truth_front5_score": -17.581963
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26037",
+      "draw_date": "2026-04-08",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        12,
+        13,
+        28,
+        32
+      ],
+      "truth_front5_index": 176679,
+      "truth_front5_rank": 14279,
+      "truth_front5_score": -15.391706
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26037",
+      "draw_date": "2026-04-08",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        12,
+        13,
+        28,
+        32
+      ],
+      "truth_front5_index": 176679,
+      "truth_front5_rank": 15794,
+      "truth_front5_score": -14.630922
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26037",
+      "draw_date": "2026-04-08",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        12,
+        13,
+        28,
+        32
+      ],
+      "truth_front5_index": 176679,
+      "truth_front5_rank": 15478,
+      "truth_front5_score": -13.912678
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26037",
+      "draw_date": "2026-04-08",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        12,
+        13,
+        28,
+        32
+      ],
+      "truth_front5_index": 176679,
+      "truth_front5_rank": 51112,
+      "truth_front5_score": -14.211295
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26037",
+      "draw_date": "2026-04-08",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        12,
+        13,
+        28,
+        32
+      ],
+      "truth_front5_index": 176679,
+      "truth_front5_rank": 15794,
+      "truth_front5_score": -14.630922
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26037",
+      "draw_date": "2026-04-08",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        7,
+        12,
+        13,
+        28,
+        32
+      ],
+      "truth_front5_index": 176679,
+      "truth_front5_rank": 15478,
+      "truth_front5_score": -13.912678
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26038",
+      "draw_date": "2026-04-11",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        17,
+        21,
+        33,
+        35
+      ],
+      "truth_front5_index": 188997,
+      "truth_front5_rank": 306169,
+      "truth_front5_score": -18.911924
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26038",
+      "draw_date": "2026-04-11",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        17,
+        21,
+        33,
+        35
+      ],
+      "truth_front5_index": 188997,
+      "truth_front5_rank": 306169,
+      "truth_front5_score": -18.911924
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26038",
+      "draw_date": "2026-04-11",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        17,
+        21,
+        33,
+        35
+      ],
+      "truth_front5_index": 188997,
+      "truth_front5_rank": 253472,
+      "truth_front5_score": -18.36014
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26038",
+      "draw_date": "2026-04-11",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        17,
+        21,
+        33,
+        35
+      ],
+      "truth_front5_index": 188997,
+      "truth_front5_rank": 230620,
+      "truth_front5_score": -17.358822
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26038",
+      "draw_date": "2026-04-11",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        17,
+        21,
+        33,
+        35
+      ],
+      "truth_front5_index": 188997,
+      "truth_front5_rank": 240741,
+      "truth_front5_score": -16.85018
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26038",
+      "draw_date": "2026-04-11",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        17,
+        21,
+        33,
+        35
+      ],
+      "truth_front5_index": 188997,
+      "truth_front5_rank": 134575,
+      "truth_front5_score": -15.091324
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26038",
+      "draw_date": "2026-04-11",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        17,
+        21,
+        33,
+        35
+      ],
+      "truth_front5_index": 188997,
+      "truth_front5_rank": 230620,
+      "truth_front5_score": -17.358822
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26038",
+      "draw_date": "2026-04-11",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        8,
+        17,
+        21,
+        33,
+        35
+      ],
+      "truth_front5_index": 188997,
+      "truth_front5_rank": 240741,
+      "truth_front5_score": -16.85018
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26039",
+      "draw_date": "2026-04-13",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        20,
+        26,
+        27
+      ],
+      "truth_front5_index": 276347,
+      "truth_front5_rank": 234827,
+      "truth_front5_score": -18.249741
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26039",
+      "draw_date": "2026-04-13",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        20,
+        26,
+        27
+      ],
+      "truth_front5_index": 276347,
+      "truth_front5_rank": 234827,
+      "truth_front5_score": -18.249741
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26039",
+      "draw_date": "2026-04-13",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        20,
+        26,
+        27
+      ],
+      "truth_front5_index": 276347,
+      "truth_front5_rank": 174942,
+      "truth_front5_score": -17.635685
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26039",
+      "draw_date": "2026-04-13",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        20,
+        26,
+        27
+      ],
+      "truth_front5_index": 276347,
+      "truth_front5_rank": 177887,
+      "truth_front5_score": -16.796392
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26039",
+      "draw_date": "2026-04-13",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        20,
+        26,
+        27
+      ],
+      "truth_front5_index": 276347,
+      "truth_front5_rank": 177432,
+      "truth_front5_score": -16.124573
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26039",
+      "draw_date": "2026-04-13",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        20,
+        26,
+        27
+      ],
+      "truth_front5_index": 276347,
+      "truth_front5_rank": 79092,
+      "truth_front5_score": -14.451451
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26039",
+      "draw_date": "2026-04-13",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        20,
+        26,
+        27
+      ],
+      "truth_front5_index": 276347,
+      "truth_front5_rank": 177887,
+      "truth_front5_score": -16.796392
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26039",
+      "draw_date": "2026-04-13",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        9,
+        11,
+        20,
+        26,
+        27
+      ],
+      "truth_front5_index": 276347,
+      "truth_front5_rank": 177432,
+      "truth_front5_score": -16.124573
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26040",
+      "draw_date": "2026-04-15",
+      "candidate_id": "raw5_direct",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        12,
+        13,
+        21,
+        34
+      ],
+      "truth_front5_index": 48142,
+      "truth_front5_rank": 178493,
+      "truth_front5_score": -17.985722
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26040",
+      "draw_date": "2026-04-15",
+      "candidate_id": "baseline_window",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        12,
+        13,
+        21,
+        34
+      ],
+      "truth_front5_index": 48142,
+      "truth_front5_rank": 178493,
+      "truth_front5_score": -17.985722
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26040",
+      "draw_date": "2026-04-15",
+      "candidate_id": "tail_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        12,
+        13,
+        21,
+        34
+      ],
+      "truth_front5_index": 48142,
+      "truth_front5_rank": 102754,
+      "truth_front5_score": -17.166706
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26040",
+      "draw_date": "2026-04-15",
+      "candidate_id": "entity_structure_first",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        12,
+        13,
+        21,
+        34
+      ],
+      "truth_front5_index": 48142,
+      "truth_front5_rank": 110317,
+      "truth_front5_score": -16.300507
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26040",
+      "draw_date": "2026-04-15",
+      "candidate_id": "repeat_safe",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        12,
+        13,
+        21,
+        34
+      ],
+      "truth_front5_index": 48142,
+      "truth_front5_rank": 100682,
+      "truth_front5_score": -15.469736
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26040",
+      "draw_date": "2026-04-15",
+      "candidate_id": "clean_release_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        12,
+        13,
+        21,
+        34
+      ],
+      "truth_front5_index": 48142,
+      "truth_front5_rank": 76608,
+      "truth_front5_score": -14.406698
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26040",
+      "draw_date": "2026-04-15",
+      "candidate_id": "back_singleton_adjusted",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        12,
+        13,
+        21,
+        34
+      ],
+      "truth_front5_index": 48142,
+      "truth_front5_rank": 110317,
+      "truth_front5_score": -16.300507
+    },
+    {
+      "phase": "validation",
+      "issue_id": "26040",
+      "draw_date": "2026-04-15",
+      "candidate_id": "risk_balanced",
+      "method_id": "front5_score",
+      "is_right_tail_sample": false,
+      "truth_front": [
+        6,
+        12,
+        13,
+        21,
+        34
+      ],
+      "truth_front5_index": 48142,
+      "truth_front5_rank": 100682,
+      "truth_front5_score": -15.469736
+    }
+  ]
+}

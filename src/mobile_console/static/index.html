@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111111" />
+    <title>手机聊天桥</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="chat-shell">
+        <div class="top-bar">
+          <div>
+            <h1>手机聊天桥</h1>
+            <p class="subline">你发一句，我直接送进当前这条 Codex 对话。</p>
+          </div>
+          <button id="refreshBtn" class="ghost-btn" type="button">刷新回复</button>
+        </div>
+
+        <div id="statusBar" class="status-bar">正在连接当前 Codex...</div>
+
+        <div id="eventLog" class="event-log"></div>
+
+        <form id="composer" class="composer">
+          <textarea
+            id="messageInput"
+            class="composer-input"
+            rows="5"
+            placeholder="直接说话就行。比如：继续工作、说说你接下来打算怎么做。"
+          ></textarea>
+          <div class="composer-actions">
+            <details class="compact-auth">
+              <summary>口令</summary>
+              <input id="accessKey" class="text-input" type="password" placeholder="没有就留空" />
+            </details>
+            <button id="clearBtn" class="ghost-btn" type="button">清空本页</button>
+            <button id="clearBridgeBtn" class="ghost-btn" type="button">清空输入框</button>
+            <button id="sendBtn" class="send-btn" type="submit">发送</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="reply-panel">
+        <div class="reply-head">
+          <h2>当前回复</h2>
+        </div>
+        <pre id="replyText" class="reply-text">正在读取当前对话文字...</pre>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

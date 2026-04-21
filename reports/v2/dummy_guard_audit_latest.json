@@ -1,0 +1,3165 @@
+{
+  "created_at": "2026-04-21T17:39:48",
+  "status": "PASS",
+  "real_source": {
+    "path": "E:\\911\\data\\raw\\dlt_clean_20260420_26041_merged.json",
+    "sha256": "791d644c175874820b930fdb7db4055911723dae372fc2ae436578d17a323364",
+    "row_count": 2859,
+    "first_issue": "07001",
+    "latest_issue": "26041",
+    "contains_26042": false
+  },
+  "dummy_source": {
+    "path": "E:\\911\\data\\raw\\dlt_clean_20260420_26042_dummy_for_prediction.json",
+    "sha256": "471522ee264d7fc545f5c0d532ed2a45a30184467b3c0c1cae935f6d502e5915",
+    "row_count": 2860,
+    "first_issue": "07001",
+    "latest_issue": "26042",
+    "contains_26042": true
+  },
+  "grep": {
+    "prediction_dummy": {
+      "count_capped_at_50": 15,
+      "sample_hits": [
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 660,
+          "text": "        \"prediction_dummy\","
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 21,
+          "text": "    \"prediction_dummy\": {"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 27,
+          "text": "          \"text\": \"        \\\"prediction_dummy\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 32,
+          "text": "          \"text\": \"    \\\"source_url\\\": \\\"prediction_dummy\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 37,
+          "text": "          \"text\": \"    \\\"source_url\\\": \\\"prediction_dummy\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.md",
+          "line": 31,
+          "text": "| prediction_dummy | 3 |"
+        },
+        {
+          "path": "data/raw/dlt_clean_20260420_26042_dummy_for_prediction.json",
+          "line": 161495,
+          "text": "    \"source_url\": \"prediction_dummy\","
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_gptpro_v2_audit.py",
+          "line": 659,
+          "text": "        \"prediction_dummy\","
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 21,
+          "text": "    \"prediction_dummy\": {"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 27,
+          "text": "          \"text\": \"        \\\"prediction_dummy\\\",\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 32,
+          "text": "          \"text\": \"    \\\"source_url\\\": \\\"prediction_dummy\\\",\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 37,
+          "text": "          \"text\": \"    \\\"source_url\\\": \\\"prediction_dummy\\\",\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.md",
+          "line": 31,
+          "text": "| prediction_dummy | 3 |"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/data/quarantine/dlt_clean_20260420_26042_dummy_for_prediction.json",
+          "line": 161495,
+          "text": "    \"source_url\": \"prediction_dummy\","
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_full_20260421_163640/data/raw/dlt_clean_20260420_26042_dummy_for_prediction.json",
+          "line": 161495,
+          "text": "    \"source_url\": \"prediction_dummy\","
+        }
+      ]
+    },
+    "dummy_for_prediction": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "项目总览.md",
+          "line": 83,
+          "text": "- `E:\\911\\data\\raw\\dlt_clean_20260420_26042_dummy_for_prediction.json`"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 59,
+          "text": "DUMMY_SOURCE = ROOT_DIR / \"data\" / \"raw\" / \"dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 648,
+          "text": "                \"uses_dummy_source\": \"dummy_for_prediction\" in source_name or source_name.startswith(\"dlt_clean_20260420_26042\"),"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 661,
+          "text": "        \"dummy_for_prediction\","
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 934,
+          "text": "            \"input_files\": \"data/raw/dlt_clean_20260420_26041_merged.json;data/raw/dlt_clean_20260420_26042_dummy_for_prediction.json;reports/v1 latest json files\","
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 1031,
+          "text": "- dummy 文件：`data/quarantine/dlt_clean_20260420_26042_dummy_for_prediction.json`。"
+        },
+        {
+          "path": "tests/test_gptpro_v2_audit_contracts.py",
+          "line": 30,
+          "text": "        self.assertTrue((root / \"data\" / \"quarantine\" / \"dlt_clean_20260420_26042_dummy_for_prediction.json\").exists())"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 13,
+          "text": "    \"path\": \"E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\","
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 30,
+          "text": "          \"path\": \"data/raw/dlt_clean_20260420_26042_dummy_for_prediction.json\","
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 35,
+          "text": "          \"path\": \"data/reports/gptpro_review_package/gptpro_model_package_full_20260421_163640/data/raw/dlt_clean_20260420_26042_dummy_for_prediction.json\","
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 41,
+          "text": "    \"dummy_for_prediction\": {"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 47,
+          "text": "          \"text\": \"- `E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json`\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 52,
+          "text": "          \"text\": \"DUMMY_SOURCE = ROOT_DIR / \\\"data\\\" / \\\"raw\\\" / \\\"dlt_clean_20260420_26042_dummy_for_prediction.json\\\"\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 57,
+          "text": "          \"text\": \"                \\\"uses_dummy_source\\\": \\\"dummy_for_prediction\\\" in source_file or \\\"26042\\\" in source_file,\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 62,
+          "text": "          \"text\": \"        \\\"dummy_for_prediction\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 67,
+          "text": "          \"text\": \"            \\\"input_files\\\": \\\"data/raw/dlt_clean_20260420_26041_merged.json;data/raw/dlt_clean_20260420_26042_dummy_for_prediction.json;reports/v1 latest json files\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 72,
+          "text": "          \"text\": \"- dummy 文件：`data/quarantine/dlt_clean_20260420_26042_dummy_for_prediction.json`。\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 77,
+          "text": "          \"text\": \"        self.assertTrue((root / \\\"data\\\" / \\\"quarantine\\\" / \\\"dlt_clean_20260420_26042_dummy_for_prediction.json\\\").exists())\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 82,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 87,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 92,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 97,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 102,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 107,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 112,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 117,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 122,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 127,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 132,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 137,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 142,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 147,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 152,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 157,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 162,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 167,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 172,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 177,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 182,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 187,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 192,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 197,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 202,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 207,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 212,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 217,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 222,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 227,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 232,
+          "text": "          \"text\": \"  \\\"source_file\\\": \\\"E:\\\\\\\\911\\\\\\\\data\\\\\\\\raw\\\\\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 237,
+          "text": "          \"text\": \"- source_file: E:\\\\911\\\\data\\\\raw\\\\dlt_clean_20260420_26042_dummy_for_prediction.json\""
+        }
+      ]
+    },
+    "source_latest_issue": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "开发记录.txt",
+          "line": 3564,
+          "text": "- device=cudasource_latest_issue=26040selection_runtime_sec=1267.058validation_runtime_sec=115.585"
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 463,
+          "text": "        f\"- source_latest_issue: {payload['source_latest_issue']}\","
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 538,
+          "text": "        \"source_latest_issue\": str(first_runtime[\"entity_cache\"][\"issue_ids\"][-1]) if len(first_runtime[\"entity_cache\"][\"issue_ids\"]) else None,"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exact.py",
+          "line": 363,
+          "text": "    return {\"predicted_issue_id\": str(latest_issue + 1), \"predicted_draw_date_estimate\": nd.isoformat(), \"window_keys\": list(combo[\"window_keys\"]), \"window_labels\": list(combo[\"window_labels\"]), \"window_defs\": [dict(WINDOW_MAP[k]) for k in combo[\"window_keys\"]], \"source_latest_issue\": str(latest_iss"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exact.py",
+          "line": 434,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exhaustive.py",
+          "line": 658,
+          "text": "        \"source_latest_issue\": str(latest_issue),"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exhaustive.py",
+          "line": 794,
+          "text": "        \"source_latest_issue\": draws[-1].issue_id,"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 649,
+          "text": "                \"source_latest_issue\": payload.get(\"source_latest_issue\"),"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 662,
+          "text": "        \"source_latest_issue\","
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 679,
+          "text": "        predict_report.get(\"source_latest_issue\") == predict_report.get(\"prediction_issue_id\")"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 928,
+          "text": "            \"notes\": \"Prediction source_latest_issue must be 26041 and prediction_issue_id 26042.\","
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 375,
+          "text": "        \"source_latest_issue\": str(context[\"draws\"][-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 1373,
+          "text": "        \"source_latest_issue\": runtime[\"source_latest_issue\"],"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 1442,
+          "text": "                f\"- source_latest_issue: {payload['source_latest_issue']}\","
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 3088,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_top10_window_tail_feature_ablation_exact.py",
+          "line": 913,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 659,
+          "text": "    return {\"predicted_issue_id\": str(max(int(draw.issue_id) for draw in draws if str(draw.issue_id).isdigit()) + 1), \"source_latest_issue\": str(draws[-1].issue_id), \"source_latest_draw_date\": str(draws[-1].draw_date), \"source_history_count\": len(draws), \"selection_mode\": \"window_combo_entity_featur"
+        },
+        {
+          "path": "scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 712,
+          "text": "    payload = {\"created_at\": datetime.now().isoformat(timespec=\"seconds\"), \"source_file\": str(source_file), \"source_hash\": source_hash, \"source_issue_count\": len(draws), \"source_latest_issue\": str(draws[-1].issue_id), \"source_latest_draw_date\": str(draws[-1].draw_date), \"base_report\": str(base_selec"
+        },
+        {
+          "path": "scripts/run_window_combo_entity_only_exact.py",
+          "line": 175,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_combo_feature_top3_exact.py",
+          "line": 905,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_combo_feature_top3_exact.py",
+          "line": 1025,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_combo_repeat_feature_ablation_exact.py",
+          "line": 747,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_combo_repeat_feature_ablation_exact.py",
+          "line": 832,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_combo_repeat_only_exact.py",
+          "line": 238,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_combo_sumspan_feature_ablation_exact.py",
+          "line": 608,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_combo_sumspan_feature_ablation_exact.py",
+          "line": 692,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_combo_trend_feature_ablation_exact.py",
+          "line": 1171,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_window_feature_top3_exact.py",
+          "line": 191,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 296,
+          "text": "    \"source_latest_issue\": {"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 302,
+          "text": "          \"text\": \"- device=cudasource_latest_issue=26040selection_runtime_sec=1267.058validation_runtime_sec=115.585\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 307,
+          "text": "          \"text\": \"        f\\\"- source_latest_issue: {payload['source_latest_issue']}\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 312,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": str(first_runtime[\\\"entity_cache\\\"][\\\"issue_ids\\\"][-1]) if len(first_runtime[\\\"entity_cache\\\"][\\\"issue_ids\\\"]) else None,\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 317,
+          "text": "          \"text\": \"    return {\\\"predicted_issue_id\\\": str(latest_issue + 1), \\\"predicted_draw_date_estimate\\\": nd.isoformat(), \\\"window_keys\\\": list(combo[\\\"window_keys\\\"]), \\\"window_labels\\\": list(combo[\\\"window_labels\\\"]), \\\"window_defs\\\": [dict(WINDOW_MAP[k]) for k in combo[\\\"window_keys\\\"]], \\\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 322,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": str(draws[-1].issue_id),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 327,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": str(latest_issue),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 332,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": draws[-1].issue_id,\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 337,
+          "text": "          \"text\": \"                \\\"source_latest_issue\\\": payload.get(\\\"source_latest_issue\\\"),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 342,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 347,
+          "text": "          \"text\": \"        predict_report.get(\\\"source_latest_issue\\\") == predict_report.get(\\\"prediction_issue_id\\\")\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 352,
+          "text": "          \"text\": \"            \\\"notes\\\": \\\"Prediction source_latest_issue must be 26041 and prediction_issue_id 26042.\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 357,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": str(context[\\\"draws\\\"][-1].issue_id),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 362,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": runtime[\\\"source_latest_issue\\\"],\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 367,
+          "text": "          \"text\": \"                f\\\"- source_latest_issue: {payload['source_latest_issue']}\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 372,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": str(draws[-1].issue_id),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 377,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": str(draws[-1].issue_id),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 382,
+          "text": "          \"text\": \"    return {\\\"predicted_issue_id\\\": str(max(int(draw.issue_id) for draw in draws if str(draw.issue_id).isdigit()) + 1), \\\"source_latest_issue\\\": str(draws[-1].issue_id), \\\"source_latest_draw_date\\\": str(draws[-1].draw_date), \\\"source_history_count\\\": len(draws), \\\"selection_mode\\\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 387,
+          "text": "          \"text\": \"    payload = {\\\"created_at\\\": datetime.now().isoformat(timespec=\\\"seconds\\\"), \\\"source_file\\\": str(source_file), \\\"source_hash\\\": source_hash, \\\"source_issue_count\\\": len(draws), \\\"source_latest_issue\\\": str(draws[-1].issue_id), \\\"source_latest_draw_date\\\": str(draws[-1].draw_dat"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 392,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": str(draws[-1].issue_id),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 397,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": str(draws[-1].issue_id),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 402,
+          "text": "          \"text\": \"        \\\"source_latest_issue\\\": str(draws[-1].issue_id),\""
+        }
+      ]
+    },
+    "latest_issue": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "开发记录.txt",
+          "line": 3564,
+          "text": "- device=cudasource_latest_issue=26040selection_runtime_sec=1267.058validation_runtime_sec=115.585"
+        },
+        {
+          "path": "scripts/predict_next.py",
+          "line": 656,
+          "text": "    latest_issue = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/predict_next.py",
+          "line": 657,
+          "text": "    predict_issue = next_issue_id(latest_issue)"
+        },
+        {
+          "path": "scripts/predict_next.py",
+          "line": 666,
+          "text": "            \"as_of_issue\": latest_issue,"
+        },
+        {
+          "path": "scripts/predict_next_front_back_30.py",
+          "line": 273,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/predict_next_front_back_30.py",
+          "line": 274,
+          "text": "    prediction_issue_id = next_issue_id(latest_issue_id)"
+        },
+        {
+          "path": "scripts/predict_next_front_back_30.py",
+          "line": 313,
+          "text": "        \"latest_issue_id\": latest_issue_id,"
+        },
+        {
+          "path": "scripts/predict_next_front_back_single.py",
+          "line": 177,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/predict_next_front_back_single.py",
+          "line": 178,
+          "text": "    prediction_issue_id = next_issue_id(latest_issue_id)"
+        },
+        {
+          "path": "scripts/predict_next_front_back_single.py",
+          "line": 183,
+          "text": "        \"latest_issue_id\": latest_issue_id,"
+        },
+        {
+          "path": "scripts/predict_next_hybrid_pair_lgb.py",
+          "line": 69,
+          "text": "    latest_issue = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/predict_next_hybrid_pair_lgb.py",
+          "line": 70,
+          "text": "    predict_issue = next_issue_id(latest_issue)"
+        },
+        {
+          "path": "scripts/predict_next_hybrid_pair_lgb.py",
+          "line": 77,
+          "text": "            \"as_of_issue\": latest_issue,"
+        },
+        {
+          "path": "scripts/run_back_top1_dual_layer_search.py",
+          "line": 325,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/run_back_top1_dual_layer_search.py",
+          "line": 326,
+          "text": "    prediction_issue_id = str(int(latest_issue_id) + 1).zfill(len(latest_issue_id))"
+        },
+        {
+          "path": "scripts/run_back_top1_error_filter.py",
+          "line": 493,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/run_back_top1_error_filter.py",
+          "line": 494,
+          "text": "    prediction_issue_id = str(int(latest_issue_id) + 1).zfill(len(latest_issue_id))"
+        },
+        {
+          "path": "scripts/run_back_top1_feedback_search.py",
+          "line": 253,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/run_back_top1_feedback_search.py",
+          "line": 254,
+          "text": "    prediction_issue_id = str(int(latest_issue_id) + 1).zfill(len(latest_issue_id))"
+        },
+        {
+          "path": "scripts/run_back_top1_meta_judge.py",
+          "line": 576,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/run_back_top1_meta_judge.py",
+          "line": 577,
+          "text": "    prediction_issue_id = str(int(latest_issue_id) + 1).zfill(len(latest_issue_id))"
+        },
+        {
+          "path": "scripts/run_back_top1_model_pool.py",
+          "line": 327,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/run_back_top1_model_pool.py",
+          "line": 328,
+          "text": "    prediction_issue_id = str(int(latest_issue_id) + 1).zfill(len(latest_issue_id))"
+        },
+        {
+          "path": "scripts/run_back_top1_ordered_chain_search.py",
+          "line": 339,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/run_back_top1_ordered_chain_search.py",
+          "line": 340,
+          "text": "    prediction_issue_id = str(int(latest_issue_id) + 1).zfill(len(latest_issue_id))"
+        },
+        {
+          "path": "scripts/run_back_top1_pair_rerank.py",
+          "line": 702,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/run_back_top1_pair_rerank.py",
+          "line": 703,
+          "text": "    prediction_issue_id = str(int(latest_issue_id) + 1).zfill(len(latest_issue_id))"
+        },
+        {
+          "path": "scripts/run_back_top1_search.py",
+          "line": 219,
+          "text": "    latest_issue_id = draws[-1].issue_id"
+        },
+        {
+          "path": "scripts/run_back_top1_search.py",
+          "line": 220,
+          "text": "    prediction_issue_id = str(int(latest_issue_id) + 1).zfill(len(latest_issue_id))"
+        },
+        {
+          "path": "scripts/run_candidate_pool_topk_ceiling_review.py",
+          "line": 522,
+          "text": "            latest_issue=str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_candidate_pool_topk_ceiling_review.py",
+          "line": 873,
+          "text": "    latest_issue_rows = OUTPUT_DIR / \"candidate_pool_topk_issue_rows_latest.jsonl\""
+        },
+        {
+          "path": "scripts/run_candidate_pool_topk_ceiling_review.py",
+          "line": 878,
+          "text": "    latest_issue_rows.write_text(issue_rows_path.read_text(encoding=\"utf-8\"), encoding=\"utf-8\")"
+        },
+        {
+          "path": "scripts/run_candidate_pool_topk_ceiling_review.py",
+          "line": 887,
+          "text": "                \"latest_issue_rows\": str(latest_issue_rows),"
+        },
+        {
+          "path": "scripts/run_front4_garbage_cut_experiment.py",
+          "line": 511,
+          "text": "    latest_issue_rows = OUTPUT_DIR / \"front4_garbage_cut_issue_rows_latest.jsonl\""
+        },
+        {
+          "path": "scripts/run_front4_garbage_cut_experiment.py",
+          "line": 515,
+          "text": "    latest_issue_rows.write_text(issue_rows_path.read_text(encoding=\"utf-8\"), encoding=\"utf-8\")"
+        },
+        {
+          "path": "scripts/run_front4_garbage_cut_experiment.py",
+          "line": 523,
+          "text": "                \"latest_issue_rows\": str(latest_issue_rows),"
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 463,
+          "text": "        f\"- source_latest_issue: {payload['source_latest_issue']}\","
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 538,
+          "text": "        \"source_latest_issue\": str(first_runtime[\"entity_cache\"][\"issue_ids\"][-1]) if len(first_runtime[\"entity_cache\"][\"issue_ids\"]) else None,"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exact.py",
+          "line": 120,
+          "text": "def cache_digest(source_hash: str, latest_issue: str, ps: str, pe: str, pair_cfg: dict, front_cfg: dict) -> str:"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exact.py",
+          "line": 121,
+          "text": "    payload = {\"source_hash\": source_hash, \"latest_issue\": latest_issue, \"period_start\": ps, \"period_end\": pe, \"pair\": pair_cfg, \"front\": front_cfg, \"windows\": WINDOWS}"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exact.py",
+          "line": 362,
+          "text": "    latest_issue = max(int(d.issue_id) for d in draws if str(d.issue_id).isdigit())"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exact.py",
+          "line": 363,
+          "text": "    return {\"predicted_issue_id\": str(latest_issue + 1), \"predicted_draw_date_estimate\": nd.isoformat(), \"window_keys\": list(combo[\"window_keys\"]), \"window_labels\": list(combo[\"window_labels\"]), \"window_defs\": [dict(WINDOW_MAP[k]) for k in combo[\"window_keys\"]], \"source_latest_issue\": str(latest_iss"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exact.py",
+          "line": 434,
+          "text": "        \"source_latest_issue\": str(draws[-1].issue_id),"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exhaustive.py",
+          "line": 651,
+          "text": "    latest_issue = max(int(draw.issue_id) for draw in draws if str(draw.issue_id).isdigit())"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exhaustive.py",
+          "line": 653,
+          "text": "        \"predicted_issue_id\": str(latest_issue + 1),"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exhaustive.py",
+          "line": 658,
+          "text": "        \"source_latest_issue\": str(latest_issue),"
+        },
+        {
+          "path": "scripts/run_front_back_window_combo_exhaustive.py",
+          "line": 794,
+          "text": "        \"source_latest_issue\": draws[-1].issue_id,"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 197,
+          "text": "        \"latest_issue\": issues[-1] if issues else None,"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 649,
+          "text": "                \"source_latest_issue\": payload.get(\"source_latest_issue\"),"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 662,
+          "text": "        \"source_latest_issue\","
+        }
+      ]
+    },
+    "target_issue": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 664,
+          "text": "        \"target_issue\","
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 683,
+          "text": "        \"prediction_mode_uses_target_issue_as_history\": prediction_uses_target_as_history,"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 684,
+          "text": "        \"target_issue_entered_history_dataframe\": bool(real_summary[\"contains_26042\"]),"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 696,
+          "text": "            \"prediction_mode_uses_target_issue_as_history\","
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 697,
+          "text": "            \"target_issue_entered_history_dataframe\","
+        },
+        {
+          "path": "scripts/run_old_project_first_prize_cause_review.py",
+          "line": 29,
+          "text": "TARGET_ISSUE = \"26033\""
+        },
+        {
+          "path": "scripts/run_old_project_first_prize_cause_review.py",
+          "line": 150,
+          "text": "        f\"- target_issue: `{summary['issue_id']}`\","
+        },
+        {
+          "path": "scripts/run_old_project_first_prize_cause_review.py",
+          "line": 248,
+          "text": "    row = choose_issue(dual_payload, TARGET_ISSUE)"
+        },
+        {
+          "path": "scripts/run_old_project_first_prize_cause_review.py",
+          "line": 249,
+          "text": "    fixed_row = choose_issue(fixed_payload, TARGET_ISSUE)"
+        },
+        {
+          "path": "scripts/run_old_project_first_prize_cause_review.py",
+          "line": 250,
+          "text": "    fullwrong_row = choose_issue(fullwrong, TARGET_ISSUE)"
+        },
+        {
+          "path": "scripts/run_old_project_first_prize_cause_review.py",
+          "line": 251,
+          "text": "    issue_payload = rollforward[\"issues\"][TARGET_ISSUE]"
+        },
+        {
+          "path": "scripts/run_old_project_first_prize_cause_review.py",
+          "line": 303,
+          "text": "        \"issue_id\": TARGET_ISSUE,"
+        },
+        {
+          "path": "tests/test_gptpro_v2_audit_contracts.py",
+          "line": 27,
+          "text": "        self.assertFalse(audit[\"checks\"][\"target_issue_entered_history_dataframe\"])"
+        },
+        {
+          "path": "tests/test_gptpro_v2_audit_contracts.py",
+          "line": 28,
+          "text": "        self.assertFalse(audit[\"checks\"][\"prediction_mode_uses_target_issue_as_history\"])"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 806,
+          "text": "    \"target_issue\": {"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 812,
+          "text": "          \"text\": \"        \\\"target_issue\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 817,
+          "text": "          \"text\": \"        \\\"prediction_mode_uses_target_issue_as_history\\\": prediction_uses_target_as_history,\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 822,
+          "text": "          \"text\": \"        \\\"target_issue_entered_history_dataframe\\\": bool(real_summary[\\\"contains_26042\\\"]),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 827,
+          "text": "          \"text\": \"            \\\"prediction_mode_uses_target_issue_as_history\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 832,
+          "text": "          \"text\": \"            \\\"target_issue_entered_history_dataframe\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 837,
+          "text": "          \"text\": \"TARGET_ISSUE = \\\"26033\\\"\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 842,
+          "text": "          \"text\": \"        f\\\"- target_issue: `{summary['issue_id']}`\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 847,
+          "text": "          \"text\": \"    row = choose_issue(dual_payload, TARGET_ISSUE)\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 852,
+          "text": "          \"text\": \"    fixed_row = choose_issue(fixed_payload, TARGET_ISSUE)\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 857,
+          "text": "          \"text\": \"    fullwrong_row = choose_issue(fullwrong, TARGET_ISSUE)\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 862,
+          "text": "          \"text\": \"    issue_payload = rollforward[\\\"issues\\\"][TARGET_ISSUE]\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 867,
+          "text": "          \"text\": \"        \\\"issue_id\\\": TARGET_ISSUE,\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 872,
+          "text": "          \"text\": \"        self.assertFalse(audit[\\\"checks\\\"][\\\"target_issue_entered_history_dataframe\\\"])\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 877,
+          "text": "          \"text\": \"        self.assertFalse(audit[\\\"checks\\\"][\\\"prediction_mode_uses_target_issue_as_history\\\"])\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 882,
+          "text": "          \"text\": \"  \\\"target_issue_id\\\": \\\"23001\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 887,
+          "text": "          \"text\": \"- target_issue: `26033`\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 892,
+          "text": "          \"text\": \"  \\\"target_issue\\\": \\\"26042\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 897,
+          "text": "          \"text\": \"      \\\"target_issue\\\": \\\"26002\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 902,
+          "text": "          \"text\": \"      \\\"target_issue\\\": \\\"26002\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 907,
+          "text": "          \"text\": \"      \\\"target_issue\\\": \\\"26002\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 912,
+          "text": "          \"text\": \"      \\\"target_issue\\\": \\\"26002\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 917,
+          "text": "          \"text\": \"      \\\"target_issue\\\": \\\"26002\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 922,
+          "text": "          \"text\": \"      \\\"target_issue\\\": \\\"26002\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2641,
+          "text": "    \"prediction_mode_uses_target_issue_as_history\": true,"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2642,
+          "text": "    \"target_issue_entered_history_dataframe\": false,"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.md",
+          "line": 10,
+          "text": "- prediction_mode_uses_target_issue_as_history: True"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.md",
+          "line": 11,
+          "text": "- target_issue_entered_history_dataframe: False"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.md",
+          "line": 35,
+          "text": "| target_issue | 23 |"
+        },
+        {
+          "path": "judge_agent/Sisyphus/issues/23001/history_summary.json",
+          "line": 2,
+          "text": "  \"target_issue_id\": \"23001\","
+        },
+        {
+          "path": "data/reports/old_project_first_prize_cause/old_project_first_prize_cause_latest.md",
+          "line": 4,
+          "text": "- target_issue: `26033`"
+        },
+        {
+          "path": "data/reports/predictions/predict_26042_FULL_FLOW_right_tail_selector_bigcut_iterative_front4_2tickets.json",
+          "line": 3,
+          "text": "  \"target_issue\": \"26042\","
+        },
+        {
+          "path": "data/reports/right_tail_samples/front4_iterative_blocker_signature_finish_latest.json",
+          "line": 23,
+          "text": "      \"target_issue\": \"26002\","
+        },
+        {
+          "path": "data/reports/right_tail_samples/front4_iterative_blocker_signature_finish_latest.json",
+          "line": 46,
+          "text": "      \"target_issue\": \"26002\","
+        },
+        {
+          "path": "data/reports/right_tail_samples/front4_iterative_blocker_signature_finish_20260420_231143/front4_iterative_blocker_signature_finish.json",
+          "line": 23,
+          "text": "      \"target_issue\": \"26002\","
+        },
+        {
+          "path": "data/reports/right_tail_samples/front4_iterative_blocker_signature_finish_20260420_231143/front4_iterative_blocker_signature_finish.json",
+          "line": 46,
+          "text": "      \"target_issue\": \"26002\","
+        }
+      ]
+    },
+    "target_draw_date": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 902,
+          "text": "        \"target_draw_date\": str(target_draw.draw_date),"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 665,
+          "text": "        \"target_draw_date\","
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 926,
+          "text": "    \"target_draw_date\": {"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 932,
+          "text": "          \"text\": \"        \\\"target_draw_date\\\": str(target_draw.draw_date),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 937,
+          "text": "          \"text\": \"        \\\"target_draw_date\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 942,
+          "text": "          \"text\": \"- `target_draw_date`\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 947,
+          "text": "          \"text\": \"- `target_draw_date`\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 952,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-02\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 957,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-02\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 962,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-04\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 967,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-07\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 972,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-09\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 977,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-11\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 982,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-14\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 987,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-16\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 992,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-18\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 997,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-01-30\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1002,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-01\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1007,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-04\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1012,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-06\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1017,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-08\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1022,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-11\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1027,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-13\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1032,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-15\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1037,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-18\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1042,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-20\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1047,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-22\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1052,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-25\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1057,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-02-27\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1062,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-01\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1067,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-04\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1072,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-06\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1077,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-08\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1082,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-11\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1087,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-13\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1092,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-15\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1097,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-18\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1102,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-20\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1107,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-22\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1112,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-25\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1117,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-27\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1122,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-03-29\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1127,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-04-01\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1132,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-04-03\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1137,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-04-05\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1142,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-04-08\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1147,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-04-10\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1152,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-04-12\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1157,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-04-15\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1162,
+          "text": "          \"text\": \"  \\\"target_draw_date\\\": \\\"2023-04-17\\\",\""
+        }
+      ]
+    },
+    "repeat_prev": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "开发记录.txt",
+          "line": 3542,
+          "text": "- ѡţrepeat_022 = front_repeat_prev2_union_count + front_repeat_prev4_union_count + back_repeat_prev2_union_countӯ +21.0ROI 0.02323н 33ߵȼ 1һ 23103 ؿ 300"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3543,
+          "text": "- 2026֤ţrepeat_042 = front_repeat_prev2_union_count + back_repeat_prev1_count + back_repeat_prev4_union_countӯ +40.0ROI 0.5н 5ߵȼ 0"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3546,
+          "text": "- ɲɵ㣺front_repeat_prev2_union_count ͬʱѡź֤ţĿǰȶغŲο㡣"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3553,
+          "text": "- repeat_module ǰ״̬Ϊ conditional_support_and_riskcan_be_core=falseȶοΪ front_repeat_prev2_union_count"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3873,
+          "text": "- 𣺼 top1 Ǽձ hot_top10_ge1 + repeat_prev1_eq0ٰ 1 ǰ top10 Ⱥţȫûһǰš"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3875,
+          "text": "-  ORhot_top10_ge1+repeat_prev1_eq0 OR repeat_prev4_le1ʹ 26004 ʵǼܵ rank=226006  rank=8126003  rank=718ɱ֤ͨʵǼܣֱӵʽ"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3876,
+          "text": "- ֤ɱ壺hot_top10_ge2 + entity_run_le1/entity_groups_ge4 + clean_prev10_le1/repeat_prev10_ge3ɿ 2026 ֤ 31/40  top1 ֤ڲɱǼܣβ 6/7  top1ԲƵ top1"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 417,
+          "text": "        \"front_repeat_prev1_distribution\": distribution_rows(front_prev1),"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 418,
+          "text": "        \"front_repeat_prev2_union_distribution\": distribution_rows(front_prev2),"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 419,
+          "text": "        \"front_repeat_prev4_union_distribution\": distribution_rows(front_prev4),"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 420,
+          "text": "        \"back_repeat_prev1_distribution\": distribution_rows(back_prev1),"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 421,
+          "text": "        \"back_repeat_prev2_union_distribution\": distribution_rows(back_prev2),"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 422,
+          "text": "        \"back_repeat_prev4_union_distribution\": distribution_rows(back_prev4),"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 545,
+          "text": "                \"stable_hint_feature_keys\": [\"front_repeat_prev2_union_count\"],"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 547,
+          "text": "                    \"front_repeat_prev4_union_count\","
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 548,
+          "text": "                    \"back_repeat_prev1_count\","
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 549,
+          "text": "                    \"back_repeat_prev2_union_count\","
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 550,
+          "text": "                    \"back_repeat_prev4_union_count\","
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 266,
+          "text": "    if \"repeat_prev1\" in f:"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 267,
+          "text": "        masks[\"repeat_prev1_eq0\"] = f[\"repeat_prev1\"] == 0"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 268,
+          "text": "        masks[\"repeat_prev1_ge1\"] = f[\"repeat_prev1\"] >= 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 269,
+          "text": "        masks[\"repeat_prev1_ge2\"] = f[\"repeat_prev1\"] >= 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 270,
+          "text": "    if \"repeat_prev2\" in f:"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 271,
+          "text": "        masks[\"repeat_prev2_eq0\"] = f[\"repeat_prev2\"] == 0"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 272,
+          "text": "        masks[\"repeat_prev2_le1\"] = f[\"repeat_prev2\"] <= 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 273,
+          "text": "        masks[\"repeat_prev2_ge1\"] = f[\"repeat_prev2\"] >= 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 274,
+          "text": "        masks[\"repeat_prev2_eq2\"] = f[\"repeat_prev2\"] == 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 275,
+          "text": "        masks[\"repeat_prev2_ge2\"] = f[\"repeat_prev2\"] >= 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 276,
+          "text": "        masks[\"repeat_prev2_eq3\"] = f[\"repeat_prev2\"] == 3"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 277,
+          "text": "        masks[\"repeat_prev2_ge3\"] = f[\"repeat_prev2\"] >= 3"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 278,
+          "text": "    if \"repeat_prev4\" in f:"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 279,
+          "text": "        masks[\"repeat_prev4_eq0\"] = f[\"repeat_prev4\"] == 0"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 280,
+          "text": "        masks[\"repeat_prev4_le1\"] = f[\"repeat_prev4\"] <= 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 281,
+          "text": "        masks[\"repeat_prev4_eq2\"] = f[\"repeat_prev4\"] == 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 282,
+          "text": "        masks[\"repeat_prev4_ge2\"] = f[\"repeat_prev4\"] >= 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 283,
+          "text": "        masks[\"repeat_prev4_ge3\"] = f[\"repeat_prev4\"] >= 3"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 284,
+          "text": "        masks[\"repeat_prev4_eq4\"] = f[\"repeat_prev4\"] == 4"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 285,
+          "text": "        masks[\"hot15_ge3__rep4_le1\"] = masks[\"hot_top15_ge3\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 286,
+          "text": "        masks[\"hot10_ge2__rep4_le1\"] = masks[\"hot_top10_ge2\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 288,
+          "text": "            masks[\"hot_top15_ge3\"] & masks[\"cold_25plus_eq0\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 291,
+          "text": "            masks[\"hot_top10_ge2\"] & masks[\"cold_25plus_eq0\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 294,
+          "text": "            masks[\"hot_top15_ge3\"] & masks[\"worst_rank_le24\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 297,
+          "text": "            masks[\"hot_top10_ge2\"] & masks[\"worst_rank_le24\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 299,
+          "text": "    if \"repeat_prev10\" in f:"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 300,
+          "text": "        masks[\"repeat_prev10_le1\"] = f[\"repeat_prev10\"] <= 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 301,
+          "text": "        masks[\"repeat_prev10_le2\"] = f[\"repeat_prev10\"] <= 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 302,
+          "text": "        masks[\"repeat_prev10_eq3\"] = f[\"repeat_prev10\"] == 3"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 303,
+          "text": "        masks[\"repeat_prev10_ge3\"] = f[\"repeat_prev10\"] >= 3"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 304,
+          "text": "        masks[\"repeat_prev10_ge4\"] = f[\"repeat_prev10\"] >= 4"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 371,
+          "text": "        \"repeat_prev1\","
+        }
+      ]
+    },
+    "rolling": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "scripts/run_backtest.py",
+          "line": 20,
+          "text": "    run_rolling_backtest,"
+        },
+        {
+          "path": "scripts/run_backtest.py",
+          "line": 297,
+          "text": "    return run_rolling_backtest("
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 667,
+          "text": "        \"rolling\","
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 686,
+          "text": "        \"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\": any("
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 699,
+          "text": "            \"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\","
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 202,
+          "text": "def rolling_union_masks(zone_masks: np.ndarray, lookback: int) -> np.ndarray:"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 422,
+          "text": "    front_prev1 = rolling_union_masks(front_masks, 1)"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 423,
+          "text": "    front_prev2 = rolling_union_masks(front_masks, 2)"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 424,
+          "text": "    front_prev4 = rolling_union_masks(front_masks, 4)"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 425,
+          "text": "    front_prev10 = rolling_union_masks(front_masks, 10)"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 426,
+          "text": "    back_prev2 = rolling_union_masks(back_masks, 2)"
+        },
+        {
+          "path": "src/dlt_back/backtest/rolling.py",
+          "line": 13,
+          "text": "def run_rolling_backtest("
+        },
+        {
+          "path": "src/dlt_back/backtest/__init__.py",
+          "line": 5,
+          "text": "from .rolling import predict_next_issue, run_rolling_backtest"
+        },
+        {
+          "path": "src/dlt_back/backtest/__init__.py",
+          "line": 15,
+          "text": "    \"run_rolling_backtest\","
+        },
+        {
+          "path": "src/dlt_back/report/summarize.py",
+          "line": 104,
+          "text": "        \"last_100_bhr\": rolling_tail_bhr(records, 100),"
+        },
+        {
+          "path": "src/dlt_back/report/summarize.py",
+          "line": 105,
+          "text": "        \"last_300_bhr\": rolling_tail_bhr(records, 300),"
+        },
+        {
+          "path": "src/dlt_back/report/summarize.py",
+          "line": 106,
+          "text": "        \"last_500_bhr\": rolling_tail_bhr(records, 500),"
+        },
+        {
+          "path": "src/dlt_back/report/summarize.py",
+          "line": 153,
+          "text": "def rolling_tail_bhr(records: list[BacktestRecord], size: int) -> float | None:"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1436,
+          "text": "    \"rolling\": {"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1442,
+          "text": "          \"text\": \"    run_rolling_backtest,\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1447,
+          "text": "          \"text\": \"    return run_rolling_backtest(\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1452,
+          "text": "          \"text\": \"        \\\"rolling\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1457,
+          "text": "          \"text\": \"        \\\"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\\\": any(\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1462,
+          "text": "          \"text\": \"            \\\"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1467,
+          "text": "          \"text\": \"def rolling_union_masks(zone_masks: np.ndarray, lookback: int) -> np.ndarray:\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1472,
+          "text": "          \"text\": \"    front_prev1 = rolling_union_masks(front_masks, 1)\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1477,
+          "text": "          \"text\": \"    front_prev2 = rolling_union_masks(front_masks, 2)\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1482,
+          "text": "          \"text\": \"    front_prev4 = rolling_union_masks(front_masks, 4)\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1487,
+          "text": "          \"text\": \"    front_prev10 = rolling_union_masks(front_masks, 10)\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1492,
+          "text": "          \"text\": \"    back_prev2 = rolling_union_masks(back_masks, 2)\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1495,
+          "text": "          \"path\": \"src/dlt_back/backtest/rolling.py\","
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1497,
+          "text": "          \"text\": \"def run_rolling_backtest(\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1502,
+          "text": "          \"text\": \"from .rolling import predict_next_issue, run_rolling_backtest\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1507,
+          "text": "          \"text\": \"    \\\"run_rolling_backtest\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1512,
+          "text": "          \"text\": \"        \\\"last_100_bhr\\\": rolling_tail_bhr(records, 100),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1517,
+          "text": "          \"text\": \"        \\\"last_300_bhr\\\": rolling_tail_bhr(records, 300),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1522,
+          "text": "          \"text\": \"        \\\"last_500_bhr\\\": rolling_tail_bhr(records, 500),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1527,
+          "text": "          \"text\": \"def rolling_tail_bhr(records: list[BacktestRecord], size: int) -> float | None:\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2132,
+          "text": "          \"text\": \"        \\\"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\\\": any(\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2137,
+          "text": "          \"text\": \"            \\\"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2644,
+          "text": "    \"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\": true,"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.md",
+          "line": 13,
+          "text": "- rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row: True"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.md",
+          "line": 38,
+          "text": "| rolling | 18 |"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/MANIFEST_files.txt",
+          "line": 219,
+          "text": "src/dlt_back/backtest/rolling.py"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/MANIFEST_sha256.txt",
+          "line": 219,
+          "text": "bf47c7d13c3c682714158785d8cdd71c995183d1b17ca638a65d86f676915681  src/dlt_back/backtest/rolling.py"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/git_context/code_tree.txt",
+          "line": 96,
+          "text": "  src/dlt_back/backtest/rolling.py (2268 bytes)"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_backtest.py",
+          "line": 20,
+          "text": "    run_rolling_backtest,"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_backtest.py",
+          "line": 297,
+          "text": "    return run_rolling_backtest("
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_gptpro_v2_audit.py",
+          "line": 666,
+          "text": "        \"rolling\","
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_gptpro_v2_audit.py",
+          "line": 685,
+          "text": "        \"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\": any("
+        }
+      ]
+    },
+    "window": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "开发记录.txt",
+          "line": 12,
+          "text": "1. 系统：Windows 11 专业版，64位。"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 200,
+          "text": "   - 指数衰减频率最佳：window=300，decay=0.01，alpha=1.0，后区平均命中率 0.171429"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 202,
+          "text": "   - 二码组合平滑最佳：window=300，decay=0.01，gamma=1.0，后区平均命中率 0.174364"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 427,
+          "text": "   - 比原先更好的单线参数是：window=300、decay=0.015。"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 639,
+          "text": "   - pair_base：window=300、decay=0.01"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 640,
+          "text": "   - pair_alt：window=200、decay=0.015"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2066,
+          "text": "3. 给 scripts/run_front_back_adaptive_sort_search.py 增加搜索层多进程，并改成“主进程先把轻量搜索材料写入缓存文件，子进程从磁盘读取，只回传轻结果”，避免 Windows 下大对象进程传输爆内存。"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2073,
+          "text": "2. 先做了窗口总控实验脚本：E:\\911\\scripts\\run_front_back_window_pool_search.py。"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2104,
+          "text": "   - 公共窗口总控模块：E:\\911\\src\\dlt_back\\window_pool.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2418,
+          "text": "     - short_window = 30"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2419,
+          "text": "     - main_window = 150"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2786,
+          "text": "   - pair.window：300 -> 100"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2787,
+          "text": "   - front.window：300 -> 100"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2788,
+          "text": "   - ewma.window：300 -> 100"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2828,
+          "text": "   - E:\\911\\scripts\\run_front_back_window_ablation.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2869,
+          "text": "   - E:\\911\\scripts\\run_front_back_time_window_ablation.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2879,
+          "text": "   - all_windows"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2887,
+          "text": "   - 第三是 all_windows（周 + 月 + 半年 + 一年），total_profit = -419.0"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2897,
+          "text": "   - all_windows = 9"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2900,
+          "text": "   - “月窗”可能在当前这五年里是干扰项。去掉月窗后，不管看真钱亏赚还是整票分，都比 full all_windows 更好。"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2988,
+          "text": "   - 新脚本：E:\\911\\scripts\\run_front_back_incremental_window_survey.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 2989,
+          "text": "   - 结果：E:\\911\\data\\reports\\incremental_window_survey\\incremental_window_survey_latest.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3016,
+          "text": "   - window_4 更强了：打出 1 次 4+2，total_profit = +2323.5"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3018,
+          "text": "   - window_44 仍然是盈利辅助窗：+231.0"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3032,
+          "text": "   - E:\\911\\scripts\\run_front_back_time_window_ablation.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3034,
+          "text": "   - E:\\911\\scripts\\run_front_back_incremental_window_survey.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3038,
+          "text": "   - E:\\911\\scripts\\run_front_back_window_combo_exhaustive.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3067,
+          "text": "   - E:\\911\\data\\reports\\window_combo_exhaustive\\window_combo_exhaustive_latest.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3068,
+          "text": "   - E:\\911\\data\\reports\\window_combo_exhaustive\\window_combo_exhaustive_best_rows_latest.jsonl"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3069,
+          "text": "   - E:\\911\\data\\reports\\predictions\\predict_26040_window_combo_best.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3090,
+          "text": "2. 旧的 run_front_back_window_combo_exhaustive.py 之所以不合格，是因为先做了候选快筛，再对少数候选做精确复核；4期窗这种真强窗会被快筛误杀，所以这条路已彻底撤回。"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3091,
+          "text": "3. 新增脚本：E:\\911\\scripts\\run_front_back_window_combo_exact.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3093,
+          "text": "   - 先把每一期、每个基础窗口的前区35分数和后区66对子分数缓存到 data\\processed\\window_combo_exact。"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3100,
+          "text": "   - partial 文件：E:\\911\\data\\processed\\window_combo_exact\\combo_partial_ac25e723f275c747.jsonl"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3102,
+          "text": "   - 运行日志：E:\\911\\data\\logs\\window_combo_exact_run.out.log / window_combo_exact_run.err.log"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3105,
+          "text": "1. 再次检查后台精确脚本 run_front_back_window_combo_exact.py 的主进程和 10 个子进程后，确认它们仍在持续消耗 CPU，不是挂死。"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3130,
+          "text": "   - E:\\911\\data\\reports\\window_combo_exhaustive\\window_combo_exhaustive_latest.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3131,
+          "text": "   - E:\\911\\data\\reports\\predictions\\predict_26040_window_combo_best.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3162,
+          "text": "   - E:\\911\\data\\reports\\top10_window_tail_feature_ablation_exact\\tail_feature_ablation_exact_latest.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3203,
+          "text": "   - E:\\911\\data\\reports\\window_feature_top3_exact\\window_feature_top3_exact_latest.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3204,
+          "text": "   - E:\\911\\data\\reports\\window_feature_top3_exact\\selection_best_rows_latest.jsonl"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3205,
+          "text": "   - E:\\911\\data\\reports\\window_feature_top3_exact\\validation_best_rows_latest.jsonl"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3206,
+          "text": "   - 脚本：E:\\911\\scripts\\run_window_feature_top3_exact.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3236,
+          "text": "   - E:\\911\\data\\reports\\window_combo_feature_top3_exact\\window_combo_feature_top3_exact_latest.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3237,
+          "text": "   - E:\\911\\data\\reports\\window_combo_feature_top3_exact\\selection_best_rows_latest.jsonl"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3238,
+          "text": "   - E:\\911\\data\\reports\\window_combo_feature_top3_exact\\validation_best_rows_latest.jsonl"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3239,
+          "text": "   - E:\\911\\data\\reports\\predictions\\predict_26041_window_combo_feature_top3_exact.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3240,
+          "text": "   - 脚本：E:\\911\\scripts\\run_window_combo_feature_top3_exact.py"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3281,
+          "text": "   - E:\\911\\data\\reports\\window_combo_entity_feature_exact\\window_combo_entity_feature_exact_latest.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3282,
+          "text": "   - E:\\911\\data\\reports\\window_combo_entity_feature_exact\\selection_best_rows_latest.jsonl"
+        }
+      ]
+    },
+    "hot": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "开发记录.txt",
+          "line": 1372,
+          "text": "     - 外部特征：上一期销量、奖池、ball_set_id one-hot、近 10/30 期 ball_set 分布、machine 是否已知"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 1809,
+          "text": "   - /api/bridge/snapshot 正常"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 1853,
+          "text": "   - /api/bridge/snapshot 正常"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3515,
+          "text": "-  module_signal_snapshot.json ΪÿԤǰضļ/βṹ/ʵ/غŷ/ֵȽ״̬"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3516,
+          "text": "- Ѹ¹û module_signal_snapshot.json ֹԤ⣻decision.md дβģ顢ʵģ顢غŷģֱӰȡᡣ"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3519,
+          "text": "-  25077  E:\\911\\judge_agent\\CodexPredictor\\issues\\25077\\module_signal_snapshot.jsonδ actual_result.jsonδд decision.md"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3521,
+          "text": "- 25077 ̶ȡ module_signal_snapshot д decision.mdٽʾ actual_result.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3548,
+          "text": "- Ѹ£E:\\911\\judge_agent\\CodexPredictor\\memory\\trusted_signal_registry.json  E:\\911\\scripts\\build_sisyphus_freeze_pack.py module_signal_snapshot.json  repeat_only ʹԼ"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3552,
+          "text": "- module_signal_snapshot.json ȷ repeat_only_selectionrepeat_only_validationrepeat_only_selected_pair_validation"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3609,
+          "text": "- Ѹ E:\\911\\scripts\\build_sisyphus_freeze_pack.py module_signal_snapshot.json ƱժҪȷ trend_module=observation_only_not_core"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3864,
+          "text": "2026-04-20 front4 hot-pile fake cut rules"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3865,
+          "text": "-  scripts/run_front4_true_vs_fake_cut_experiment.pyȺŶ/ȱͷ/4 compound cut predicateshot10_ge2__rep4_le1hot15_ge3__rep4_le1hot15_ge3__cold25_eq0hot15_ge3__worst_le24hot10_ge2__cold25_eq0 ȡ"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3866,
+          "text": "- ¹ hot10_ge2__rep4_le1 ã2026 β 7  fake_top1_killed=5/7ʵǼδɱ⣻median_rank 1734->1445best 261->220worst 16671->13655 top1/top10 Ϊ 0"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3867,
+          "text": "- βǿ hot10_ge2__rep4_le1 + max_gap_ge18 + tail_run_ge3 + sum_ge95β fake_top1_killed=5/7ʵǼδɱ⣻median_rank 1734->874best 261->147worst 16671->8937top500=3top1000=4top2000=5 top1/top10 Ϊ 0"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3873,
+          "text": "- 𣺼 top1 Ǽձ hot_top10_ge1 + repeat_prev1_eq0ٰ 1 ǰ top10 Ⱥţȫûһǰš"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3875,
+          "text": "-  ORhot_top10_ge1+repeat_prev1_eq0 OR repeat_prev4_le1ʹ 26004 ʵǼܵ rank=226006  rank=8126003  rank=718ɱ֤ͨʵǼܣֱӵʽ"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3876,
+          "text": "- ֤ɱ壺hot_top10_ge2 + entity_run_le1/entity_groups_ge4 + clean_prev10_le1/repeat_prev10_ge3ɿ 2026 ֤ 31/40  top1 ֤ڲɱǼܣβ 6/7  top1ԲƵ top1"
+        },
+        {
+          "path": "规则书.txt",
+          "line": 104,
+          "text": "7. 每期预测前，预测员必须读取当期 module_signal_snapshot.json。"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 426,
+          "text": "def build_module_signal_snapshot("
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 878,
+          "text": "    module_signal_snapshot = build_module_signal_snapshot("
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 917,
+          "text": "    write_json(issue_dir / \"module_signal_snapshot.json\", module_signal_snapshot)"
+        },
+        {
+          "path": "scripts/build_sisyphus_freeze_pack.py",
+          "line": 924,
+          "text": "                \"预测前必须读取 module_signal_snapshot.json。\","
+        },
+        {
+          "path": "scripts/predict_next.py",
+          "line": 665,
+          "text": "            \"data_snapshot_hash\": source_hash,"
+        },
+        {
+          "path": "scripts/predict_next_hybrid_pair_lgb.py",
+          "line": 76,
+          "text": "            \"data_snapshot_hash\": source_hash,"
+        },
+        {
+          "path": "scripts/prepare_sisyphus_training_batch.py",
+          "line": 36,
+          "text": "            f\"2. 必须读取 `issues\\\\{issue_id}\\\\module_signal_snapshot.json`，这是已检验模组的当期信号快照。\","
+        },
+        {
+          "path": "scripts/prepare_sisyphus_training_batch.py",
+          "line": 45,
+          "text": "            \"- 不准跳过 module_signal_snapshot.json。\","
+        },
+        {
+          "path": "scripts/run_back_top1_feedback_search.py",
+          "line": 92,
+          "text": "def false_snapshot(issue_rows: list[dict[str, object]], recent_n: int) -> dict[str, object]:"
+        },
+        {
+          "path": "scripts/run_back_top1_feedback_search.py",
+          "line": 418,
+          "text": "    best_case[\"recent30_false_snapshot\"] = false_snapshot(best_case_payload[\"result\"][\"issue_rows\"], 30)"
+        },
+        {
+          "path": "scripts/run_back_top1_feedback_search.py",
+          "line": 419,
+          "text": "    best_case[\"recent10_false_snapshot\"] = false_snapshot(best_case_payload[\"result\"][\"issue_rows\"], 10)"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 148,
+          "text": "            \"hot_top5_count\": np.count_nonzero(ranks <= 5, axis=1).astype(np.int8),"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 149,
+          "text": "            \"hot_top10_count\": np.count_nonzero(ranks <= 10, axis=1).astype(np.int8),"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 150,
+          "text": "            \"hot_top15_count\": np.count_nonzero(ranks <= 15, axis=1).astype(np.int8),"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 231,
+          "text": "    masks[\"hot_top5_ge2\"] = f[\"hot_top5_count\"] >= 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 232,
+          "text": "    masks[\"hot_top5_ge3\"] = f[\"hot_top5_count\"] >= 3"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 233,
+          "text": "    masks[\"hot_top10_ge1\"] = f[\"hot_top10_count\"] >= 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 234,
+          "text": "    masks[\"hot_top10_ge2\"] = f[\"hot_top10_count\"] >= 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 235,
+          "text": "    masks[\"hot_top10_ge3\"] = f[\"hot_top10_count\"] >= 3"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 236,
+          "text": "    masks[\"hot_top10_eq4\"] = f[\"hot_top10_count\"] == 4"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 237,
+          "text": "    masks[\"hot_top15_ge1\"] = f[\"hot_top15_count\"] >= 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 238,
+          "text": "    masks[\"hot_top15_eq1\"] = f[\"hot_top15_count\"] == 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 239,
+          "text": "    masks[\"hot_top15_ge2\"] = f[\"hot_top15_count\"] >= 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 240,
+          "text": "    masks[\"hot_top15_ge3\"] = f[\"hot_top15_count\"] >= 3"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 241,
+          "text": "    masks[\"hot_top15_eq4\"] = f[\"hot_top15_count\"] == 4"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 262,
+          "text": "    masks[\"hot15_ge3__cold25_eq0\"] = masks[\"hot_top15_ge3\"] & masks[\"cold_25plus_eq0\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 263,
+          "text": "    masks[\"hot15_ge3__worst_le24\"] = masks[\"hot_top15_ge3\"] & masks[\"worst_rank_le24\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 264,
+          "text": "    masks[\"hot10_ge2__cold25_eq0\"] = masks[\"hot_top10_ge2\"] & masks[\"cold_25plus_eq0\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 265,
+          "text": "    masks[\"hot10_ge2__worst_le24\"] = masks[\"hot_top10_ge2\"] & masks[\"worst_rank_le24\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 285,
+          "text": "        masks[\"hot15_ge3__rep4_le1\"] = masks[\"hot_top15_ge3\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 286,
+          "text": "        masks[\"hot10_ge2__rep4_le1\"] = masks[\"hot_top10_ge2\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 287,
+          "text": "        masks[\"hot15_ge3__cold25_eq0__rep4_le1\"] = ("
+        }
+      ]
+    },
+    "cold": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "开发记录.txt",
+          "line": 3865,
+          "text": "-  scripts/run_front4_true_vs_fake_cut_experiment.pyȺŶ/ȱͷ/4 compound cut predicateshot10_ge2__rep4_le1hot15_ge3__rep4_le1hot15_ge3__cold25_eq0hot15_ge3__worst_le24hot10_ge2__cold25_eq0 ȡ"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 151,
+          "text": "            \"cold_25plus_count\": np.count_nonzero(ranks >= 25, axis=1).astype(np.int8),"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 152,
+          "text": "            \"cold_30plus_count\": np.count_nonzero(ranks >= 30, axis=1).astype(np.int8),"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 242,
+          "text": "    masks[\"cold_25plus_eq0\"] = f[\"cold_25plus_count\"] == 0"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 243,
+          "text": "    masks[\"cold_25plus_ge1\"] = f[\"cold_25plus_count\"] >= 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 244,
+          "text": "    masks[\"cold_25plus_ge2\"] = f[\"cold_25plus_count\"] >= 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 245,
+          "text": "    masks[\"cold_30plus_eq0\"] = f[\"cold_30plus_count\"] == 0"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 246,
+          "text": "    masks[\"cold_30plus_ge1\"] = f[\"cold_30plus_count\"] >= 1"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 247,
+          "text": "    masks[\"cold_30plus_ge2\"] = f[\"cold_30plus_count\"] >= 2"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 262,
+          "text": "    masks[\"hot15_ge3__cold25_eq0\"] = masks[\"hot_top15_ge3\"] & masks[\"cold_25plus_eq0\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 264,
+          "text": "    masks[\"hot10_ge2__cold25_eq0\"] = masks[\"hot_top10_ge2\"] & masks[\"cold_25plus_eq0\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 287,
+          "text": "        masks[\"hot15_ge3__cold25_eq0__rep4_le1\"] = ("
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 288,
+          "text": "            masks[\"hot_top15_ge3\"] & masks[\"cold_25plus_eq0\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 290,
+          "text": "        masks[\"hot10_ge2__cold25_eq0__rep4_le1\"] = ("
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 291,
+          "text": "            masks[\"hot_top10_ge2\"] & masks[\"cold_25plus_eq0\"] & masks[\"repeat_prev4_le1\"]"
+        },
+        {
+          "path": "scripts/run_front4_true_vs_fake_cut_experiment.py",
+          "line": 376,
+          "text": "        \"cold_25plus_count\","
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 670,
+          "text": "        \"cold\","
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 686,
+          "text": "        \"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\": any("
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 699,
+          "text": "            \"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\","
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1382,
+          "text": "          \"text\": \"            masks[\\\"hot_top15_ge3\\\"] & masks[\\\"cold_25plus_eq0\\\"] & masks[\\\"repeat_prev4_le1\\\"]\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1387,
+          "text": "          \"text\": \"            masks[\\\"hot_top10_ge2\\\"] & masks[\\\"cold_25plus_eq0\\\"] & masks[\\\"repeat_prev4_le1\\\"]\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1457,
+          "text": "          \"text\": \"        \\\"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\\\": any(\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1462,
+          "text": "          \"text\": \"            \\\"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 1847,
+          "text": "          \"text\": \"-  scripts/run_front4_true_vs_fake_cut_experiment.pyȺŶ/ȱͷ/4 compound cut predicateshot10_ge2__rep4_le1hot15_ge3__rep4_le1hot15_ge3__cold25_eq0hot15_ge3__worst_le24hot10_ge2__cold25_eq0 ȡ\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2007,
+          "text": "          \"text\": \"    masks[\\\"hot15_ge3__cold25_eq0\\\"] = masks[\\\"hot_top15_ge3\\\"] & masks[\\\"cold_25plus_eq0\\\"]\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2017,
+          "text": "          \"text\": \"    masks[\\\"hot10_ge2__cold25_eq0\\\"] = masks[\\\"hot_top10_ge2\\\"] & masks[\\\"cold_25plus_eq0\\\"]\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2037,
+          "text": "          \"text\": \"        masks[\\\"hot15_ge3__cold25_eq0__rep4_le1\\\"] = (\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2041,
+          "text": "    \"cold\": {"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2047,
+          "text": "          \"text\": \"-  scripts/run_front4_true_vs_fake_cut_experiment.pyȺŶ/ȱͷ/4 compound cut predicateshot10_ge2__rep4_le1hot15_ge3__rep4_le1hot15_ge3__cold25_eq0hot15_ge3__worst_le24hot10_ge2__cold25_eq0 ȡ\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2052,
+          "text": "          \"text\": \"            \\\"cold_25plus_count\\\": np.count_nonzero(ranks >= 25, axis=1).astype(np.int8),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2057,
+          "text": "          \"text\": \"            \\\"cold_30plus_count\\\": np.count_nonzero(ranks >= 30, axis=1).astype(np.int8),\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2062,
+          "text": "          \"text\": \"    masks[\\\"cold_25plus_eq0\\\"] = f[\\\"cold_25plus_count\\\"] == 0\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2067,
+          "text": "          \"text\": \"    masks[\\\"cold_25plus_ge1\\\"] = f[\\\"cold_25plus_count\\\"] >= 1\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2072,
+          "text": "          \"text\": \"    masks[\\\"cold_25plus_ge2\\\"] = f[\\\"cold_25plus_count\\\"] >= 2\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2077,
+          "text": "          \"text\": \"    masks[\\\"cold_30plus_eq0\\\"] = f[\\\"cold_30plus_count\\\"] == 0\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2082,
+          "text": "          \"text\": \"    masks[\\\"cold_30plus_ge1\\\"] = f[\\\"cold_30plus_count\\\"] >= 1\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2087,
+          "text": "          \"text\": \"    masks[\\\"cold_30plus_ge2\\\"] = f[\\\"cold_30plus_count\\\"] >= 2\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2092,
+          "text": "          \"text\": \"    masks[\\\"hot15_ge3__cold25_eq0\\\"] = masks[\\\"hot_top15_ge3\\\"] & masks[\\\"cold_25plus_eq0\\\"]\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2097,
+          "text": "          \"text\": \"    masks[\\\"hot10_ge2__cold25_eq0\\\"] = masks[\\\"hot_top10_ge2\\\"] & masks[\\\"cold_25plus_eq0\\\"]\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2102,
+          "text": "          \"text\": \"        masks[\\\"hot15_ge3__cold25_eq0__rep4_le1\\\"] = (\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2107,
+          "text": "          \"text\": \"            masks[\\\"hot_top15_ge3\\\"] & masks[\\\"cold_25plus_eq0\\\"] & masks[\\\"repeat_prev4_le1\\\"]\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2112,
+          "text": "          \"text\": \"        masks[\\\"hot10_ge2__cold25_eq0__rep4_le1\\\"] = (\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2117,
+          "text": "          \"text\": \"            masks[\\\"hot_top10_ge2\\\"] & masks[\\\"cold_25plus_eq0\\\"] & masks[\\\"repeat_prev4_le1\\\"]\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2122,
+          "text": "          \"text\": \"        \\\"cold_25plus_count\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2127,
+          "text": "          \"text\": \"        \\\"cold\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2132,
+          "text": "          \"text\": \"        \\\"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\\\": any(\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2137,
+          "text": "          \"text\": \"            \\\"rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2142,
+          "text": "          \"text\": \"{\\\"best_true_features\\\": {\\\"cold_25plus_count\\\": 0, \\\"entity_group_count\\\": 4, \\\"entity_run_len\\\": 1, \\\"high_count\\\": 1, \\\"hot_top10_count\\\": 1, \\\"hot_top15_count\\\": 2, \\\"low_count\\\": 2, \\\"mid_count\\\": 1, \\\"odd_count\\\": 2, \\\"repeat_prev1\\\": 0, \\\"repeat_prev10\\\": 3, \\\"repeat_prev4\\"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2147,
+          "text": "          \"text\": \"{\\\"best_true_features\\\": {\\\"cold_25plus_count\\\": 1, \\\"entity_group_count\\\": 3, \\\"entity_run_len\\\": 2, \\\"high_count\\\": 0, \\\"hot_top10_count\\\": 2, \\\"hot_top15_count\\\": 3, \\\"low_count\\\": 2, \\\"mid_count\\\": 2, \\\"odd_count\\\": 3, \\\"repeat_prev1\\\": 1, \\\"repeat_prev10\\\": 4, \\\"repeat_prev4\\"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2152,
+          "text": "          \"text\": \"{\\\"best_true_features\\\": {\\\"cold_25plus_count\\\": 1, \\\"entity_group_count\\\": 4, \\\"entity_run_len\\\": 1, \\\"high_count\\\": 1, \\\"hot_top10_count\\\": 0, \\\"hot_top15_count\\\": 1, \\\"low_count\\\": 1, \\\"mid_count\\\": 2, \\\"odd_count\\\": 2, \\\"repeat_prev1\\\": 0, \\\"repeat_prev10\\\": 3, \\\"repeat_prev4\\"
+        }
+      ]
+    },
+    "shift": {
+      "count_capped_at_50": 40,
+      "sample_hits": [
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 671,
+          "text": "        \"shift\","
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 198,
+          "text": "        mask |= np.left_shift(np.uint64(1), np.uint64(int(number) - 1))"
+        },
+        {
+          "path": "scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 67,
+          "text": "SHIFT_POSITIONS = np.arange(35, dtype=np.uint64)"
+        },
+        {
+          "path": "scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 74,
+          "text": "        masks |= np.left_shift(np.uint64(1), numbers[:, col].astype(np.uint64) - np.uint64(1))"
+        },
+        {
+          "path": "scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 92,
+          "text": "    for position in SHIFT_POSITIONS.tolist():"
+        },
+        {
+          "path": "scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 115,
+          "text": "            mask |= np.left_shift(np.uint64(1), np.uint64(value - 2))"
+        },
+        {
+          "path": "scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 117,
+          "text": "            mask |= np.left_shift(np.uint64(1), np.uint64(value))"
+        },
+        {
+          "path": "scripts/run_window_combo_repeat_feature_ablation_exact.py",
+          "line": 82,
+          "text": "        mask |= np.left_shift(np.uint64(1), np.uint64(int(number) - 1))"
+        },
+        {
+          "path": "src/dlt_back/generate/exhaustive_single.py",
+          "line": 66,
+          "text": "        masks |= np.left_shift(1, np.mod(front_numbers[:, column], 10).astype(np.uint16))"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2296,
+          "text": "    \"shift\": {"
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2302,
+          "text": "          \"text\": \"        \\\"shift\\\",\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2307,
+          "text": "          \"text\": \"        mask |= np.left_shift(np.uint64(1), np.uint64(int(number) - 1))\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2312,
+          "text": "          \"text\": \"SHIFT_POSITIONS = np.arange(35, dtype=np.uint64)\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2317,
+          "text": "          \"text\": \"        masks |= np.left_shift(np.uint64(1), numbers[:, col].astype(np.uint64) - np.uint64(1))\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2322,
+          "text": "          \"text\": \"    for position in SHIFT_POSITIONS.tolist():\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2327,
+          "text": "          \"text\": \"            mask |= np.left_shift(np.uint64(1), np.uint64(value - 2))\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2332,
+          "text": "          \"text\": \"            mask |= np.left_shift(np.uint64(1), np.uint64(value))\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2337,
+          "text": "          \"text\": \"        mask |= np.left_shift(np.uint64(1), np.uint64(int(number) - 1))\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.json",
+          "line": 2342,
+          "text": "          \"text\": \"        masks |= np.left_shift(1, np.mod(front_numbers[:, column], 10).astype(np.uint16))\""
+        },
+        {
+          "path": "reports/v2/dummy_guard_audit_latest.md",
+          "line": 42,
+          "text": "| shift | 9 |"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_gptpro_v2_audit.py",
+          "line": 670,
+          "text": "        \"shift\","
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_strategy_review.py",
+          "line": 198,
+          "text": "        mask |= np.left_shift(np.uint64(1), np.uint64(int(number) - 1))"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 67,
+          "text": "SHIFT_POSITIONS = np.arange(35, dtype=np.uint64)"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 74,
+          "text": "        masks |= np.left_shift(np.uint64(1), numbers[:, col].astype(np.uint64) - np.uint64(1))"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 92,
+          "text": "    for position in SHIFT_POSITIONS.tolist():"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 115,
+          "text": "            mask |= np.left_shift(np.uint64(1), np.uint64(value - 2))"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_window_combo_entity_feature_ablation_exact.py",
+          "line": 117,
+          "text": "            mask |= np.left_shift(np.uint64(1), np.uint64(value))"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/scripts/run_window_combo_repeat_feature_ablation_exact.py",
+          "line": 82,
+          "text": "        mask |= np.left_shift(np.uint64(1), np.uint64(int(number) - 1))"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/src/dlt_back/generate/exhaustive_single.py",
+          "line": 66,
+          "text": "        masks |= np.left_shift(1, np.mod(front_numbers[:, column], 10).astype(np.uint16))"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2296,
+          "text": "    \"shift\": {"
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2302,
+          "text": "          \"text\": \"        \\\"shift\\\",\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2307,
+          "text": "          \"text\": \"        mask |= np.left_shift(np.uint64(1), np.uint64(int(number) - 1))\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2312,
+          "text": "          \"text\": \"SHIFT_POSITIONS = np.arange(35, dtype=np.uint64)\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2317,
+          "text": "          \"text\": \"        masks |= np.left_shift(np.uint64(1), numbers[:, col].astype(np.uint64) - np.uint64(1))\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2322,
+          "text": "          \"text\": \"    for position in SHIFT_POSITIONS.tolist():\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2327,
+          "text": "          \"text\": \"            mask |= np.left_shift(np.uint64(1), np.uint64(value - 2))\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2332,
+          "text": "          \"text\": \"            mask |= np.left_shift(np.uint64(1), np.uint64(value))\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2337,
+          "text": "          \"text\": \"        mask |= np.left_shift(np.uint64(1), np.uint64(int(number) - 1))\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.json",
+          "line": 2342,
+          "text": "          \"text\": \"        masks |= np.left_shift(1, np.mod(front_numbers[:, column], 10).astype(np.uint16))\""
+        },
+        {
+          "path": "data/reports/gptpro_review_package/gptpro_model_package_v2_audit_20260421_173744/reports/v2/dummy_guard_audit_latest.md",
+          "line": 42,
+          "text": "| shift | 9 |"
+        }
+      ]
+    },
+    "actual": {
+      "count_capped_at_50": 50,
+      "sample_hits": [
+        {
+          "path": "开发记录.txt",
+          "line": 3466,
+          "text": "- ѲʵE:\\911\\judge_agent\\Sisyphus\\issues\\23001\\actual_result.jsoncandidate_outcomes.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3492,
+          "text": "-  actual_result.json  review_request"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3494,
+          "text": "- ϢȰ decision + actual_result Ӳɼܳɱ 60ܻؿ 60ӯ 0ROI 0"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3507,
+          "text": "- Ѹ E:\\911\\.txt  E:\\911\\judge_agent\\rules\\Ϣ.txtԤǰд decision.mdֹȡ actual_result.json δУdecision ̺ʾ̡"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3519,
+          "text": "-  25077  E:\\911\\judge_agent\\CodexPredictor\\issues\\25077\\module_signal_snapshot.jsonδ actual_result.jsonδд decision.md"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3521,
+          "text": "- 25077 ̶ȡ module_signal_snapshot д decision.mdٽʾ actual_result.json"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3551,
+          "text": "- Ŀ¼δд actual_result.jsonԱǰ״̬"
+        },
+        {
+          "path": "开发记录.txt",
+          "line": 3894,
+          "text": "- ԤģʽֻȡԴ֮ǰʷһڹźŰȡĿ actual_resultд decisionðԤԱƱѡءfront4 ǼܶС״̬Ͳλѡ"
+        },
+        {
+          "path": "规则书.txt",
+          "line": 105,
+          "text": "8. 预测员写 decision.md 前，不准读取当期 actual_result.json，不准打开原始数据里当期及之后的开奖行。"
+        },
+        {
+          "path": "scripts/prepare_sisyphus_review_batch.py",
+          "line": 42,
+          "text": "def build_actual_result(draw) -> dict[str, object]:"
+        },
+        {
+          "path": "scripts/prepare_sisyphus_review_batch.py",
+          "line": 63,
+          "text": "            f\"2. 读取 `issues\\\\{issue_id}\\\\actual_result.json`。\","
+        },
+        {
+          "path": "scripts/prepare_sisyphus_review_batch.py",
+          "line": 73,
+          "text": "    parser = argparse.ArgumentParser(description=\"Prepare actual results and review requests for a main Codex predictor training batch.\")"
+        },
+        {
+          "path": "scripts/prepare_sisyphus_review_batch.py",
+          "line": 90,
+          "text": "        actual_path = issue_dir / \"actual_result.json\""
+        },
+        {
+          "path": "scripts/prepare_sisyphus_review_batch.py",
+          "line": 92,
+          "text": "        write_text(actual_path, json.dumps(build_actual_result(draw), ensure_ascii=False, indent=2))"
+        },
+        {
+          "path": "scripts/prepare_sisyphus_review_batch.py",
+          "line": 97,
+          "text": "                \"actual_result_path\": str(actual_path),"
+        },
+        {
+          "path": "scripts/prepare_sisyphus_training_batch.py",
+          "line": 38,
+          "text": "            \"4. 不准打开 actual_result.json，不准运行 review 脚本。\","
+        },
+        {
+          "path": "scripts/run_candidate_pool_topk_ceiling_review.py",
+          "line": 727,
+          "text": "            \"- Exact jackpot rank measures where the actual 5+2 ticket falls in the full scored space.\","
+        },
+        {
+          "path": "scripts/run_extract_right_tail_samples.py",
+          "line": 101,
+          "text": "    return first_numbers(row, (\"truth_front\", \"actual_front\", \"draw_front\", \"winning_front\"))"
+        },
+        {
+          "path": "scripts/run_extract_right_tail_samples.py",
+          "line": 105,
+          "text": "    return first_numbers(row, (\"truth_back\", \"actual_back\", \"draw_back\", \"winning_back\"))"
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 438,
+          "text": "        \"actual_issue_count\": len(issue_ids),"
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 439,
+          "text": "        \"actual_start_issue\": issue_ids[0] if issue_ids else None,"
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 440,
+          "text": "        \"actual_end_issue\": issue_ids[-1] if issue_ids else None,"
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 441,
+          "text": "        \"actual_start_date\": draw_dates[0] if draw_dates else None,"
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 442,
+          "text": "        \"actual_end_date\": draw_dates[-1] if draw_dates else None,"
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 474,
+          "text": "                f\"- actual: {period['actual_start_issue']} {period['actual_start_date']} ~ {period['actual_end_issue']} {period['actual_end_date']}\","
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 475,
+          "text": "                f\"- issue_count: {period['actual_issue_count']}\","
+        },
+        {
+          "path": "scripts/run_front4_skeleton_cut_backtest.py",
+          "line": 575,
+          "text": "                        \"actual_issue_count\": period[\"actual_issue_count\"],"
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 672,
+          "text": "        \"actual\","
+        },
+        {
+          "path": "scripts/run_gptpro_v2_audit.py",
+          "line": 1148,
+          "text": "        f\"- actual_packed_file_count: {len(files)}\","
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 61,
+          "text": "    build_actual_arrays,"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 286,
+          "text": "    actual = build_actual_arrays(draws)"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 287,
+          "text": "    front_prev1_mask = np.array([union_last_masks(actual[\"front_masks\"], 1)], dtype=np.uint64)"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 288,
+          "text": "    front_prev2_mask = np.array([union_last_masks(actual[\"front_masks\"], 2)], dtype=np.uint64)"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 289,
+          "text": "    front_prev4_mask = np.array([union_last_masks(actual[\"front_masks\"], 4)], dtype=np.uint64)"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 290,
+          "text": "    front_prev10_mask = np.array([union_last_masks(actual[\"front_masks\"], 10)], dtype=np.uint64)"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 291,
+          "text": "    back_prev2_mask = np.array([union_last_masks(actual[\"back_masks\"], 2)], dtype=np.uint64)"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 306,
+          "text": "            np.bincount(actual[\"front_clean_prev1\"][hist_idx], minlength=6),"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 310,
+          "text": "            np.bincount(actual[\"front_clean_prev4\"][hist_idx], minlength=6),"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 314,
+          "text": "            np.bincount(actual[\"front_clean_prev10\"][hist_idx], minlength=6),"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 318,
+          "text": "            np.bincount(actual[\"front_repeat_prev2\"][hist_idx], minlength=6),"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 322,
+          "text": "            np.bincount(actual[\"front_repeat_prev4\"][hist_idx], minlength=6),"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 326,
+          "text": "            np.bincount(actual[\"back_repeat_prev2\"][hist_idx], minlength=3),"
+        },
+        {
+          "path": "scripts/run_right_tail_mainline_v1.py",
+          "line": 1381,
+          "text": "            \"right_tail_label_status\": \"pending_actual_result\","
+        },
+        {
+          "path": "scripts/run_right_tail_structure_exhaustive_miner.py",
+          "line": 812,
+          "text": "        \"- Positive label means the skeleton is one of the actual draw front4 skeletons.\","
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 419,
+          "text": "def build_actual_arrays(draws) -> dict[str, np.ndarray]:"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 467,
+          "text": "    actual = build_actual_arrays(draws)"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 485,
+          "text": "        front_prev1_mask[row_index] = actual[\"front_prev1\"][draw_index]"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 486,
+          "text": "        front_prev2_mask[row_index] = actual[\"front_prev2\"][draw_index]"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 487,
+          "text": "        front_prev4_mask[row_index] = actual[\"front_prev4\"][draw_index]"
+        },
+        {
+          "path": "scripts/run_strategy_review.py",
+          "line": 488,
+          "text": "        front_prev10_mask[row_index] = actual[\"front_prev10\"][draw_index]"
+        }
+      ]
+    }
+  },
+  "latest_report_sources": [
+    {
+      "report": "E:\\911\\data\\reports\\right_tail_mainline_v1\\right_tail_mainline_v1_backtest_latest.json",
+      "exists": true,
+      "source_file": "E:\\911\\data\\raw\\dlt_clean_20260420_26041_merged.json",
+      "uses_dummy_source": false,
+      "source_latest_issue": null,
+      "prediction_issue_id": null,
+      "mode": "backtest"
+    },
+    {
+      "report": "E:\\911\\data\\reports\\right_tail_mainline_v1\\right_tail_mainline_v1_predict_latest.json",
+      "exists": true,
+      "source_file": "E:\\911\\data\\raw\\dlt_clean_20260420_26041_merged.json",
+      "uses_dummy_source": false,
+      "source_latest_issue": "26041",
+      "prediction_issue_id": "26042",
+      "mode": "predict"
+    },
+    {
+      "report": "E:\\911\\data\\reports\\right_tail_predraw_entry_audit\\right_tail_predraw_entry_audit_latest.json",
+      "exists": true,
+      "source_file": "E:\\911\\data\\raw\\dlt_clean_20260420_26041_merged.json",
+      "uses_dummy_source": false,
+      "source_latest_issue": null,
+      "prediction_issue_id": null,
+      "mode": null
+    },
+    {
+      "report": "E:\\911\\data\\reports\\right_tail_structure_miner\\right_tail_structure_miner_latest.json",
+      "exists": true,
+      "source_file": "E:\\911\\data\\raw\\dlt_clean_20260420_26041_merged.json",
+      "uses_dummy_source": false,
+      "source_latest_issue": null,
+      "prediction_issue_id": null,
+      "mode": null
+    }
+  ],
+  "checks": {
+    "prediction_mode_uses_target_issue_as_history": false,
+    "target_issue_entered_history_dataframe": false,
+    "formal_latest_reports_use_dummy_source": false,
+    "rolling_window_repeat_prev_hot_cold_front4_support_reads_dummy_row": false,
+    "dummy_file_is_quarantined_in_package": true,
+    "real_history_latest_issue": "26041",
+    "dummy_history_latest_issue": "26042"
+  },
+  "notes": [
+    "The dummy row remains in the repository raw data folder for provenance but is copied into package data/quarantine only.",
+    "The formal latest v1 backtest/predict, predraw audit, and structure miner sources are expected to point to 26041 real history.",
+    "If this audit reports FAIL, inspect latest_report_sources before using any formal train/backtest/predict output."
+  ],
+  "runtime_sec": 29.951
+}

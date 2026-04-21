@@ -1,0 +1,6863 @@
+{
+  "created_at": "2026-04-20T23:01:19",
+  "period": {
+    "phase": "2026",
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "candidate_id": "clean_release_adjusted",
+  "score_mode": "direct_front4",
+  "max_atoms": 3,
+  "rule_count": 341503,
+  "atom_count": 127,
+  "issue_count": 7,
+  "baseline": {
+    "summary": {
+      "issue_count": 7,
+      "top1": 0,
+      "top10": 0,
+      "top50": 0,
+      "top100": 0,
+      "top500": 1,
+      "top1000": 3,
+      "top2000": 4,
+      "top5000": 6,
+      "median_rank": 1734.0,
+      "avg_rank": 3985.714,
+      "best_rank": 261,
+      "worst_rank": 16671
+    },
+    "fake_top1_killed_count": 0,
+    "rank_rows": [
+      {
+        "issue_id": "26002",
+        "truth_front": [
+          4,
+          8,
+          15,
+          20,
+          31
+        ],
+        "best_true_front4": [
+          4,
+          8,
+          15,
+          31
+        ],
+        "best_true_front4_after": [
+          4,
+          8,
+          15,
+          31
+        ],
+        "before_rank": 702,
+        "after_rank": 702,
+        "best_true_id_after": 17775,
+        "truth_survives": true,
+        "fake_top1_killed": false
+      },
+      {
+        "issue_id": "26003",
+        "truth_front": [
+          2,
+          9,
+          11,
+          15,
+          16
+        ],
+        "best_true_front4": [
+          9,
+          11,
+          15,
+          16
+        ],
+        "best_true_front4_after": [
+          9,
+          11,
+          15,
+          16
+        ],
+        "before_rank": 4179,
+        "after_rank": 4179,
+        "best_true_id_after": 35176,
+        "truth_survives": true,
+        "fake_top1_killed": false
+      },
+      {
+        "issue_id": "26004",
+        "truth_front": [
+          5,
+          18,
+          23,
+          25,
+          32
+        ],
+        "best_true_front4": [
+          5,
+          18,
+          23,
+          32
+        ],
+        "best_true_front4_after": [
+          5,
+          18,
+          23,
+          32
+        ],
+        "before_rank": 261,
+        "after_rank": 261,
+        "best_true_id_after": 24205,
+        "truth_survives": true,
+        "fake_top1_killed": false
+      },
+      {
+        "issue_id": "26006",
+        "truth_front": [
+          5,
+          12,
+          18,
+          23,
+          35
+        ],
+        "best_true_front4": [
+          5,
+          12,
+          18,
+          23
+        ],
+        "best_true_front4_after": [
+          5,
+          12,
+          18,
+          23
+        ],
+        "before_rank": 869,
+        "after_rank": 869,
+        "best_true_id_after": 23035,
+        "truth_survives": true,
+        "fake_top1_killed": false
+      },
+      {
+        "issue_id": "26010",
+        "truth_front": [
+          2,
+          3,
+          13,
+          18,
+          26
+        ],
+        "best_true_front4": [
+          2,
+          13,
+          18,
+          26
+        ],
+        "best_true_front4_after": [
+          2,
+          13,
+          18,
+          26
+        ],
+        "before_rank": 16671,
+        "after_rank": 16671,
+        "best_true_id_after": 9754,
+        "truth_survives": true,
+        "fake_top1_killed": false
+      },
+      {
+        "issue_id": "26030",
+        "truth_front": [
+          2,
+          13,
+          22,
+          28,
+          34
+        ],
+        "best_true_front4": [
+          2,
+          13,
+          22,
+          28
+        ],
+        "best_true_front4_after": [
+          2,
+          13,
+          22,
+          28
+        ],
+        "before_rank": 3484,
+        "after_rank": 3484,
+        "best_true_id_after": 9814,
+        "truth_survives": true,
+        "fake_top1_killed": false
+      },
+      {
+        "issue_id": "26033",
+        "truth_front": [
+          3,
+          5,
+          7,
+          9,
+          18
+        ],
+        "best_true_front4": [
+          3,
+          5,
+          9,
+          18
+        ],
+        "best_true_front4_after": [
+          3,
+          5,
+          9,
+          18
+        ],
+        "before_rank": 1734,
+        "after_rank": 1734,
+        "best_true_id_after": 11997,
+        "truth_survives": true,
+        "fake_top1_killed": false
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "rule": [
+        "hot_top10_ge1",
+        "repeat_prev10_ge3",
+        "repeat_prev2_le1"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 0,
+        "top10": 0,
+        "top50": 1,
+        "top100": 1,
+        "top500": 3,
+        "top1000": 3,
+        "top2000": 4,
+        "top5000": 4,
+        "median_rank": 1294.0,
+        "avg_rank": 4882.571,
+        "best_rank": 38,
+        "worst_rank": 16823
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 226,
+          "best_true_id_after": 17775,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1294,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 38,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 189,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 10137,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 16823,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            5,
+            7,
+            9,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 5471,
+          "best_true_id_after": 21336,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "rule": [
+        "high_count_ge1",
+        "hot_top10_ge1"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 0,
+        "top10": 0,
+        "top50": 1,
+        "top100": 2,
+        "top500": 2,
+        "top1000": 3,
+        "top2000": 3,
+        "top5000": 4,
+        "median_rank": 3001.0,
+        "avg_rank": 4155.143,
+        "best_rank": 14,
+        "worst_rank": 9357
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 9275,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 735,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 14,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 94,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 6610,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 9357,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            5,
+            7,
+            9,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 3001,
+          "best_true_id_after": 21336,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "rule": [
+        "repeat_prev4_le1"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 0,
+        "top10": 1,
+        "top50": 2,
+        "top100": 2,
+        "top500": 3,
+        "top1000": 3,
+        "top2000": 3,
+        "top5000": 6,
+        "median_rank": 2263.0,
+        "avg_rank": 2050.0,
+        "best_rank": 4,
+        "worst_rank": 5090
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 3246,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 243,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 4,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 40,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 3464,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 5090,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 2263,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "rule": [
+        "repeat_prev1_eq0",
+        "span_le24"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 1,
+        "top10": 1,
+        "top50": 2,
+        "top100": 2,
+        "top500": 3,
+        "top1000": 3,
+        "top2000": 4,
+        "top5000": 7,
+        "median_rank": 1660.0,
+        "avg_rank": 1359.143,
+        "best_rank": 1,
+        "worst_rank": 3272
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 2165,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 124,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 18,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 2274,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 3272,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1660,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "rule": [
+        "high_count_ge1",
+        "repeat_prev10_eq3",
+        "repeat_prev2_ge1"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 1,
+        "top10": 2,
+        "top50": 2,
+        "top100": 3,
+        "top500": 3,
+        "top1000": 4,
+        "top2000": 6,
+        "top5000": 7,
+        "median_rank": 998.0,
+        "avg_rank": 921.571,
+        "best_rank": 1,
+        "worst_rank": 2007
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 1669,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 93,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 10,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 1673,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 2007,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 998,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 6,
+      "rule": [
+        "cold_30plus_eq0",
+        "entity_run_le1",
+        "repeat_prev2_ge1"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 1,
+        "top10": 2,
+        "top50": 3,
+        "top100": 3,
+        "top500": 3,
+        "top1000": 5,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 556.0,
+        "avg_rank": 514.286,
+        "best_rank": 1,
+        "worst_rank": 1079
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 851,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 40,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 3,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 1079,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 1070,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 556,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 7,
+      "rule": [
+        "repeat_prev1_ge1",
+        "repeat_prev2_eq2",
+        "worst_rank_ge30"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 2,
+        "top10": 2,
+        "top50": 3,
+        "top100": 3,
+        "top500": 4,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 431.0,
+        "avg_rank": 380.714,
+        "best_rank": 1,
+        "worst_rank": 777
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 673,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 24,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 777,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 758,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 431,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 8,
+      "rule": [
+        "repeat_prev4_eq2",
+        "tail_groups_eq2"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 2,
+        "top10": 3,
+        "top50": 3,
+        "top100": 3,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 275.0,
+        "avg_rank": 229.143,
+        "best_rank": 1,
+        "worst_rank": 486
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 364,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 5,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 486,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 472,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 275,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 9,
+      "rule": [
+        "min_num_le3",
+        "repeat_prev10_ge3",
+        "tail_digits_eq4"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 2,
+        "top10": 3,
+        "top50": 3,
+        "top100": 3,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 115.0,
+        "avg_rank": 144.714,
+        "best_rank": 1,
+        "worst_rank": 342
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 306,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 3,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 245,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 342,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 115,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 10,
+      "rule": [
+        "min_num_ge6",
+        "sum_ge75"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 2,
+        "top10": 3,
+        "top50": 4,
+        "top100": 4,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 48.0,
+        "avg_rank": 95.429,
+        "best_rank": 1,
+        "worst_rank": 268
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 268,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 2,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 159,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 189,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 48,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 11,
+      "rule": [
+        "tail_digits_eq4",
+        "worst_rank_le24"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 3,
+        "top10": 3,
+        "top50": 4,
+        "top100": 4,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 40.0,
+        "avg_rank": 81.143,
+        "best_rank": 1,
+        "worst_rank": 209
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 209,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 127,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 189,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 40,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 12,
+      "rule": [
+        "avg_rank_ge20",
+        "repeat_prev2_le1",
+        "sum_le85"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 3,
+        "top10": 3,
+        "top50": 4,
+        "top100": 6,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 29.0,
+        "avg_rank": 50.429,
+        "best_rank": 1,
+        "worst_rank": 142
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 142,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 79,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 100,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 29,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 13,
+      "rule": [
+        "min_num_le5",
+        "odd_count_ge3",
+        "repeat_prev10_ge3"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 3,
+        "top10": 3,
+        "top50": 5,
+        "top100": 6,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 21.0,
+        "avg_rank": 39.429,
+        "best_rank": 1,
+        "worst_rank": 127
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 127,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 48,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 77,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 21,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 14,
+      "rule": [
+        "hot_top15_ge1",
+        "repeat_prev2_le1",
+        "same_tail_extra_ge1"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 3,
+        "top10": 4,
+        "top50": 6,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 9.0,
+        "avg_rank": 27.714,
+        "best_rank": 1,
+        "worst_rank": 93
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 93,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 45,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 44,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 9,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 15,
+      "rule": [
+        "min_gap_eq1",
+        "repeat_prev10_eq3"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 3,
+        "top10": 4,
+        "top50": 6,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 7.0,
+        "avg_rank": 21.0,
+        "best_rank": 1,
+        "worst_rank": 59
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 59,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 38,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 40,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 7,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 16,
+      "rule": [
+        "odd_count_le1",
+        "sum_le85"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 3,
+        "top10": 4,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 4.0,
+        "avg_rank": 16.286,
+        "best_rank": 1,
+        "worst_rank": 38
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 38,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 35,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 34,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 4,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 17,
+      "rule": [
+        "cold_25plus_ge2",
+        "tail_run_eq2"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 3,
+        "top10": 4,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 3.0,
+        "avg_rank": 12.429,
+        "best_rank": 1,
+        "worst_rank": 30
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 29,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 30,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 22,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 3,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 18,
+      "rule": [
+        "cold_30plus_eq0",
+        "min_num_le3",
+        "worst_rank_ge25"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 4,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 11.286,
+        "best_rank": 1,
+        "worst_rank": 29
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 24,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 29,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 22,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 19,
+      "rule": [
+        "hot_top15_ge3",
+        "span_le16",
+        "worst_rank_ge30"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 5,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 9.143,
+        "best_rank": 1,
+        "worst_rank": 26
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 24,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 26,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 10,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 20,
+      "rule": [
+        "low_count_ge3",
+        "repeat_prev10_ge3"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 5,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 7.286,
+        "best_rank": 1,
+        "worst_rank": 20
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 19,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 20,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 8,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 21,
+      "rule": [
+        "min_num_ge6",
+        "repeat_prev4_ge3"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 6,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 5.571,
+        "best_rank": 1,
+        "worst_rank": 17
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 17,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 10,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 8,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 22,
+      "rule": [
+        "hot_top15_ge1",
+        "max_num_ge33"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 6,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 4.571,
+        "best_rank": 1,
+        "worst_rank": 12
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 12,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 9,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 7,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 23,
+      "rule": [
+        "avg_rank_le12",
+        "span_le14"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 7,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 3.571,
+        "best_rank": 1,
+        "worst_rank": 9
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 8,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 9,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 4,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 24,
+      "rule": [
+        "repeat_prev10_ge3",
+        "repeat_prev2_le1",
+        "sum_le75"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 7,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 2.857,
+        "best_rank": 1,
+        "worst_rank": 7
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 5,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 7,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 4,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 25,
+      "rule": [
+        "sum_le85",
+        "tail_digits_eq3",
+        "worst_rank_ge25"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 7,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 2.429,
+        "best_rank": 1,
+        "worst_rank": 5
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 4,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 5,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 4,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 26,
+      "rule": [
+        "repeat_prev2_eq0",
+        "worst_rank_ge30"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 7,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 2.143,
+        "best_rank": 1,
+        "worst_rank": 4
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 3,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 4,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 4,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 27,
+      "rule": [
+        "max_gap_ge22"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 4,
+        "top10": 7,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 1.857,
+        "best_rank": 1,
+        "worst_rank": 4
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 3,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 4,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 2,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 28,
+      "rule": [
+        "min_num_ge12"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 5,
+        "top10": 7,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 1.714,
+        "best_rank": 1,
+        "worst_rank": 4
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 3,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 4,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 1,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 29,
+      "rule": [
+        "hot_top10_eq4"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 5,
+        "top10": 7,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 1.429,
+        "best_rank": 1,
+        "worst_rank": 3
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 3,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 2,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 1,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    },
+    {
+      "step": 30,
+      "rule": [
+        "span_ge27",
+        "sum_le65"
+      ],
+      "summary": {
+        "issue_count": 7,
+        "top1": 6,
+        "top10": 7,
+        "top50": 7,
+        "top100": 7,
+        "top500": 7,
+        "top1000": 7,
+        "top2000": 7,
+        "top5000": 7,
+        "median_rank": 1.0,
+        "avg_rank": 1.286,
+        "best_rank": 1,
+        "worst_rank": 3
+      },
+      "fake_top1_killed_count": 7,
+      "rank_rows": [
+        {
+          "issue_id": "26002",
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "best_true_front4": [
+            4,
+            8,
+            15,
+            31
+          ],
+          "best_true_front4_after": [
+            4,
+            15,
+            20,
+            31
+          ],
+          "before_rank": 702,
+          "after_rank": 3,
+          "best_true_id_after": 19645,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26003",
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "best_true_front4_after": [
+            9,
+            11,
+            15,
+            16
+          ],
+          "before_rank": 4179,
+          "after_rank": 1,
+          "best_true_id_after": 35176,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26004",
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "best_true_front4": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "best_true_front4_after": [
+            5,
+            18,
+            23,
+            32
+          ],
+          "before_rank": 261,
+          "after_rank": 1,
+          "best_true_id_after": 24205,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26006",
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "best_true_front4": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "best_true_front4_after": [
+            5,
+            12,
+            18,
+            23
+          ],
+          "before_rank": 869,
+          "after_rank": 1,
+          "best_true_id_after": 23035,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26010",
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            18,
+            26
+          ],
+          "best_true_front4_after": [
+            2,
+            3,
+            13,
+            18
+          ],
+          "before_rank": 16671,
+          "after_rank": 1,
+          "best_true_id_after": 6231,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26030",
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "best_true_front4": [
+            2,
+            13,
+            22,
+            28
+          ],
+          "best_true_front4_after": [
+            2,
+            22,
+            28,
+            34
+          ],
+          "before_rank": 3484,
+          "after_rank": 1,
+          "best_true_id_after": 11131,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        },
+        {
+          "issue_id": "26033",
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "best_true_front4": [
+            3,
+            5,
+            9,
+            18
+          ],
+          "best_true_front4_after": [
+            3,
+            5,
+            7,
+            18
+          ],
+          "before_rank": 1734,
+          "after_rank": 1,
+          "best_true_id_after": 11944,
+          "truth_survives": true,
+          "fake_top1_killed": true
+        }
+      ]
+    }
+  ],
+  "final": {
+    "summary": {
+      "issue_count": 7,
+      "top1": 6,
+      "top10": 7,
+      "top50": 7,
+      "top100": 7,
+      "top500": 7,
+      "top1000": 7,
+      "top2000": 7,
+      "top5000": 7,
+      "median_rank": 1.0,
+      "avg_rank": 1.286,
+      "best_rank": 1,
+      "worst_rank": 3
+    },
+    "fake_top1_killed_count": 7,
+    "rank_rows": [
+      {
+        "issue_id": "26002",
+        "truth_front": [
+          4,
+          8,
+          15,
+          20,
+          31
+        ],
+        "best_true_front4": [
+          4,
+          8,
+          15,
+          31
+        ],
+        "best_true_front4_after": [
+          4,
+          15,
+          20,
+          31
+        ],
+        "before_rank": 702,
+        "after_rank": 3,
+        "best_true_id_after": 19645,
+        "truth_survives": true,
+        "fake_top1_killed": true
+      },
+      {
+        "issue_id": "26003",
+        "truth_front": [
+          2,
+          9,
+          11,
+          15,
+          16
+        ],
+        "best_true_front4": [
+          9,
+          11,
+          15,
+          16
+        ],
+        "best_true_front4_after": [
+          9,
+          11,
+          15,
+          16
+        ],
+        "before_rank": 4179,
+        "after_rank": 1,
+        "best_true_id_after": 35176,
+        "truth_survives": true,
+        "fake_top1_killed": true
+      },
+      {
+        "issue_id": "26004",
+        "truth_front": [
+          5,
+          18,
+          23,
+          25,
+          32
+        ],
+        "best_true_front4": [
+          5,
+          18,
+          23,
+          32
+        ],
+        "best_true_front4_after": [
+          5,
+          18,
+          23,
+          32
+        ],
+        "before_rank": 261,
+        "after_rank": 1,
+        "best_true_id_after": 24205,
+        "truth_survives": true,
+        "fake_top1_killed": true
+      },
+      {
+        "issue_id": "26006",
+        "truth_front": [
+          5,
+          12,
+          18,
+          23,
+          35
+        ],
+        "best_true_front4": [
+          5,
+          12,
+          18,
+          23
+        ],
+        "best_true_front4_after": [
+          5,
+          12,
+          18,
+          23
+        ],
+        "before_rank": 869,
+        "after_rank": 1,
+        "best_true_id_after": 23035,
+        "truth_survives": true,
+        "fake_top1_killed": true
+      },
+      {
+        "issue_id": "26010",
+        "truth_front": [
+          2,
+          3,
+          13,
+          18,
+          26
+        ],
+        "best_true_front4": [
+          2,
+          13,
+          18,
+          26
+        ],
+        "best_true_front4_after": [
+          2,
+          3,
+          13,
+          18
+        ],
+        "before_rank": 16671,
+        "after_rank": 1,
+        "best_true_id_after": 6231,
+        "truth_survives": true,
+        "fake_top1_killed": true
+      },
+      {
+        "issue_id": "26030",
+        "truth_front": [
+          2,
+          13,
+          22,
+          28,
+          34
+        ],
+        "best_true_front4": [
+          2,
+          13,
+          22,
+          28
+        ],
+        "best_true_front4_after": [
+          2,
+          22,
+          28,
+          34
+        ],
+        "before_rank": 3484,
+        "after_rank": 1,
+        "best_true_id_after": 11131,
+        "truth_survives": true,
+        "fake_top1_killed": true
+      },
+      {
+        "issue_id": "26033",
+        "truth_front": [
+          3,
+          5,
+          7,
+          9,
+          18
+        ],
+        "best_true_front4": [
+          3,
+          5,
+          9,
+          18
+        ],
+        "best_true_front4_after": [
+          3,
+          5,
+          7,
+          18
+        ],
+        "before_rank": 1734,
+        "after_rank": 1,
+        "best_true_id_after": 11944,
+        "truth_survives": true,
+        "fake_top1_killed": true
+      }
+    ]
+  },
+  "stopped_reason": "no_improving_rule_found"
+}

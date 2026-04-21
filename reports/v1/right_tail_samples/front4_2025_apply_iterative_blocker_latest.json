@@ -1,0 +1,3967 @@
+{
+  "created_at": "2026-04-20T23:22:21",
+  "mode": "apply_2026_iterative_blocker_rules_to_2025_all_issues",
+  "period": {
+    "phase": "2025",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "candidate_id": "clean_release_adjusted",
+  "score_mode": "direct_front4",
+  "source_sweeper": "E:\\911\\data\\reports\\right_tail_samples\\front4_iterative_blocker_sweeper_latest.json",
+  "source_sweeper_steps": 30,
+  "issue_count": 150,
+  "baseline_summary": {
+    "issue_count": 150,
+    "top1": 0,
+    "top10": 0,
+    "top50": 0,
+    "top100": 1,
+    "top500": 4,
+    "top1000": 7,
+    "top2000": 15,
+    "top5000": 42,
+    "median_rank": 10453.5,
+    "avg_rank": 13866.487,
+    "best_rank": 67,
+    "worst_rank": 47661
+  },
+  "after_cut_summary": {
+    "issue_count": 1,
+    "top1": 0,
+    "top10": 0,
+    "top50": 1,
+    "top100": 1,
+    "top500": 1,
+    "top1000": 1,
+    "top2000": 1,
+    "top5000": 1,
+    "median_rank": 18.0,
+    "avg_rank": 18.0,
+    "best_rank": 18,
+    "worst_rank": 18
+  },
+  "after_cut_buckets": {
+    "top1": 0,
+    "top3": 0,
+    "top5": 0,
+    "top10": 0,
+    "top50": 1,
+    "top100": 1,
+    "top500": 1,
+    "top1000": 1
+  },
+  "truth_killed_count": 149,
+  "truth_killed_issue_ids": [
+    "25001",
+    "25002",
+    "25003",
+    "25004",
+    "25005",
+    "25006",
+    "25007",
+    "25008",
+    "25009",
+    "25010",
+    "25011",
+    "25012",
+    "25013",
+    "25014",
+    "25015",
+    "25016",
+    "25017",
+    "25018",
+    "25019",
+    "25020",
+    "25021",
+    "25023",
+    "25024",
+    "25025",
+    "25026",
+    "25027",
+    "25028",
+    "25029",
+    "25030",
+    "25031",
+    "25032",
+    "25033",
+    "25034",
+    "25035",
+    "25036",
+    "25037",
+    "25038",
+    "25039",
+    "25040",
+    "25041",
+    "25042",
+    "25043",
+    "25044",
+    "25045",
+    "25046",
+    "25047",
+    "25048",
+    "25049",
+    "25050",
+    "25051",
+    "25052",
+    "25053",
+    "25054",
+    "25055",
+    "25056",
+    "25057",
+    "25058",
+    "25059",
+    "25060",
+    "25061",
+    "25062",
+    "25063",
+    "25064",
+    "25065",
+    "25066",
+    "25067",
+    "25068",
+    "25069",
+    "25070",
+    "25071",
+    "25072",
+    "25073",
+    "25074",
+    "25075",
+    "25076",
+    "25077",
+    "25078",
+    "25079",
+    "25080",
+    "25081",
+    "25082",
+    "25083",
+    "25084",
+    "25085",
+    "25086",
+    "25087",
+    "25088",
+    "25089",
+    "25090",
+    "25091",
+    "25092",
+    "25093",
+    "25094",
+    "25095",
+    "25096",
+    "25097",
+    "25098",
+    "25099",
+    "25100",
+    "25101",
+    "25102",
+    "25103",
+    "25104",
+    "25105",
+    "25106",
+    "25107",
+    "25108",
+    "25109",
+    "25110",
+    "25111",
+    "25112",
+    "25113",
+    "25114",
+    "25115",
+    "25116",
+    "25117",
+    "25118",
+    "25119",
+    "25120",
+    "25121",
+    "25122",
+    "25123",
+    "25124",
+    "25125",
+    "25126",
+    "25127",
+    "25128",
+    "25129",
+    "25130",
+    "25131",
+    "25132",
+    "25133",
+    "25134",
+    "25135",
+    "25136",
+    "25137",
+    "25138",
+    "25139",
+    "25140",
+    "25141",
+    "25142",
+    "25143",
+    "25144",
+    "25145",
+    "25146",
+    "25147",
+    "25148",
+    "25149",
+    "25150"
+  ],
+  "top1_issue_ids": [],
+  "top3_issue_ids": [],
+  "top10_issue_ids": [],
+  "top10_rows": [],
+  "rank_rows": [
+    {
+      "issue_id": "25001",
+      "draw_date": "2025-01-01",
+      "truth_front": [
+        5,
+        8,
+        16,
+        17,
+        27
+      ],
+      "before_rank": 20625,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        8,
+        17,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52314,
+      "survivor_count": 46,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25002",
+      "draw_date": "2025-01-04",
+      "truth_front": [
+        19,
+        21,
+        22,
+        28,
+        32
+      ],
+      "before_rank": 2129,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        21,
+        22,
+        28,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52312,
+      "survivor_count": 48,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25003",
+      "draw_date": "2025-01-06",
+      "truth_front": [
+        10,
+        25,
+        30,
+        32,
+        34
+      ],
+      "before_rank": 15623,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        10,
+        25,
+        30,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52292,
+      "survivor_count": 68,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25004",
+      "draw_date": "2025-01-08",
+      "truth_front": [
+        2,
+        5,
+        9,
+        13,
+        33
+      ],
+      "before_rank": 3876,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        5,
+        9,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52334,
+      "survivor_count": 26,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25005",
+      "draw_date": "2025-01-11",
+      "truth_front": [
+        5,
+        6,
+        8,
+        31,
+        32
+      ],
+      "before_rank": 5237,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        6,
+        8,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52336,
+      "survivor_count": 24,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25006",
+      "draw_date": "2025-01-13",
+      "truth_front": [
+        3,
+        4,
+        13,
+        19,
+        35
+      ],
+      "before_rank": 20808,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        4,
+        13,
+        19
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52343,
+      "survivor_count": 17,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25007",
+      "draw_date": "2025-01-15",
+      "truth_front": [
+        15,
+        22,
+        23,
+        25,
+        31
+      ],
+      "before_rank": 370,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        15,
+        22,
+        25,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52318,
+      "survivor_count": 42,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25008",
+      "draw_date": "2025-01-18",
+      "truth_front": [
+        1,
+        5,
+        7,
+        13,
+        35
+      ],
+      "before_rank": 18907,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        5,
+        7,
+        13
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52297,
+      "survivor_count": 63,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25009",
+      "draw_date": "2025-01-20",
+      "truth_front": [
+        3,
+        19,
+        21,
+        30,
+        32
+      ],
+      "before_rank": 2623,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        19,
+        21,
+        30
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52299,
+      "survivor_count": 61,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25010",
+      "draw_date": "2025-01-22",
+      "truth_front": [
+        5,
+        21,
+        28,
+        30,
+        32
+      ],
+      "before_rank": 27899,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        21,
+        28,
+        30
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52337,
+      "survivor_count": 23,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25011",
+      "draw_date": "2025-01-25",
+      "truth_front": [
+        3,
+        6,
+        7,
+        11,
+        27
+      ],
+      "before_rank": 11124,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        6,
+        7,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52335,
+      "survivor_count": 25,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25012",
+      "draw_date": "2025-02-08",
+      "truth_front": [
+        2,
+        18,
+        19,
+        21,
+        25
+      ],
+      "before_rank": 1462,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        18,
+        19,
+        21
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52325,
+      "survivor_count": 35,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25013",
+      "draw_date": "2025-02-10",
+      "truth_front": [
+        14,
+        16,
+        18,
+        20,
+        35
+      ],
+      "before_rank": 34196,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        16,
+        18,
+        20,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52332,
+      "survivor_count": 28,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25014",
+      "draw_date": "2025-02-12",
+      "truth_front": [
+        5,
+        19,
+        22,
+        29,
+        35
+      ],
+      "before_rank": 14473,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        19,
+        22,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52329,
+      "survivor_count": 31,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25015",
+      "draw_date": "2025-02-15",
+      "truth_front": [
+        7,
+        10,
+        24,
+        31,
+        35
+      ],
+      "before_rank": 7856,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        7,
+        10,
+        24,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52284,
+      "survivor_count": 76,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25016",
+      "draw_date": "2025-02-17",
+      "truth_front": [
+        5,
+        7,
+        12,
+        20,
+        29
+      ],
+      "before_rank": 11563,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        7,
+        12,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52319,
+      "survivor_count": 41,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25017",
+      "draw_date": "2025-02-19",
+      "truth_front": [
+        10,
+        12,
+        26,
+        28,
+        31
+      ],
+      "before_rank": 5049,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        10,
+        26,
+        28,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52318,
+      "survivor_count": 42,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25018",
+      "draw_date": "2025-02-22",
+      "truth_front": [
+        1,
+        7,
+        9,
+        20,
+        28
+      ],
+      "before_rank": 2394,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        7,
+        9,
+        20
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52333,
+      "survivor_count": 27,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25019",
+      "draw_date": "2025-02-24",
+      "truth_front": [
+        7,
+        8,
+        11,
+        18,
+        23
+      ],
+      "before_rank": 30278,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        7,
+        11,
+        18,
+        23
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52321,
+      "survivor_count": 39,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25020",
+      "draw_date": "2025-02-26",
+      "truth_front": [
+        1,
+        9,
+        12,
+        22,
+        29
+      ],
+      "before_rank": 8442,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        9,
+        12,
+        22
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52340,
+      "survivor_count": 20,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25021",
+      "draw_date": "2025-03-01",
+      "truth_front": [
+        10,
+        18,
+        25,
+        30,
+        35
+      ],
+      "before_rank": 11970,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        10,
+        18,
+        30,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52324,
+      "survivor_count": 36,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25022",
+      "draw_date": "2025-03-03",
+      "truth_front": [
+        1,
+        11,
+        13,
+        27,
+        29
+      ],
+      "before_rank": 27207,
+      "after_rank": 18,
+      "truth_survives": true,
+      "best_true_front4_before": [
+        1,
+        11,
+        13,
+        29
+      ],
+      "best_true_front4_after": [
+        1,
+        13,
+        27,
+        29
+      ],
+      "killed_skeleton_count": 52325,
+      "survivor_count": 35,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25023",
+      "draw_date": "2025-03-05",
+      "truth_front": [
+        10,
+        20,
+        22,
+        24,
+        25
+      ],
+      "before_rank": 1180,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        20,
+        22,
+        24,
+        25
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52317,
+      "survivor_count": 43,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25024",
+      "draw_date": "2025-03-08",
+      "truth_front": [
+        6,
+        12,
+        13,
+        16,
+        23
+      ],
+      "before_rank": 12220,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        12,
+        16,
+        23
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52291,
+      "survivor_count": 69,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25025",
+      "draw_date": "2025-03-10",
+      "truth_front": [
+        3,
+        6,
+        8,
+        10,
+        25
+      ],
+      "before_rank": 5994,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        8,
+        10,
+        25
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52310,
+      "survivor_count": 50,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25026",
+      "draw_date": "2025-03-12",
+      "truth_front": [
+        2,
+        3,
+        7,
+        17,
+        30
+      ],
+      "before_rank": 29977,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        3,
+        7,
+        30
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52296,
+      "survivor_count": 64,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25027",
+      "draw_date": "2025-03-15",
+      "truth_front": [
+        3,
+        6,
+        11,
+        13,
+        20
+      ],
+      "before_rank": 7660,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        11,
+        13,
+        20
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52259,
+      "survivor_count": 101,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25028",
+      "draw_date": "2025-03-17",
+      "truth_front": [
+        6,
+        8,
+        20,
+        25,
+        29
+      ],
+      "before_rank": 14881,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        8,
+        25,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52294,
+      "survivor_count": 66,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25029",
+      "draw_date": "2025-03-19",
+      "truth_front": [
+        5,
+        9,
+        26,
+        31,
+        33
+      ],
+      "before_rank": 23212,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        26,
+        31,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52319,
+      "survivor_count": 41,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25030",
+      "draw_date": "2025-03-22",
+      "truth_front": [
+        3,
+        9,
+        14,
+        24,
+        28
+      ],
+      "before_rank": 17973,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        9,
+        24,
+        28
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52329,
+      "survivor_count": 31,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25031",
+      "draw_date": "2025-03-24",
+      "truth_front": [
+        14,
+        18,
+        20,
+        25,
+        35
+      ],
+      "before_rank": 1317,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        18,
+        20,
+        25,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52326,
+      "survivor_count": 34,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25032",
+      "draw_date": "2025-03-26",
+      "truth_front": [
+        12,
+        22,
+        25,
+        27,
+        28
+      ],
+      "before_rank": 25935,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        12,
+        22,
+        27,
+        28
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52332,
+      "survivor_count": 28,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25033",
+      "draw_date": "2025-03-29",
+      "truth_front": [
+        1,
+        2,
+        8,
+        10,
+        33
+      ],
+      "before_rank": 6217,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        8,
+        10,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52325,
+      "survivor_count": 35,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25034",
+      "draw_date": "2025-03-31",
+      "truth_front": [
+        4,
+        15,
+        22,
+        28,
+        33
+      ],
+      "before_rank": 14611,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        15,
+        22,
+        28
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52333,
+      "survivor_count": 27,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25035",
+      "draw_date": "2025-04-02",
+      "truth_front": [
+        22,
+        25,
+        28,
+        29,
+        30
+      ],
+      "before_rank": 39317,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        22,
+        25,
+        28,
+        30
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52343,
+      "survivor_count": 17,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25036",
+      "draw_date": "2025-04-05",
+      "truth_front": [
+        4,
+        7,
+        13,
+        27,
+        30
+      ],
+      "before_rank": 6889,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        7,
+        13,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52343,
+      "survivor_count": 17,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25037",
+      "draw_date": "2025-04-07",
+      "truth_front": [
+        5,
+        20,
+        23,
+        27,
+        31
+      ],
+      "before_rank": 6087,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        20,
+        23,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52337,
+      "survivor_count": 23,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25038",
+      "draw_date": "2025-04-09",
+      "truth_front": [
+        7,
+        8,
+        20,
+        26,
+        34
+      ],
+      "before_rank": 20711,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        7,
+        20,
+        26,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52329,
+      "survivor_count": 31,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25039",
+      "draw_date": "2025-04-12",
+      "truth_front": [
+        3,
+        7,
+        14,
+        15,
+        19
+      ],
+      "before_rank": 25454,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        7,
+        14,
+        19
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52332,
+      "survivor_count": 28,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25040",
+      "draw_date": "2025-04-14",
+      "truth_front": [
+        2,
+        8,
+        16,
+        31,
+        32
+      ],
+      "before_rank": 1367,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        8,
+        31,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52324,
+      "survivor_count": 36,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25041",
+      "draw_date": "2025-04-16",
+      "truth_front": [
+        3,
+        4,
+        21,
+        22,
+        27
+      ],
+      "before_rank": 18615,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        21,
+        22,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52329,
+      "survivor_count": 31,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25042",
+      "draw_date": "2025-04-19",
+      "truth_front": [
+        6,
+        8,
+        11,
+        18,
+        20
+      ],
+      "before_rank": 3522,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        8,
+        11,
+        20
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52281,
+      "survivor_count": 79,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25043",
+      "draw_date": "2025-04-21",
+      "truth_front": [
+        3,
+        16,
+        20,
+        21,
+        27
+      ],
+      "before_rank": 6224,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        16,
+        21,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52298,
+      "survivor_count": 62,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25044",
+      "draw_date": "2025-04-23",
+      "truth_front": [
+        15,
+        17,
+        21,
+        22,
+        26
+      ],
+      "before_rank": 29668,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        15,
+        17,
+        22,
+        26
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52306,
+      "survivor_count": 54,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25045",
+      "draw_date": "2025-04-26",
+      "truth_front": [
+        8,
+        11,
+        21,
+        23,
+        27
+      ],
+      "before_rank": 764,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        8,
+        11,
+        23,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52315,
+      "survivor_count": 45,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25046",
+      "draw_date": "2025-04-28",
+      "truth_front": [
+        4,
+        10,
+        15,
+        20,
+        34
+      ],
+      "before_rank": 4101,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        10,
+        15,
+        20
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52312,
+      "survivor_count": 48,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25047",
+      "draw_date": "2025-04-30",
+      "truth_front": [
+        3,
+        10,
+        11,
+        12,
+        21
+      ],
+      "before_rank": 23578,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        11,
+        12,
+        21
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52282,
+      "survivor_count": 78,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25048",
+      "draw_date": "2025-05-03",
+      "truth_front": [
+        2,
+        6,
+        17,
+        23,
+        35
+      ],
+      "before_rank": 3526,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        6,
+        23,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52267,
+      "survivor_count": 93,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25049",
+      "draw_date": "2025-05-05",
+      "truth_front": [
+        9,
+        20,
+        22,
+        29,
+        34
+      ],
+      "before_rank": 12280,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        20,
+        22,
+        29,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52304,
+      "survivor_count": 56,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25050",
+      "draw_date": "2025-05-07",
+      "truth_front": [
+        15,
+        18,
+        20,
+        21,
+        34
+      ],
+      "before_rank": 9876,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        15,
+        18,
+        20,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52260,
+      "survivor_count": 100,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25051",
+      "draw_date": "2025-05-10",
+      "truth_front": [
+        2,
+        4,
+        13,
+        29,
+        31
+      ],
+      "before_rank": 4676,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        4,
+        29,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52249,
+      "survivor_count": 111,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25052",
+      "draw_date": "2025-05-12",
+      "truth_front": [
+        2,
+        4,
+        11,
+        29,
+        30
+      ],
+      "before_rank": 37433,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        4,
+        11,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52293,
+      "survivor_count": 67,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25053",
+      "draw_date": "2025-05-14",
+      "truth_front": [
+        14,
+        23,
+        29,
+        30,
+        33
+      ],
+      "before_rank": 32619,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        14,
+        23,
+        29,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52318,
+      "survivor_count": 42,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25054",
+      "draw_date": "2025-05-17",
+      "truth_front": [
+        3,
+        12,
+        16,
+        21,
+        29
+      ],
+      "before_rank": 9582,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        12,
+        16,
+        21
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52325,
+      "survivor_count": 35,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25055",
+      "draw_date": "2025-05-19",
+      "truth_front": [
+        8,
+        10,
+        25,
+        29,
+        30
+      ],
+      "before_rank": 566,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        8,
+        10,
+        25,
+        30
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52289,
+      "survivor_count": 71,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25056",
+      "draw_date": "2025-05-21",
+      "truth_front": [
+        12,
+        15,
+        28,
+        29,
+        32
+      ],
+      "before_rank": 9181,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        12,
+        15,
+        29,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52329,
+      "survivor_count": 31,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25057",
+      "draw_date": "2025-05-24",
+      "truth_front": [
+        9,
+        10,
+        11,
+        12,
+        29
+      ],
+      "before_rank": 18153,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        9,
+        11,
+        12,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52334,
+      "survivor_count": 26,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25058",
+      "draw_date": "2025-05-26",
+      "truth_front": [
+        6,
+        11,
+        15,
+        21,
+        23
+      ],
+      "before_rank": 4950,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        15,
+        21,
+        23
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52325,
+      "survivor_count": 35,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25059",
+      "draw_date": "2025-05-28",
+      "truth_front": [
+        3,
+        9,
+        10,
+        11,
+        26
+      ],
+      "before_rank": 7588,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        10,
+        11,
+        26
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52307,
+      "survivor_count": 53,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25060",
+      "draw_date": "2025-05-31",
+      "truth_front": [
+        12,
+        14,
+        19,
+        33,
+        34
+      ],
+      "before_rank": 19266,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        12,
+        14,
+        19,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52314,
+      "survivor_count": 46,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25061",
+      "draw_date": "2025-06-02",
+      "truth_front": [
+        2,
+        11,
+        16,
+        23,
+        28
+      ],
+      "before_rank": 442,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        11,
+        16,
+        28
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52320,
+      "survivor_count": 40,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25062",
+      "draw_date": "2025-06-04",
+      "truth_front": [
+        14,
+        20,
+        27,
+        28,
+        29
+      ],
+      "before_rank": 9832,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        14,
+        20,
+        27,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52217,
+      "survivor_count": 143,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25063",
+      "draw_date": "2025-06-07",
+      "truth_front": [
+        5,
+        18,
+        26,
+        29,
+        32
+      ],
+      "before_rank": 4226,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        18,
+        29,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52300,
+      "survivor_count": 60,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25064",
+      "draw_date": "2025-06-09",
+      "truth_front": [
+        5,
+        10,
+        18,
+        20,
+        34
+      ],
+      "before_rank": 4076,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        10,
+        20,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52325,
+      "survivor_count": 35,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25065",
+      "draw_date": "2025-06-11",
+      "truth_front": [
+        7,
+        25,
+        32,
+        33,
+        35
+      ],
+      "before_rank": 22677,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        7,
+        25,
+        32,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52300,
+      "survivor_count": 60,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25066",
+      "draw_date": "2025-06-14",
+      "truth_front": [
+        15,
+        18,
+        27,
+        28,
+        34
+      ],
+      "before_rank": 7596,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        15,
+        18,
+        28,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52332,
+      "survivor_count": 28,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25067",
+      "draw_date": "2025-06-16",
+      "truth_front": [
+        6,
+        10,
+        12,
+        21,
+        22
+      ],
+      "before_rank": 5857,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        10,
+        12,
+        21
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52331,
+      "survivor_count": 29,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25068",
+      "draw_date": "2025-06-18",
+      "truth_front": [
+        1,
+        4,
+        17,
+        20,
+        22
+      ],
+      "before_rank": 30679,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        4,
+        20,
+        22
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52306,
+      "survivor_count": 54,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25069",
+      "draw_date": "2025-06-21",
+      "truth_front": [
+        4,
+        6,
+        7,
+        33,
+        34
+      ],
+      "before_rank": 47661,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        7,
+        33,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52290,
+      "survivor_count": 70,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25070",
+      "draw_date": "2025-06-23",
+      "truth_front": [
+        8,
+        9,
+        15,
+        20,
+        22
+      ],
+      "before_rank": 1434,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        8,
+        9,
+        15,
+        20
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52293,
+      "survivor_count": 67,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25071",
+      "draw_date": "2025-06-25",
+      "truth_front": [
+        1,
+        8,
+        25,
+        31,
+        33
+      ],
+      "before_rank": 34788,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        25,
+        31,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52295,
+      "survivor_count": 65,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25072",
+      "draw_date": "2025-06-28",
+      "truth_front": [
+        4,
+        7,
+        15,
+        24,
+        29
+      ],
+      "before_rank": 3944,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        7,
+        15,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52335,
+      "survivor_count": 25,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25073",
+      "draw_date": "2025-06-30",
+      "truth_front": [
+        1,
+        4,
+        17,
+        33,
+        34
+      ],
+      "before_rank": 28890,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        17,
+        33,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52316,
+      "survivor_count": 44,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25074",
+      "draw_date": "2025-07-02",
+      "truth_front": [
+        2,
+        11,
+        15,
+        18,
+        21
+      ],
+      "before_rank": 2987,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        15,
+        18,
+        21
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52333,
+      "survivor_count": 27,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25075",
+      "draw_date": "2025-07-05",
+      "truth_front": [
+        8,
+        12,
+        16,
+        19,
+        35
+      ],
+      "before_rank": 1449,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        8,
+        12,
+        19,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52293,
+      "survivor_count": 67,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25076",
+      "draw_date": "2025-07-07",
+      "truth_front": [
+        11,
+        18,
+        22,
+        25,
+        29
+      ],
+      "before_rank": 67,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        11,
+        18,
+        22,
+        25
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52326,
+      "survivor_count": 34,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25077",
+      "draw_date": "2025-07-09",
+      "truth_front": [
+        12,
+        14,
+        16,
+        19,
+        28
+      ],
+      "before_rank": 8165,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        12,
+        14,
+        19,
+        28
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52331,
+      "survivor_count": 29,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25078",
+      "draw_date": "2025-07-12",
+      "truth_front": [
+        7,
+        10,
+        15,
+        21,
+        24
+      ],
+      "before_rank": 2680,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        7,
+        10,
+        15,
+        21
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52324,
+      "survivor_count": 36,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25079",
+      "draw_date": "2025-07-14",
+      "truth_front": [
+        2,
+        14,
+        32,
+        34,
+        35
+      ],
+      "before_rank": 11721,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        14,
+        32,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52305,
+      "survivor_count": 55,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25080",
+      "draw_date": "2025-07-16",
+      "truth_front": [
+        9,
+        10,
+        18,
+        22,
+        24
+      ],
+      "before_rank": 12530,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        9,
+        18,
+        22,
+        24
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52341,
+      "survivor_count": 19,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25081",
+      "draw_date": "2025-07-19",
+      "truth_front": [
+        1,
+        4,
+        6,
+        15,
+        18
+      ],
+      "before_rank": 10458,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        4,
+        6,
+        15
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52303,
+      "survivor_count": 57,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25082",
+      "draw_date": "2025-07-21",
+      "truth_front": [
+        2,
+        3,
+        4,
+        12,
+        26
+      ],
+      "before_rank": 17880,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        3,
+        12,
+        26
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52304,
+      "survivor_count": 56,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25083",
+      "draw_date": "2025-07-23",
+      "truth_front": [
+        12,
+        17,
+        18,
+        20,
+        34
+      ],
+      "before_rank": 9837,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        17,
+        18,
+        20,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52329,
+      "survivor_count": 31,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25084",
+      "draw_date": "2025-07-26",
+      "truth_front": [
+        9,
+        11,
+        13,
+        18,
+        29
+      ],
+      "before_rank": 10269,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        9,
+        11,
+        18,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52338,
+      "survivor_count": 22,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25085",
+      "draw_date": "2025-07-28",
+      "truth_front": [
+        2,
+        5,
+        9,
+        14,
+        33
+      ],
+      "before_rank": 4965,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        9,
+        14,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52336,
+      "survivor_count": 24,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25086",
+      "draw_date": "2025-07-30",
+      "truth_front": [
+        2,
+        6,
+        23,
+        24,
+        33
+      ],
+      "before_rank": 12932,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        6,
+        23,
+        24
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52324,
+      "survivor_count": 36,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25087",
+      "draw_date": "2025-08-02",
+      "truth_front": [
+        5,
+        13,
+        14,
+        16,
+        20
+      ],
+      "before_rank": 22432,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        13,
+        16,
+        20
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52296,
+      "survivor_count": 64,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25088",
+      "draw_date": "2025-08-04",
+      "truth_front": [
+        8,
+        9,
+        10,
+        11,
+        35
+      ],
+      "before_rank": 10100,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        8,
+        10,
+        11,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52271,
+      "survivor_count": 89,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25089",
+      "draw_date": "2025-08-06",
+      "truth_front": [
+        2,
+        11,
+        12,
+        32,
+        34
+      ],
+      "before_rank": 15492,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        11,
+        32,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52298,
+      "survivor_count": 62,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25090",
+      "draw_date": "2025-08-09",
+      "truth_front": [
+        6,
+        14,
+        19,
+        22,
+        27
+      ],
+      "before_rank": 6180,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        14,
+        22,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52326,
+      "survivor_count": 34,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25091",
+      "draw_date": "2025-08-11",
+      "truth_front": [
+        1,
+        19,
+        22,
+        25,
+        27
+      ],
+      "before_rank": 38376,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        22,
+        25,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52304,
+      "survivor_count": 56,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25092",
+      "draw_date": "2025-08-13",
+      "truth_front": [
+        4,
+        10,
+        17,
+        25,
+        32
+      ],
+      "before_rank": 22925,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        10,
+        17,
+        25
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52338,
+      "survivor_count": 22,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25093",
+      "draw_date": "2025-08-16",
+      "truth_front": [
+        1,
+        7,
+        9,
+        16,
+        30
+      ],
+      "before_rank": 5790,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        7,
+        9,
+        16
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52322,
+      "survivor_count": 38,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25094",
+      "draw_date": "2025-08-18",
+      "truth_front": [
+        4,
+        9,
+        17,
+        30,
+        33
+      ],
+      "before_rank": 8557,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        9,
+        30,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52325,
+      "survivor_count": 35,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25095",
+      "draw_date": "2025-08-20",
+      "truth_front": [
+        7,
+        13,
+        14,
+        19,
+        27
+      ],
+      "before_rank": 30654,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        13,
+        14,
+        19,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52338,
+      "survivor_count": 22,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25096",
+      "draw_date": "2025-08-23",
+      "truth_front": [
+        2,
+        11,
+        17,
+        22,
+        24
+      ],
+      "before_rank": 753,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        11,
+        22,
+        24
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52317,
+      "survivor_count": 43,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25097",
+      "draw_date": "2025-08-25",
+      "truth_front": [
+        5,
+        24,
+        25,
+        32,
+        34
+      ],
+      "before_rank": 1482,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        25,
+        32,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52314,
+      "survivor_count": 46,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25098",
+      "draw_date": "2025-08-27",
+      "truth_front": [
+        1,
+        7,
+        9,
+        10,
+        23
+      ],
+      "before_rank": 5525,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        7,
+        10,
+        23
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52320,
+      "survivor_count": 40,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25099",
+      "draw_date": "2025-08-30",
+      "truth_front": [
+        6,
+        12,
+        20,
+        26,
+        31
+      ],
+      "before_rank": 7699,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        12,
+        20,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52259,
+      "survivor_count": 101,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25100",
+      "draw_date": "2025-09-01",
+      "truth_front": [
+        26,
+        28,
+        32,
+        34,
+        35
+      ],
+      "before_rank": 27510,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        28,
+        32,
+        34,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52309,
+      "survivor_count": 51,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25101",
+      "draw_date": "2025-09-03",
+      "truth_front": [
+        5,
+        7,
+        19,
+        26,
+        32
+      ],
+      "before_rank": 32132,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        7,
+        19,
+        26,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52349,
+      "survivor_count": 11,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25102",
+      "draw_date": "2025-09-06",
+      "truth_front": [
+        9,
+        10,
+        13,
+        26,
+        28
+      ],
+      "before_rank": 20643,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        9,
+        13,
+        26,
+        28
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52310,
+      "survivor_count": 50,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25103",
+      "draw_date": "2025-09-08",
+      "truth_front": [
+        5,
+        8,
+        19,
+        32,
+        34
+      ],
+      "before_rank": 1180,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        8,
+        19,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52303,
+      "survivor_count": 57,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25104",
+      "draw_date": "2025-09-10",
+      "truth_front": [
+        2,
+        6,
+        9,
+        22,
+        34
+      ],
+      "before_rank": 22485,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        6,
+        9,
+        22
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52327,
+      "survivor_count": 33,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25105",
+      "draw_date": "2025-09-13",
+      "truth_front": [
+        15,
+        16,
+        25,
+        28,
+        34
+      ],
+      "before_rank": 11932,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        15,
+        25,
+        28,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52311,
+      "survivor_count": 49,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25106",
+      "draw_date": "2025-09-15",
+      "truth_front": [
+        5,
+        6,
+        11,
+        26,
+        29
+      ],
+      "before_rank": 3812,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        11,
+        26,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52319,
+      "survivor_count": 41,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25107",
+      "draw_date": "2025-09-17",
+      "truth_front": [
+        5,
+        7,
+        8,
+        15,
+        33
+      ],
+      "before_rank": 18175,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        7,
+        8,
+        15,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52267,
+      "survivor_count": 93,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25108",
+      "draw_date": "2025-09-20",
+      "truth_front": [
+        14,
+        18,
+        21,
+        24,
+        29
+      ],
+      "before_rank": 16328,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        14,
+        18,
+        24,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52270,
+      "survivor_count": 90,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25109",
+      "draw_date": "2025-09-22",
+      "truth_front": [
+        4,
+        8,
+        10,
+        13,
+        26
+      ],
+      "before_rank": 4672,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        10,
+        13,
+        26
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52323,
+      "survivor_count": 37,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25110",
+      "draw_date": "2025-09-24",
+      "truth_front": [
+        1,
+        15,
+        22,
+        30,
+        31
+      ],
+      "before_rank": 10449,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        15,
+        22,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52289,
+      "survivor_count": 71,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25111",
+      "draw_date": "2025-09-27",
+      "truth_front": [
+        2,
+        9,
+        14,
+        21,
+        26
+      ],
+      "before_rank": 3094,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        9,
+        14,
+        26
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52315,
+      "survivor_count": 45,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25112",
+      "draw_date": "2025-09-29",
+      "truth_front": [
+        3,
+        4,
+        21,
+        23,
+        24
+      ],
+      "before_rank": 44069,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        21,
+        23,
+        24
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52316,
+      "survivor_count": 44,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25113",
+      "draw_date": "2025-10-06",
+      "truth_front": [
+        1,
+        14,
+        18,
+        28,
+        35
+      ],
+      "before_rank": 5990,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        14,
+        18,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52327,
+      "survivor_count": 33,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25114",
+      "draw_date": "2025-10-08",
+      "truth_front": [
+        3,
+        8,
+        9,
+        12,
+        16
+      ],
+      "before_rank": 8556,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        9,
+        12,
+        16
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52328,
+      "survivor_count": 32,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25115",
+      "draw_date": "2025-10-11",
+      "truth_front": [
+        3,
+        12,
+        14,
+        21,
+        35
+      ],
+      "before_rank": 34773,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        12,
+        14,
+        21,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52346,
+      "survivor_count": 14,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25116",
+      "draw_date": "2025-10-13",
+      "truth_front": [
+        2,
+        6,
+        16,
+        22,
+        29
+      ],
+      "before_rank": 24522,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        6,
+        16,
+        22
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52339,
+      "survivor_count": 21,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25117",
+      "draw_date": "2025-10-15",
+      "truth_front": [
+        5,
+        10,
+        18,
+        21,
+        29
+      ],
+      "before_rank": 3734,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        10,
+        18,
+        21
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52329,
+      "survivor_count": 31,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25118",
+      "draw_date": "2025-10-18",
+      "truth_front": [
+        2,
+        8,
+        9,
+        12,
+        21
+      ],
+      "before_rank": 14827,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        9,
+        12,
+        21
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52296,
+      "survivor_count": 64,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25119",
+      "draw_date": "2025-10-20",
+      "truth_front": [
+        8,
+        15,
+        27,
+        29,
+        31
+      ],
+      "before_rank": 13508,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        8,
+        15,
+        29,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52315,
+      "survivor_count": 45,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25120",
+      "draw_date": "2025-10-22",
+      "truth_front": [
+        11,
+        13,
+        22,
+        26,
+        35
+      ],
+      "before_rank": 3882,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        11,
+        22,
+        26,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52325,
+      "survivor_count": 35,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25121",
+      "draw_date": "2025-10-25",
+      "truth_front": [
+        2,
+        3,
+        8,
+        13,
+        21
+      ],
+      "before_rank": 29282,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        8,
+        13,
+        21
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52329,
+      "survivor_count": 31,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25122",
+      "draw_date": "2025-10-27",
+      "truth_front": [
+        2,
+        3,
+        6,
+        16,
+        17
+      ],
+      "before_rank": 36921,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        6,
+        16,
+        17
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52326,
+      "survivor_count": 34,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25123",
+      "draw_date": "2025-10-29",
+      "truth_front": [
+        8,
+        13,
+        24,
+        25,
+        31
+      ],
+      "before_rank": 6332,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        8,
+        24,
+        25,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52295,
+      "survivor_count": 65,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25124",
+      "draw_date": "2025-11-01",
+      "truth_front": [
+        6,
+        9,
+        14,
+        26,
+        27
+      ],
+      "before_rank": 3235,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        9,
+        14,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52326,
+      "survivor_count": 34,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25125",
+      "draw_date": "2025-11-03",
+      "truth_front": [
+        10,
+        11,
+        13,
+        19,
+        35
+      ],
+      "before_rank": 13712,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        10,
+        11,
+        13,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52331,
+      "survivor_count": 29,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25126",
+      "draw_date": "2025-11-05",
+      "truth_front": [
+        1,
+        8,
+        18,
+        27,
+        30
+      ],
+      "before_rank": 4528,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        8,
+        18,
+        27
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52342,
+      "survivor_count": 18,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25127",
+      "draw_date": "2025-11-08",
+      "truth_front": [
+        4,
+        5,
+        19,
+        28,
+        29
+      ],
+      "before_rank": 18702,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        5,
+        19,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52352,
+      "survivor_count": 8,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25128",
+      "draw_date": "2025-11-10",
+      "truth_front": [
+        3,
+        6,
+        26,
+        30,
+        33
+      ],
+      "before_rank": 32891,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        6,
+        26,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52326,
+      "survivor_count": 34,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25129",
+      "draw_date": "2025-11-12",
+      "truth_front": [
+        3,
+        9,
+        14,
+        28,
+        35
+      ],
+      "before_rank": 101,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        9,
+        14,
+        28,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52318,
+      "survivor_count": 42,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25130",
+      "draw_date": "2025-11-15",
+      "truth_front": [
+        1,
+        13,
+        16,
+        27,
+        29
+      ],
+      "before_rank": 4504,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        13,
+        16,
+        27,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52312,
+      "survivor_count": 48,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25131",
+      "draw_date": "2025-11-17",
+      "truth_front": [
+        3,
+        8,
+        25,
+        29,
+        32
+      ],
+      "before_rank": 4531,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        8,
+        25,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52320,
+      "survivor_count": 40,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25132",
+      "draw_date": "2025-11-19",
+      "truth_front": [
+        1,
+        9,
+        10,
+        12,
+        19
+      ],
+      "before_rank": 2237,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        9,
+        12,
+        19
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52310,
+      "survivor_count": 50,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25133",
+      "draw_date": "2025-11-22",
+      "truth_front": [
+        4,
+        11,
+        23,
+        27,
+        35
+      ],
+      "before_rank": 5436,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        11,
+        27,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52272,
+      "survivor_count": 88,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25134",
+      "draw_date": "2025-11-24",
+      "truth_front": [
+        7,
+        12,
+        18,
+        27,
+        33
+      ],
+      "before_rank": 6999,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        7,
+        12,
+        18,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52317,
+      "survivor_count": 43,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25135",
+      "draw_date": "2025-11-26",
+      "truth_front": [
+        2,
+        10,
+        16,
+        28,
+        32
+      ],
+      "before_rank": 15084,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        10,
+        16,
+        28
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52289,
+      "survivor_count": 71,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25136",
+      "draw_date": "2025-11-29",
+      "truth_front": [
+        7,
+        11,
+        15,
+        16,
+        23
+      ],
+      "before_rank": 39154,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        7,
+        11,
+        15,
+        23
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52307,
+      "survivor_count": 53,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25137",
+      "draw_date": "2025-12-01",
+      "truth_front": [
+        7,
+        8,
+        9,
+        11,
+        22
+      ],
+      "before_rank": 3679,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        8,
+        9,
+        11,
+        22
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52323,
+      "survivor_count": 37,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25138",
+      "draw_date": "2025-12-03",
+      "truth_front": [
+        1,
+        3,
+        19,
+        21,
+        23
+      ],
+      "before_rank": 17588,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        1,
+        3,
+        21,
+        23
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52294,
+      "survivor_count": 66,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25139",
+      "draw_date": "2025-12-06",
+      "truth_front": [
+        8,
+        18,
+        22,
+        30,
+        35
+      ],
+      "before_rank": 13997,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        8,
+        18,
+        30,
+        35
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52272,
+      "survivor_count": 88,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25140",
+      "draw_date": "2025-12-08",
+      "truth_front": [
+        4,
+        5,
+        13,
+        18,
+        34
+      ],
+      "before_rank": 13416,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        13,
+        18,
+        34
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52285,
+      "survivor_count": 75,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25141",
+      "draw_date": "2025-12-10",
+      "truth_front": [
+        4,
+        9,
+        24,
+        28,
+        29
+      ],
+      "before_rank": 14787,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        9,
+        24,
+        28,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52275,
+      "survivor_count": 85,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25142",
+      "draw_date": "2025-12-13",
+      "truth_front": [
+        9,
+        10,
+        14,
+        27,
+        29
+      ],
+      "before_rank": 19965,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        10,
+        14,
+        27,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52307,
+      "survivor_count": 53,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25143",
+      "draw_date": "2025-12-15",
+      "truth_front": [
+        3,
+        4,
+        18,
+        24,
+        29
+      ],
+      "before_rank": 3693,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        4,
+        18,
+        24,
+        29
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52328,
+      "survivor_count": 32,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25144",
+      "draw_date": "2025-12-17",
+      "truth_front": [
+        2,
+        5,
+        13,
+        15,
+        28
+      ],
+      "before_rank": 8489,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        2,
+        5,
+        13,
+        28
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52316,
+      "survivor_count": 44,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25145",
+      "draw_date": "2025-12-20",
+      "truth_front": [
+        5,
+        7,
+        20,
+        22,
+        25
+      ],
+      "before_rank": 30746,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        5,
+        7,
+        22,
+        25
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52296,
+      "survivor_count": 64,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25146",
+      "draw_date": "2025-12-22",
+      "truth_front": [
+        6,
+        11,
+        13,
+        16,
+        22
+      ],
+      "before_rank": 12661,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        6,
+        11,
+        13,
+        16
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52304,
+      "survivor_count": 56,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25147",
+      "draw_date": "2025-12-24",
+      "truth_front": [
+        6,
+        16,
+        21,
+        25,
+        33
+      ],
+      "before_rank": 25989,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        16,
+        21,
+        25,
+        33
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52321,
+      "survivor_count": 39,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25148",
+      "draw_date": "2025-12-27",
+      "truth_front": [
+        3,
+        4,
+        14,
+        30,
+        32
+      ],
+      "before_rank": 19166,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        3,
+        14,
+        30,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52328,
+      "survivor_count": 32,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25149",
+      "draw_date": "2025-12-29",
+      "truth_front": [
+        24,
+        26,
+        30,
+        31,
+        32
+      ],
+      "before_rank": 45713,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        24,
+        26,
+        31,
+        32
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52324,
+      "survivor_count": 36,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    },
+    {
+      "issue_id": "25150",
+      "draw_date": "2025-12-31",
+      "truth_front": [
+        13,
+        14,
+        15,
+        28,
+        31
+      ],
+      "before_rank": 14874,
+      "after_rank": null,
+      "truth_survives": false,
+      "best_true_front4_before": [
+        14,
+        15,
+        28,
+        31
+      ],
+      "best_true_front4_after": null,
+      "killed_skeleton_count": 52337,
+      "survivor_count": 23,
+      "applied_rule_count": 30,
+      "missing_atoms": []
+    }
+  ]
+}

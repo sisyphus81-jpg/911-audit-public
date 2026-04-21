@@ -1,0 +1,2815 @@
+{
+  "created_at": "2026-04-20T14:19:04",
+  "scope": {
+    "project_root": "E:\\911",
+    "source_globs": [
+      "E:\\911\\data\\reports\\**\\*.jsonl",
+      "E:\\911\\data\\reports\\**\\*.json"
+    ],
+    "excluded_dirs": [
+      "old_project_first_prize_cause",
+      "right_tail_cause_review",
+      "right_tail_samples"
+    ],
+    "note": "This extracts right-tail rows from existing 911 report artifacts only. It is not a fresh all-space recomputation."
+  },
+  "pattern_definition": {
+    "right_tail_patterns": [
+      "5+2",
+      "5+1",
+      "5+0",
+      "4+2",
+      "4+1",
+      "4+0",
+      "3+2"
+    ],
+    "high_grade_patterns": [
+      "5+2",
+      "5+1",
+      "5+0",
+      "4+2",
+      "4+1"
+    ]
+  },
+  "summary": {
+    "right_tail_issue_count": 14,
+    "right_tail_row_count": 42,
+    "high_grade_issue_count": 7,
+    "strict_5plus2_issue_count": 0,
+    "pattern_issue_counts": {
+      "4+0": 5,
+      "4+1": 5,
+      "3+2": 2,
+      "5+1": 1,
+      "4+2": 1
+    },
+    "pattern_row_counts": {
+      "4+0": 9,
+      "4+1": 16,
+      "3+2": 6,
+      "5+1": 1,
+      "5+0": 9,
+      "4+2": 1
+    },
+    "source_family_issue_counts": {
+      "window_combo_repeat_only_exact": 2,
+      "window_combo_trend_feature_ablation_exact": 6,
+      "strategy_review": 3,
+      "window_combo_entity_feature_exact": 3,
+      "window_combo_feature_top3_exact": 3,
+      "window_combo_repeat_feature_exact": 2,
+      "window_combo_sumspan_feature_exact": 2,
+      "window_combo_entity_only_exact": 2,
+      "window_feature_top3_exact": 2,
+      "top10_window_tail_feature_ablation_exact": 1,
+      "window_combo_exhaustive": 1,
+      "candidate_pool_topk_ceiling": 7
+    },
+    "source_family_row_counts": {
+      "window_combo_repeat_only_exact": 2,
+      "window_combo_trend_feature_ablation_exact": 9,
+      "strategy_review": 8,
+      "window_combo_entity_feature_exact": 3,
+      "window_combo_feature_top3_exact": 3,
+      "window_combo_repeat_feature_exact": 2,
+      "window_combo_sumspan_feature_exact": 2,
+      "window_combo_entity_only_exact": 2,
+      "window_feature_top3_exact": 2,
+      "top10_window_tail_feature_ablation_exact": 1,
+      "window_combo_exhaustive": 1,
+      "candidate_pool_topk_ceiling": 7
+    }
+  },
+  "cases": [
+    {
+      "issue_id": "23017",
+      "draw_date": "2023-02-18",
+      "truth_front": [
+        2,
+        5,
+        9,
+        22,
+        27
+      ],
+      "truth_back": [
+        10,
+        11
+      ],
+      "best_pattern": "4+0",
+      "best_hit": {
+        "issue_id": "23017",
+        "draw_date": "2023-02-18",
+        "pattern": "4+0",
+        "front_hits": 4,
+        "back_hits": 0,
+        "is_high_grade": false,
+        "ticket_front": [
+          2,
+          5,
+          15,
+          22,
+          27
+        ],
+        "ticket_back": [
+          2,
+          7
+        ],
+        "truth_front": [
+          2,
+          5,
+          9,
+          22,
+          27
+        ],
+        "truth_back": [
+          10,
+          11
+        ],
+        "ticket_profit": 98.0,
+        "ticket_revenue": 100.0,
+        "priority_score": null,
+        "strategy_id": "",
+        "candidate_label": "",
+        "source_family": "window_combo_repeat_only_exact",
+        "source_scope": "window_combo_repeat_only_exact",
+        "source_file": "selection_best_rows_latest.jsonl",
+        "source_path": "data\\reports\\window_combo_repeat_only_exact\\selection_best_rows_latest.jsonl",
+        "line_no": 17
+      },
+      "hit_row_count": 2,
+      "high_grade_row_count": 0,
+      "pattern_counts": {
+        "4+0": 2
+      },
+      "source_family_counts": {
+        "window_combo_repeat_only_exact": 1,
+        "window_combo_trend_feature_ablation_exact": 1
+      },
+      "source_scopes": [
+        "window_combo_repeat_only_exact",
+        "window_combo_trend_feature_ablation_exact/tail202_entity097"
+      ],
+      "strategy_ids": [],
+      "hits": [
+        {
+          "issue_id": "23017",
+          "draw_date": "2023-02-18",
+          "pattern": "4+0",
+          "front_hits": 4,
+          "back_hits": 0,
+          "is_high_grade": false,
+          "ticket_front": [
+            2,
+            5,
+            15,
+            22,
+            27
+          ],
+          "ticket_back": [
+            2,
+            7
+          ],
+          "truth_front": [
+            2,
+            5,
+            9,
+            22,
+            27
+          ],
+          "truth_back": [
+            10,
+            11
+          ],
+          "ticket_profit": 98.0,
+          "ticket_revenue": 100.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_repeat_only_exact",
+          "source_scope": "window_combo_repeat_only_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_repeat_only_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 17
+        },
+        {
+          "issue_id": "23017",
+          "draw_date": "2023-02-18",
+          "pattern": "4+0",
+          "front_hits": 4,
+          "back_hits": 0,
+          "is_high_grade": false,
+          "ticket_front": [
+            2,
+            4,
+            5,
+            9,
+            27
+          ],
+          "ticket_back": [
+            8,
+            12
+          ],
+          "truth_front": [
+            2,
+            5,
+            9,
+            22,
+            27
+          ],
+          "truth_back": [
+            10,
+            11
+          ],
+          "ticket_profit": 98.0,
+          "ticket_revenue": 100.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_trend_feature_ablation_exact",
+          "source_scope": "window_combo_trend_feature_ablation_exact/tail202_entity097",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\tail202_entity097\\selection_best_rows_latest.jsonl",
+          "line_no": 17
+        }
+      ]
+    },
+    {
+      "issue_id": "23095",
+      "draw_date": "2023-08-19",
+      "truth_front": [
+        8,
+        19,
+        28,
+        32,
+        34
+      ],
+      "truth_back": [
+        3,
+        7
+      ],
+      "best_pattern": "4+1",
+      "best_hit": {
+        "issue_id": "23095",
+        "draw_date": "2023-08-19",
+        "pattern": "4+1",
+        "front_hits": 4,
+        "back_hits": 1,
+        "is_high_grade": true,
+        "ticket_front": [
+          2,
+          8,
+          19,
+          28,
+          32
+        ],
+        "ticket_back": [
+          3,
+          12
+        ],
+        "truth_front": [
+          8,
+          19,
+          28,
+          32,
+          34
+        ],
+        "truth_back": [
+          3,
+          7
+        ],
+        "ticket_profit": 298.0,
+        "ticket_revenue": 300.0,
+        "priority_score": 415.0003,
+        "strategy_id": "tail_structure_first",
+        "candidate_label": "尾数结构优先",
+        "source_family": "strategy_review",
+        "source_scope": "strategy_review",
+        "source_file": "candidate_rows_latest.jsonl",
+        "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+        "line_no": 660
+      },
+      "hit_row_count": 9,
+      "high_grade_row_count": 9,
+      "pattern_counts": {
+        "4+1": 9
+      },
+      "source_family_counts": {
+        "strategy_review": 3,
+        "window_combo_entity_feature_exact": 1,
+        "window_combo_feature_top3_exact": 1,
+        "window_combo_repeat_feature_exact": 1,
+        "window_combo_sumspan_feature_exact": 1,
+        "window_combo_trend_feature_ablation_exact": 2
+      },
+      "source_scopes": [
+        "strategy_review",
+        "window_combo_entity_feature_exact",
+        "window_combo_feature_top3_exact",
+        "window_combo_repeat_feature_exact",
+        "window_combo_sumspan_feature_exact",
+        "window_combo_trend_feature_ablation_exact/independent",
+        "window_combo_trend_feature_ablation_exact/tail202"
+      ],
+      "strategy_ids": [
+        "back_singleton_adjusted",
+        "entity_structure_first",
+        "tail_structure_first"
+      ],
+      "hits": [
+        {
+          "issue_id": "23095",
+          "draw_date": "2023-08-19",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            8,
+            19,
+            28,
+            32
+          ],
+          "ticket_back": [
+            3,
+            12
+          ],
+          "truth_front": [
+            8,
+            19,
+            28,
+            32,
+            34
+          ],
+          "truth_back": [
+            3,
+            7
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": 415.0003,
+          "strategy_id": "tail_structure_first",
+          "candidate_label": "尾数结构优先",
+          "source_family": "strategy_review",
+          "source_scope": "strategy_review",
+          "source_file": "candidate_rows_latest.jsonl",
+          "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+          "line_no": 660
+        },
+        {
+          "issue_id": "23095",
+          "draw_date": "2023-08-19",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            8,
+            19,
+            28,
+            32
+          ],
+          "ticket_back": [
+            3,
+            12
+          ],
+          "truth_front": [
+            8,
+            19,
+            28,
+            32,
+            34
+          ],
+          "truth_back": [
+            3,
+            7
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": 415.0003,
+          "strategy_id": "entity_structure_first",
+          "candidate_label": "真实连号结构优先",
+          "source_family": "strategy_review",
+          "source_scope": "strategy_review",
+          "source_file": "candidate_rows_latest.jsonl",
+          "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+          "line_no": 661
+        },
+        {
+          "issue_id": "23095",
+          "draw_date": "2023-08-19",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            8,
+            19,
+            28,
+            32
+          ],
+          "ticket_back": [
+            5,
+            7
+          ],
+          "truth_front": [
+            8,
+            19,
+            28,
+            32,
+            34
+          ],
+          "truth_back": [
+            3,
+            7
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": 415.0003,
+          "strategy_id": "back_singleton_adjusted",
+          "candidate_label": "后区单点调整",
+          "source_family": "strategy_review",
+          "source_scope": "strategy_review",
+          "source_file": "candidate_rows_latest.jsonl",
+          "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+          "line_no": 664
+        },
+        {
+          "issue_id": "23095",
+          "draw_date": "2023-08-19",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            8,
+            19,
+            28,
+            32
+          ],
+          "ticket_back": [
+            3,
+            12
+          ],
+          "truth_front": [
+            8,
+            19,
+            28,
+            32,
+            34
+          ],
+          "truth_back": [
+            3,
+            7
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_entity_feature_exact",
+          "source_scope": "window_combo_entity_feature_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_entity_feature_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 95
+        },
+        {
+          "issue_id": "23095",
+          "draw_date": "2023-08-19",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            8,
+            19,
+            28,
+            32
+          ],
+          "ticket_back": [
+            3,
+            12
+          ],
+          "truth_front": [
+            8,
+            19,
+            28,
+            32,
+            34
+          ],
+          "truth_back": [
+            3,
+            7
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_feature_top3_exact",
+          "source_scope": "window_combo_feature_top3_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_feature_top3_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 95
+        },
+        {
+          "issue_id": "23095",
+          "draw_date": "2023-08-19",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            8,
+            19,
+            28,
+            32
+          ],
+          "ticket_back": [
+            3,
+            12
+          ],
+          "truth_front": [
+            8,
+            19,
+            28,
+            32,
+            34
+          ],
+          "truth_back": [
+            3,
+            7
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_repeat_feature_exact",
+          "source_scope": "window_combo_repeat_feature_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_repeat_feature_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 95
+        },
+        {
+          "issue_id": "23095",
+          "draw_date": "2023-08-19",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            8,
+            19,
+            28,
+            32
+          ],
+          "ticket_back": [
+            3,
+            12
+          ],
+          "truth_front": [
+            8,
+            19,
+            28,
+            32,
+            34
+          ],
+          "truth_back": [
+            3,
+            7
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_sumspan_feature_exact",
+          "source_scope": "window_combo_sumspan_feature_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_sumspan_feature_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 95
+        },
+        {
+          "issue_id": "23095",
+          "draw_date": "2023-08-19",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            3,
+            8,
+            19,
+            28,
+            32
+          ],
+          "ticket_back": [
+            3,
+            12
+          ],
+          "truth_front": [
+            8,
+            19,
+            28,
+            32,
+            34
+          ],
+          "truth_back": [
+            3,
+            7
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_trend_feature_ablation_exact",
+          "source_scope": "window_combo_trend_feature_ablation_exact/independent",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\independent\\selection_best_rows_latest.jsonl",
+          "line_no": 95
+        },
+        {
+          "issue_id": "23095",
+          "draw_date": "2023-08-19",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            8,
+            19,
+            28,
+            32
+          ],
+          "ticket_back": [
+            3,
+            12
+          ],
+          "truth_front": [
+            8,
+            19,
+            28,
+            32,
+            34
+          ],
+          "truth_back": [
+            3,
+            7
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_trend_feature_ablation_exact",
+          "source_scope": "window_combo_trend_feature_ablation_exact/tail202",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\tail202\\selection_best_rows_latest.jsonl",
+          "line_no": 95
+        }
+      ]
+    },
+    {
+      "issue_id": "23103",
+      "draw_date": "2023-09-06",
+      "truth_front": [
+        8,
+        11,
+        19,
+        31,
+        32
+      ],
+      "truth_back": [
+        8,
+        11
+      ],
+      "best_pattern": "4+1",
+      "best_hit": {
+        "issue_id": "23103",
+        "draw_date": "2023-09-06",
+        "pattern": "4+1",
+        "front_hits": 4,
+        "back_hits": 1,
+        "is_high_grade": true,
+        "ticket_front": [
+          6,
+          8,
+          11,
+          19,
+          32
+        ],
+        "ticket_back": [
+          7,
+          8
+        ],
+        "truth_front": [
+          8,
+          11,
+          19,
+          31,
+          32
+        ],
+        "truth_back": [
+          8,
+          11
+        ],
+        "ticket_profit": 298.0,
+        "ticket_revenue": 300.0,
+        "priority_score": null,
+        "strategy_id": "",
+        "candidate_label": "",
+        "source_family": "window_combo_repeat_only_exact",
+        "source_scope": "window_combo_repeat_only_exact",
+        "source_file": "selection_best_rows_latest.jsonl",
+        "source_path": "data\\reports\\window_combo_repeat_only_exact\\selection_best_rows_latest.jsonl",
+        "line_no": 103
+      },
+      "hit_row_count": 1,
+      "high_grade_row_count": 1,
+      "pattern_counts": {
+        "4+1": 1
+      },
+      "source_family_counts": {
+        "window_combo_repeat_only_exact": 1
+      },
+      "source_scopes": [
+        "window_combo_repeat_only_exact"
+      ],
+      "strategy_ids": [],
+      "hits": [
+        {
+          "issue_id": "23103",
+          "draw_date": "2023-09-06",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            6,
+            8,
+            11,
+            19,
+            32
+          ],
+          "ticket_back": [
+            7,
+            8
+          ],
+          "truth_front": [
+            8,
+            11,
+            19,
+            31,
+            32
+          ],
+          "truth_back": [
+            8,
+            11
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_repeat_only_exact",
+          "source_scope": "window_combo_repeat_only_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_repeat_only_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 103
+        }
+      ]
+    },
+    {
+      "issue_id": "24118",
+      "draw_date": "2024-10-12",
+      "truth_front": [
+        1,
+        3,
+        9,
+        16,
+        19
+      ],
+      "truth_back": [
+        5,
+        11
+      ],
+      "best_pattern": "3+2",
+      "best_hit": {
+        "issue_id": "24118",
+        "draw_date": "2024-10-12",
+        "pattern": "3+2",
+        "front_hits": 3,
+        "back_hits": 2,
+        "is_high_grade": false,
+        "ticket_front": [
+          1,
+          3,
+          11,
+          15,
+          16
+        ],
+        "ticket_back": [
+          5,
+          11
+        ],
+        "truth_front": [
+          1,
+          3,
+          9,
+          16,
+          19
+        ],
+        "truth_back": [
+          5,
+          11
+        ],
+        "ticket_profit": 198.0,
+        "ticket_revenue": 200.0,
+        "priority_score": 324.0002,
+        "strategy_id": "clean_release_adjusted",
+        "candidate_label": "干净释放调整",
+        "source_family": "strategy_review",
+        "source_scope": "strategy_review",
+        "source_file": "candidate_rows_latest.jsonl",
+        "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+        "line_no": 1874
+      },
+      "hit_row_count": 5,
+      "high_grade_row_count": 0,
+      "pattern_counts": {
+        "3+2": 5
+      },
+      "source_family_counts": {
+        "strategy_review": 1,
+        "window_combo_entity_only_exact": 1,
+        "window_combo_trend_feature_ablation_exact": 2,
+        "window_feature_top3_exact": 1
+      },
+      "source_scopes": [
+        "strategy_review",
+        "window_combo_entity_only_exact",
+        "window_combo_trend_feature_ablation_exact/independent",
+        "window_combo_trend_feature_ablation_exact/tail202_entity097",
+        "window_feature_top3_exact"
+      ],
+      "strategy_ids": [
+        "clean_release_adjusted"
+      ],
+      "hits": [
+        {
+          "issue_id": "24118",
+          "draw_date": "2024-10-12",
+          "pattern": "3+2",
+          "front_hits": 3,
+          "back_hits": 2,
+          "is_high_grade": false,
+          "ticket_front": [
+            1,
+            3,
+            11,
+            15,
+            16
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            1,
+            3,
+            9,
+            16,
+            19
+          ],
+          "truth_back": [
+            5,
+            11
+          ],
+          "ticket_profit": 198.0,
+          "ticket_revenue": 200.0,
+          "priority_score": 324.0002,
+          "strategy_id": "clean_release_adjusted",
+          "candidate_label": "干净释放调整",
+          "source_family": "strategy_review",
+          "source_scope": "strategy_review",
+          "source_file": "candidate_rows_latest.jsonl",
+          "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+          "line_no": 1874
+        },
+        {
+          "issue_id": "24118",
+          "draw_date": "2024-10-12",
+          "pattern": "3+2",
+          "front_hits": 3,
+          "back_hits": 2,
+          "is_high_grade": false,
+          "ticket_front": [
+            3,
+            16,
+            19,
+            27,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            1,
+            3,
+            9,
+            16,
+            19
+          ],
+          "truth_back": [
+            5,
+            11
+          ],
+          "ticket_profit": 198.0,
+          "ticket_revenue": 200.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_entity_only_exact",
+          "source_scope": "window_combo_entity_only_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_entity_only_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 268
+        },
+        {
+          "issue_id": "24118",
+          "draw_date": "2024-10-12",
+          "pattern": "3+2",
+          "front_hits": 3,
+          "back_hits": 2,
+          "is_high_grade": false,
+          "ticket_front": [
+            1,
+            3,
+            19,
+            21,
+            27
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            1,
+            3,
+            9,
+            16,
+            19
+          ],
+          "truth_back": [
+            5,
+            11
+          ],
+          "ticket_profit": 198.0,
+          "ticket_revenue": 200.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_trend_feature_ablation_exact",
+          "source_scope": "window_combo_trend_feature_ablation_exact/independent",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\independent\\selection_best_rows_latest.jsonl",
+          "line_no": 268
+        },
+        {
+          "issue_id": "24118",
+          "draw_date": "2024-10-12",
+          "pattern": "3+2",
+          "front_hits": 3,
+          "back_hits": 2,
+          "is_high_grade": false,
+          "ticket_front": [
+            1,
+            16,
+            19,
+            26,
+            27
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            1,
+            3,
+            9,
+            16,
+            19
+          ],
+          "truth_back": [
+            5,
+            11
+          ],
+          "ticket_profit": 198.0,
+          "ticket_revenue": 200.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_trend_feature_ablation_exact",
+          "source_scope": "window_combo_trend_feature_ablation_exact/tail202_entity097",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\tail202_entity097\\selection_best_rows_latest.jsonl",
+          "line_no": 268
+        },
+        {
+          "issue_id": "24118",
+          "draw_date": "2024-10-12",
+          "pattern": "3+2",
+          "front_hits": 3,
+          "back_hits": 2,
+          "is_high_grade": false,
+          "ticket_front": [
+            1,
+            3,
+            12,
+            19,
+            21
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            1,
+            3,
+            9,
+            16,
+            19
+          ],
+          "truth_back": [
+            5,
+            11
+          ],
+          "ticket_profit": 198.0,
+          "ticket_revenue": 200.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_feature_top3_exact",
+          "source_scope": "window_feature_top3_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_feature_top3_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 268
+        }
+      ]
+    },
+    {
+      "issue_id": "24127",
+      "draw_date": "2024-11-02",
+      "truth_front": [
+        2,
+        3,
+        10,
+        16,
+        28
+      ],
+      "truth_back": [
+        7,
+        10
+      ],
+      "best_pattern": "5+1",
+      "best_hit": {
+        "issue_id": "24127",
+        "draw_date": "2024-11-02",
+        "pattern": "5+1",
+        "front_hits": 5,
+        "back_hits": 1,
+        "is_high_grade": true,
+        "ticket_front": [
+          2,
+          3,
+          10,
+          16,
+          28
+        ],
+        "ticket_back": [
+          1,
+          10
+        ],
+        "truth_front": [
+          2,
+          3,
+          10,
+          16,
+          28
+        ],
+        "truth_back": [
+          7,
+          10
+        ],
+        "ticket_profit": 107173.0,
+        "ticket_revenue": 107175.0,
+        "priority_score": null,
+        "strategy_id": "",
+        "candidate_label": "",
+        "source_family": "window_combo_trend_feature_ablation_exact",
+        "source_scope": "window_combo_trend_feature_ablation_exact/tail202",
+        "source_file": "selection_best_rows_latest.jsonl",
+        "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\tail202\\selection_best_rows_latest.jsonl",
+        "line_no": 277
+      },
+      "hit_row_count": 13,
+      "high_grade_row_count": 10,
+      "pattern_counts": {
+        "5+1": 1,
+        "5+0": 9,
+        "4+0": 3
+      },
+      "source_family_counts": {
+        "window_combo_trend_feature_ablation_exact": 2,
+        "strategy_review": 4,
+        "top10_window_tail_feature_ablation_exact": 1,
+        "window_combo_entity_feature_exact": 1,
+        "window_combo_feature_top3_exact": 1,
+        "window_combo_repeat_feature_exact": 1,
+        "window_combo_sumspan_feature_exact": 1,
+        "window_combo_entity_only_exact": 1,
+        "window_feature_top3_exact": 1
+      },
+      "source_scopes": [
+        "strategy_review",
+        "top10_window_tail_feature_ablation_exact/tail_feature_ablation_exact_20260418_012319",
+        "window_combo_entity_feature_exact",
+        "window_combo_entity_only_exact",
+        "window_combo_feature_top3_exact",
+        "window_combo_repeat_feature_exact",
+        "window_combo_sumspan_feature_exact",
+        "window_combo_trend_feature_ablation_exact/tail202",
+        "window_combo_trend_feature_ablation_exact/tail202_entity012",
+        "window_feature_top3_exact"
+      ],
+      "strategy_ids": [
+        "back_singleton_adjusted",
+        "baseline_window",
+        "entity_structure_first",
+        "tail_structure_first"
+      ],
+      "hits": [
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+1",
+          "front_hits": 5,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            1,
+            10
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 107173.0,
+          "ticket_revenue": 107175.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_trend_feature_ablation_exact",
+          "source_scope": "window_combo_trend_feature_ablation_exact/tail202",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\tail202\\selection_best_rows_latest.jsonl",
+          "line_no": 277
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+0",
+          "front_hits": 5,
+          "back_hits": 0,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 9998.0,
+          "ticket_revenue": 10000.0,
+          "priority_score": 507.01,
+          "strategy_id": "tail_structure_first",
+          "candidate_label": "尾数结构优先",
+          "source_family": "strategy_review",
+          "source_scope": "strategy_review",
+          "source_file": "candidate_rows_latest.jsonl",
+          "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+          "line_no": 1934
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+0",
+          "front_hits": 5,
+          "back_hits": 0,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 9998.0,
+          "ticket_revenue": 10000.0,
+          "priority_score": 507.01,
+          "strategy_id": "entity_structure_first",
+          "candidate_label": "真实连号结构优先",
+          "source_family": "strategy_review",
+          "source_scope": "strategy_review",
+          "source_file": "candidate_rows_latest.jsonl",
+          "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+          "line_no": 1935
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+0",
+          "front_hits": 5,
+          "back_hits": 0,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 9998.0,
+          "ticket_revenue": 10000.0,
+          "priority_score": 507.01,
+          "strategy_id": "back_singleton_adjusted",
+          "candidate_label": "后区单点调整",
+          "source_family": "strategy_review",
+          "source_scope": "strategy_review",
+          "source_file": "candidate_rows_latest.jsonl",
+          "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+          "line_no": 1938
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+0",
+          "front_hits": 5,
+          "back_hits": 0,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 9998.0,
+          "ticket_revenue": 10000.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "top10_window_tail_feature_ablation_exact",
+          "source_scope": "top10_window_tail_feature_ablation_exact/tail_feature_ablation_exact_20260418_012319",
+          "source_file": "tail_feature_ablation_exact_best_rows.jsonl",
+          "source_path": "data\\reports\\top10_window_tail_feature_ablation_exact\\tail_feature_ablation_exact_20260418_012319\\tail_feature_ablation_exact_best_rows.jsonl",
+          "line_no": 277
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+0",
+          "front_hits": 5,
+          "back_hits": 0,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 9998.0,
+          "ticket_revenue": 10000.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_entity_feature_exact",
+          "source_scope": "window_combo_entity_feature_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_entity_feature_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 277
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+0",
+          "front_hits": 5,
+          "back_hits": 0,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 9998.0,
+          "ticket_revenue": 10000.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_feature_top3_exact",
+          "source_scope": "window_combo_feature_top3_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_feature_top3_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 277
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+0",
+          "front_hits": 5,
+          "back_hits": 0,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 9998.0,
+          "ticket_revenue": 10000.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_repeat_feature_exact",
+          "source_scope": "window_combo_repeat_feature_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_repeat_feature_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 277
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+0",
+          "front_hits": 5,
+          "back_hits": 0,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 9998.0,
+          "ticket_revenue": 10000.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_sumspan_feature_exact",
+          "source_scope": "window_combo_sumspan_feature_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_sumspan_feature_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 277
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "5+0",
+          "front_hits": 5,
+          "back_hits": 0,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 9998.0,
+          "ticket_revenue": 10000.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_trend_feature_ablation_exact",
+          "source_scope": "window_combo_trend_feature_ablation_exact/tail202_entity012",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\tail202_entity012\\selection_best_rows_latest.jsonl",
+          "line_no": 277
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "4+0",
+          "front_hits": 4,
+          "back_hits": 0,
+          "is_high_grade": false,
+          "ticket_front": [
+            2,
+            3,
+            10,
+            19,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 98.0,
+          "ticket_revenue": 100.0,
+          "priority_score": 403.0001,
+          "strategy_id": "baseline_window",
+          "candidate_label": "窗口基线",
+          "source_family": "strategy_review",
+          "source_scope": "strategy_review",
+          "source_file": "candidate_rows_latest.jsonl",
+          "source_path": "data\\reports\\strategy_review\\candidate_rows_latest.jsonl",
+          "line_no": 1933
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "4+0",
+          "front_hits": 4,
+          "back_hits": 0,
+          "is_high_grade": false,
+          "ticket_front": [
+            2,
+            3,
+            16,
+            19,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 98.0,
+          "ticket_revenue": 100.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_entity_only_exact",
+          "source_scope": "window_combo_entity_only_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_entity_only_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 277
+        },
+        {
+          "issue_id": "24127",
+          "draw_date": "2024-11-02",
+          "pattern": "4+0",
+          "front_hits": 4,
+          "back_hits": 0,
+          "is_high_grade": false,
+          "ticket_front": [
+            3,
+            10,
+            12,
+            16,
+            28
+          ],
+          "ticket_back": [
+            5,
+            11
+          ],
+          "truth_front": [
+            2,
+            3,
+            10,
+            16,
+            28
+          ],
+          "truth_back": [
+            7,
+            10
+          ],
+          "ticket_profit": 98.0,
+          "ticket_revenue": 100.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_feature_top3_exact",
+          "source_scope": "window_feature_top3_exact",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_feature_top3_exact\\selection_best_rows_latest.jsonl",
+          "line_no": 277
+        }
+      ]
+    },
+    {
+      "issue_id": "25059",
+      "draw_date": "2025-05-28",
+      "truth_front": [
+        3,
+        9,
+        10,
+        11,
+        26
+      ],
+      "truth_back": [
+        1,
+        2
+      ],
+      "best_pattern": "3+2",
+      "best_hit": {
+        "issue_id": "25059",
+        "draw_date": "2025-05-28",
+        "pattern": "3+2",
+        "front_hits": 3,
+        "back_hits": 2,
+        "is_high_grade": false,
+        "ticket_front": [
+          3,
+          10,
+          11,
+          20,
+          21
+        ],
+        "ticket_back": [
+          1,
+          2
+        ],
+        "truth_front": [
+          3,
+          9,
+          10,
+          11,
+          26
+        ],
+        "truth_back": [
+          1,
+          2
+        ],
+        "ticket_profit": 198.0,
+        "ticket_revenue": 200.0,
+        "priority_score": null,
+        "strategy_id": "",
+        "candidate_label": "",
+        "source_family": "window_combo_trend_feature_ablation_exact",
+        "source_scope": "window_combo_trend_feature_ablation_exact/independent",
+        "source_file": "selection_best_rows_latest.jsonl",
+        "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\independent\\selection_best_rows_latest.jsonl",
+        "line_no": 361
+      },
+      "hit_row_count": 1,
+      "high_grade_row_count": 0,
+      "pattern_counts": {
+        "3+2": 1
+      },
+      "source_family_counts": {
+        "window_combo_trend_feature_ablation_exact": 1
+      },
+      "source_scopes": [
+        "window_combo_trend_feature_ablation_exact/independent"
+      ],
+      "strategy_ids": [],
+      "hits": [
+        {
+          "issue_id": "25059",
+          "draw_date": "2025-05-28",
+          "pattern": "3+2",
+          "front_hits": 3,
+          "back_hits": 2,
+          "is_high_grade": false,
+          "ticket_front": [
+            3,
+            10,
+            11,
+            20,
+            21
+          ],
+          "ticket_back": [
+            1,
+            2
+          ],
+          "truth_front": [
+            3,
+            9,
+            10,
+            11,
+            26
+          ],
+          "truth_back": [
+            1,
+            2
+          ],
+          "ticket_profit": 198.0,
+          "ticket_revenue": 200.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_trend_feature_ablation_exact",
+          "source_scope": "window_combo_trend_feature_ablation_exact/independent",
+          "source_file": "selection_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\independent\\selection_best_rows_latest.jsonl",
+          "line_no": 361
+        }
+      ]
+    },
+    {
+      "issue_id": "25115",
+      "draw_date": "2025-10-11",
+      "truth_front": [
+        3,
+        12,
+        14,
+        21,
+        35
+      ],
+      "truth_back": [
+        1,
+        5
+      ],
+      "best_pattern": "4+2",
+      "best_hit": {
+        "issue_id": "25115",
+        "draw_date": "2025-10-11",
+        "pattern": "4+2",
+        "front_hits": 4,
+        "back_hits": 2,
+        "is_high_grade": true,
+        "ticket_front": [
+          3,
+          9,
+          12,
+          14,
+          21
+        ],
+        "ticket_back": [
+          1,
+          5
+        ],
+        "truth_front": [
+          3,
+          12,
+          14,
+          21,
+          35
+        ],
+        "truth_back": [
+          1,
+          5
+        ],
+        "ticket_profit": 2998.0,
+        "ticket_revenue": 3000.0,
+        "priority_score": null,
+        "strategy_id": "",
+        "candidate_label": "",
+        "source_family": "window_combo_exhaustive",
+        "source_scope": "window_combo_exhaustive",
+        "source_file": "window_combo_exhaustive_best_rows_latest.jsonl",
+        "source_path": "data\\reports\\window_combo_exhaustive\\window_combo_exhaustive_best_rows_latest.jsonl",
+        "line_no": 717
+      },
+      "hit_row_count": 1,
+      "high_grade_row_count": 1,
+      "pattern_counts": {
+        "4+2": 1
+      },
+      "source_family_counts": {
+        "window_combo_exhaustive": 1
+      },
+      "source_scopes": [
+        "window_combo_exhaustive"
+      ],
+      "strategy_ids": [],
+      "hits": [
+        {
+          "issue_id": "25115",
+          "draw_date": "2025-10-11",
+          "pattern": "4+2",
+          "front_hits": 4,
+          "back_hits": 2,
+          "is_high_grade": true,
+          "ticket_front": [
+            3,
+            9,
+            12,
+            14,
+            21
+          ],
+          "ticket_back": [
+            1,
+            5
+          ],
+          "truth_front": [
+            3,
+            12,
+            14,
+            21,
+            35
+          ],
+          "truth_back": [
+            1,
+            5
+          ],
+          "ticket_profit": 2998.0,
+          "ticket_revenue": 3000.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_exhaustive",
+          "source_scope": "window_combo_exhaustive",
+          "source_file": "window_combo_exhaustive_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_exhaustive\\window_combo_exhaustive_best_rows_latest.jsonl",
+          "line_no": 717
+        }
+      ]
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_back": [
+        7,
+        8
+      ],
+      "best_pattern": "4+1",
+      "best_hit": {
+        "issue_id": "26002",
+        "draw_date": "2026-01-05",
+        "pattern": "4+1",
+        "front_hits": 4,
+        "back_hits": 1,
+        "is_high_grade": true,
+        "ticket_front": [
+          4,
+          8,
+          13,
+          15,
+          31
+        ],
+        "ticket_back": [
+          2,
+          8
+        ],
+        "truth_front": [
+          4,
+          8,
+          15,
+          20,
+          31
+        ],
+        "truth_back": [
+          7,
+          8
+        ],
+        "ticket_profit": 298.0,
+        "ticket_revenue": 300.0,
+        "priority_score": 415.0003,
+        "strategy_id": "tail_structure_first",
+        "candidate_label": "",
+        "source_family": "candidate_pool_topk_ceiling",
+        "source_scope": "candidate_pool_topk_ceiling",
+        "source_file": "candidate_pool_topk_ceiling_latest.json",
+        "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+        "line_no": 385
+      },
+      "hit_row_count": 1,
+      "high_grade_row_count": 1,
+      "pattern_counts": {
+        "4+1": 1
+      },
+      "source_family_counts": {
+        "candidate_pool_topk_ceiling": 1
+      },
+      "source_scopes": [
+        "candidate_pool_topk_ceiling"
+      ],
+      "strategy_ids": [
+        "tail_structure_first"
+      ],
+      "hits": [
+        {
+          "issue_id": "26002",
+          "draw_date": "2026-01-05",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            4,
+            8,
+            13,
+            15,
+            31
+          ],
+          "ticket_back": [
+            2,
+            8
+          ],
+          "truth_front": [
+            4,
+            8,
+            15,
+            20,
+            31
+          ],
+          "truth_back": [
+            7,
+            8
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": 415.0003,
+          "strategy_id": "tail_structure_first",
+          "candidate_label": "",
+          "source_family": "candidate_pool_topk_ceiling",
+          "source_scope": "candidate_pool_topk_ceiling",
+          "source_file": "candidate_pool_topk_ceiling_latest.json",
+          "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+          "line_no": 385
+        }
+      ]
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_back": [
+        2,
+        4
+      ],
+      "best_pattern": "4+1",
+      "best_hit": {
+        "issue_id": "26003",
+        "draw_date": "2026-01-07",
+        "pattern": "4+1",
+        "front_hits": 4,
+        "back_hits": 1,
+        "is_high_grade": true,
+        "ticket_front": [
+          2,
+          4,
+          9,
+          11,
+          16
+        ],
+        "ticket_back": [
+          4,
+          5
+        ],
+        "truth_front": [
+          2,
+          9,
+          11,
+          15,
+          16
+        ],
+        "truth_back": [
+          2,
+          4
+        ],
+        "ticket_profit": 298.0,
+        "ticket_revenue": 300.0,
+        "priority_score": 415.0003,
+        "strategy_id": "repeat_safe",
+        "candidate_label": "",
+        "source_family": "candidate_pool_topk_ceiling",
+        "source_scope": "candidate_pool_topk_ceiling",
+        "source_file": "candidate_pool_topk_ceiling_latest.json",
+        "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+        "line_no": 389
+      },
+      "hit_row_count": 1,
+      "high_grade_row_count": 1,
+      "pattern_counts": {
+        "4+1": 1
+      },
+      "source_family_counts": {
+        "candidate_pool_topk_ceiling": 1
+      },
+      "source_scopes": [
+        "candidate_pool_topk_ceiling"
+      ],
+      "strategy_ids": [
+        "repeat_safe"
+      ],
+      "hits": [
+        {
+          "issue_id": "26003",
+          "draw_date": "2026-01-07",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            4,
+            9,
+            11,
+            16
+          ],
+          "ticket_back": [
+            4,
+            5
+          ],
+          "truth_front": [
+            2,
+            9,
+            11,
+            15,
+            16
+          ],
+          "truth_back": [
+            2,
+            4
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": 415.0003,
+          "strategy_id": "repeat_safe",
+          "candidate_label": "",
+          "source_family": "candidate_pool_topk_ceiling",
+          "source_scope": "candidate_pool_topk_ceiling",
+          "source_file": "candidate_pool_topk_ceiling_latest.json",
+          "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+          "line_no": 389
+        }
+      ]
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_back": [
+        5,
+        9
+      ],
+      "best_pattern": "4+0",
+      "best_hit": {
+        "issue_id": "26004",
+        "draw_date": "2026-01-10",
+        "pattern": "4+0",
+        "front_hits": 4,
+        "back_hits": 0,
+        "is_high_grade": false,
+        "ticket_front": [
+          3,
+          5,
+          18,
+          23,
+          32
+        ],
+        "ticket_back": [
+          2,
+          8
+        ],
+        "truth_front": [
+          5,
+          18,
+          23,
+          25,
+          32
+        ],
+        "truth_back": [
+          5,
+          9
+        ],
+        "ticket_profit": 98.0,
+        "ticket_revenue": 100.0,
+        "priority_score": 403.0001,
+        "strategy_id": "clean_release_adjusted",
+        "candidate_label": "",
+        "source_family": "candidate_pool_topk_ceiling",
+        "source_scope": "candidate_pool_topk_ceiling",
+        "source_file": "candidate_pool_topk_ceiling_latest.json",
+        "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+        "line_no": 393
+      },
+      "hit_row_count": 1,
+      "high_grade_row_count": 0,
+      "pattern_counts": {
+        "4+0": 1
+      },
+      "source_family_counts": {
+        "candidate_pool_topk_ceiling": 1
+      },
+      "source_scopes": [
+        "candidate_pool_topk_ceiling"
+      ],
+      "strategy_ids": [
+        "clean_release_adjusted"
+      ],
+      "hits": [
+        {
+          "issue_id": "26004",
+          "draw_date": "2026-01-10",
+          "pattern": "4+0",
+          "front_hits": 4,
+          "back_hits": 0,
+          "is_high_grade": false,
+          "ticket_front": [
+            3,
+            5,
+            18,
+            23,
+            32
+          ],
+          "ticket_back": [
+            2,
+            8
+          ],
+          "truth_front": [
+            5,
+            18,
+            23,
+            25,
+            32
+          ],
+          "truth_back": [
+            5,
+            9
+          ],
+          "ticket_profit": 98.0,
+          "ticket_revenue": 100.0,
+          "priority_score": 403.0001,
+          "strategy_id": "clean_release_adjusted",
+          "candidate_label": "",
+          "source_family": "candidate_pool_topk_ceiling",
+          "source_scope": "candidate_pool_topk_ceiling",
+          "source_file": "candidate_pool_topk_ceiling_latest.json",
+          "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+          "line_no": 393
+        }
+      ]
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_back": [
+        6,
+        12
+      ],
+      "best_pattern": "4+0",
+      "best_hit": {
+        "issue_id": "26006",
+        "draw_date": "2026-01-14",
+        "pattern": "4+0",
+        "front_hits": 4,
+        "back_hits": 0,
+        "is_high_grade": false,
+        "ticket_front": [
+          2,
+          5,
+          18,
+          23,
+          35
+        ],
+        "ticket_back": [
+          2,
+          8
+        ],
+        "truth_front": [
+          5,
+          12,
+          18,
+          23,
+          35
+        ],
+        "truth_back": [
+          6,
+          12
+        ],
+        "ticket_profit": 98.0,
+        "ticket_revenue": 100.0,
+        "priority_score": 403.0001,
+        "strategy_id": "tail_structure_first",
+        "candidate_label": "",
+        "source_family": "candidate_pool_topk_ceiling",
+        "source_scope": "candidate_pool_topk_ceiling",
+        "source_file": "candidate_pool_topk_ceiling_latest.json",
+        "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+        "line_no": 401
+      },
+      "hit_row_count": 1,
+      "high_grade_row_count": 0,
+      "pattern_counts": {
+        "4+0": 1
+      },
+      "source_family_counts": {
+        "candidate_pool_topk_ceiling": 1
+      },
+      "source_scopes": [
+        "candidate_pool_topk_ceiling"
+      ],
+      "strategy_ids": [
+        "tail_structure_first"
+      ],
+      "hits": [
+        {
+          "issue_id": "26006",
+          "draw_date": "2026-01-14",
+          "pattern": "4+0",
+          "front_hits": 4,
+          "back_hits": 0,
+          "is_high_grade": false,
+          "ticket_front": [
+            2,
+            5,
+            18,
+            23,
+            35
+          ],
+          "ticket_back": [
+            2,
+            8
+          ],
+          "truth_front": [
+            5,
+            12,
+            18,
+            23,
+            35
+          ],
+          "truth_back": [
+            6,
+            12
+          ],
+          "ticket_profit": 98.0,
+          "ticket_revenue": 100.0,
+          "priority_score": 403.0001,
+          "strategy_id": "tail_structure_first",
+          "candidate_label": "",
+          "source_family": "candidate_pool_topk_ceiling",
+          "source_scope": "candidate_pool_topk_ceiling",
+          "source_file": "candidate_pool_topk_ceiling_latest.json",
+          "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+          "line_no": 401
+        }
+      ]
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_back": [
+        2,
+        9
+      ],
+      "best_pattern": "4+1",
+      "best_hit": {
+        "issue_id": "26010",
+        "draw_date": "2026-01-24",
+        "pattern": "4+1",
+        "front_hits": 4,
+        "back_hits": 1,
+        "is_high_grade": true,
+        "ticket_front": [
+          2,
+          3,
+          5,
+          13,
+          18
+        ],
+        "ticket_back": [
+          2,
+          8
+        ],
+        "truth_front": [
+          2,
+          3,
+          13,
+          18,
+          26
+        ],
+        "truth_back": [
+          2,
+          9
+        ],
+        "ticket_profit": 298.0,
+        "ticket_revenue": 300.0,
+        "priority_score": 415.0003,
+        "strategy_id": "baseline_window",
+        "candidate_label": "",
+        "source_family": "candidate_pool_topk_ceiling",
+        "source_scope": "candidate_pool_topk_ceiling",
+        "source_file": "candidate_pool_topk_ceiling_latest.json",
+        "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+        "line_no": 417
+      },
+      "hit_row_count": 4,
+      "high_grade_row_count": 4,
+      "pattern_counts": {
+        "4+1": 4
+      },
+      "source_family_counts": {
+        "candidate_pool_topk_ceiling": 1,
+        "window_combo_entity_feature_exact": 1,
+        "window_combo_feature_top3_exact": 1,
+        "window_combo_trend_feature_ablation_exact": 1
+      },
+      "source_scopes": [
+        "candidate_pool_topk_ceiling",
+        "window_combo_entity_feature_exact",
+        "window_combo_feature_top3_exact",
+        "window_combo_trend_feature_ablation_exact/tail202_entity097"
+      ],
+      "strategy_ids": [
+        "baseline_window"
+      ],
+      "hits": [
+        {
+          "issue_id": "26010",
+          "draw_date": "2026-01-24",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            5,
+            13,
+            18
+          ],
+          "ticket_back": [
+            2,
+            8
+          ],
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "truth_back": [
+            2,
+            9
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": 415.0003,
+          "strategy_id": "baseline_window",
+          "candidate_label": "",
+          "source_family": "candidate_pool_topk_ceiling",
+          "source_scope": "candidate_pool_topk_ceiling",
+          "source_file": "candidate_pool_topk_ceiling_latest.json",
+          "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+          "line_no": 417
+        },
+        {
+          "issue_id": "26010",
+          "draw_date": "2026-01-24",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            5,
+            13,
+            18
+          ],
+          "ticket_back": [
+            2,
+            8
+          ],
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "truth_back": [
+            2,
+            9
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_entity_feature_exact",
+          "source_scope": "window_combo_entity_feature_exact",
+          "source_file": "validation_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_entity_feature_exact\\validation_best_rows_latest.jsonl",
+          "line_no": 10
+        },
+        {
+          "issue_id": "26010",
+          "draw_date": "2026-01-24",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            5,
+            13,
+            18
+          ],
+          "ticket_back": [
+            2,
+            8
+          ],
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "truth_back": [
+            2,
+            9
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_feature_top3_exact",
+          "source_scope": "window_combo_feature_top3_exact",
+          "source_file": "validation_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_feature_top3_exact\\validation_best_rows_latest.jsonl",
+          "line_no": 10
+        },
+        {
+          "issue_id": "26010",
+          "draw_date": "2026-01-24",
+          "pattern": "4+1",
+          "front_hits": 4,
+          "back_hits": 1,
+          "is_high_grade": true,
+          "ticket_front": [
+            2,
+            3,
+            5,
+            13,
+            18
+          ],
+          "ticket_back": [
+            2,
+            8
+          ],
+          "truth_front": [
+            2,
+            3,
+            13,
+            18,
+            26
+          ],
+          "truth_back": [
+            2,
+            9
+          ],
+          "ticket_profit": 298.0,
+          "ticket_revenue": 300.0,
+          "priority_score": null,
+          "strategy_id": "",
+          "candidate_label": "",
+          "source_family": "window_combo_trend_feature_ablation_exact",
+          "source_scope": "window_combo_trend_feature_ablation_exact/tail202_entity097",
+          "source_file": "validation_best_rows_latest.jsonl",
+          "source_path": "data\\reports\\window_combo_trend_feature_ablation_exact\\tail202_entity097\\validation_best_rows_latest.jsonl",
+          "line_no": 10
+        }
+      ]
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_back": [
+        5,
+        12
+      ],
+      "best_pattern": "4+0",
+      "best_hit": {
+        "issue_id": "26030",
+        "draw_date": "2026-03-23",
+        "pattern": "4+0",
+        "front_hits": 4,
+        "back_hits": 0,
+        "is_high_grade": false,
+        "ticket_front": [
+          2,
+          5,
+          13,
+          22,
+          28
+        ],
+        "ticket_back": [
+          1,
+          6
+        ],
+        "truth_front": [
+          2,
+          13,
+          22,
+          28,
+          34
+        ],
+        "truth_back": [
+          5,
+          12
+        ],
+        "ticket_profit": 198.0,
+        "ticket_revenue": 200.0,
+        "priority_score": 405.0002,
+        "strategy_id": "entity_structure_first",
+        "candidate_label": "",
+        "source_family": "candidate_pool_topk_ceiling",
+        "source_scope": "candidate_pool_topk_ceiling",
+        "source_file": "candidate_pool_topk_ceiling_latest.json",
+        "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+        "line_no": 497
+      },
+      "hit_row_count": 1,
+      "high_grade_row_count": 0,
+      "pattern_counts": {
+        "4+0": 1
+      },
+      "source_family_counts": {
+        "candidate_pool_topk_ceiling": 1
+      },
+      "source_scopes": [
+        "candidate_pool_topk_ceiling"
+      ],
+      "strategy_ids": [
+        "entity_structure_first"
+      ],
+      "hits": [
+        {
+          "issue_id": "26030",
+          "draw_date": "2026-03-23",
+          "pattern": "4+0",
+          "front_hits": 4,
+          "back_hits": 0,
+          "is_high_grade": false,
+          "ticket_front": [
+            2,
+            5,
+            13,
+            22,
+            28
+          ],
+          "ticket_back": [
+            1,
+            6
+          ],
+          "truth_front": [
+            2,
+            13,
+            22,
+            28,
+            34
+          ],
+          "truth_back": [
+            5,
+            12
+          ],
+          "ticket_profit": 198.0,
+          "ticket_revenue": 200.0,
+          "priority_score": 405.0002,
+          "strategy_id": "entity_structure_first",
+          "candidate_label": "",
+          "source_family": "candidate_pool_topk_ceiling",
+          "source_scope": "candidate_pool_topk_ceiling",
+          "source_file": "candidate_pool_topk_ceiling_latest.json",
+          "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+          "line_no": 497
+        }
+      ]
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_back": [
+        2,
+        10
+      ],
+      "best_pattern": "4+0",
+      "best_hit": {
+        "issue_id": "26033",
+        "draw_date": "2026-03-30",
+        "pattern": "4+0",
+        "front_hits": 4,
+        "back_hits": 0,
+        "is_high_grade": false,
+        "ticket_front": [
+          3,
+          4,
+          5,
+          9,
+          18
+        ],
+        "ticket_back": [
+          1,
+          6
+        ],
+        "truth_front": [
+          3,
+          5,
+          7,
+          9,
+          18
+        ],
+        "truth_back": [
+          2,
+          10
+        ],
+        "ticket_profit": 148.0,
+        "ticket_revenue": 150.0,
+        "priority_score": 405.00015,
+        "strategy_id": "baseline_window",
+        "candidate_label": "",
+        "source_family": "candidate_pool_topk_ceiling",
+        "source_scope": "candidate_pool_topk_ceiling",
+        "source_file": "candidate_pool_topk_ceiling_latest.json",
+        "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+        "line_no": 509
+      },
+      "hit_row_count": 1,
+      "high_grade_row_count": 0,
+      "pattern_counts": {
+        "4+0": 1
+      },
+      "source_family_counts": {
+        "candidate_pool_topk_ceiling": 1
+      },
+      "source_scopes": [
+        "candidate_pool_topk_ceiling"
+      ],
+      "strategy_ids": [
+        "baseline_window"
+      ],
+      "hits": [
+        {
+          "issue_id": "26033",
+          "draw_date": "2026-03-30",
+          "pattern": "4+0",
+          "front_hits": 4,
+          "back_hits": 0,
+          "is_high_grade": false,
+          "ticket_front": [
+            3,
+            4,
+            5,
+            9,
+            18
+          ],
+          "ticket_back": [
+            1,
+            6
+          ],
+          "truth_front": [
+            3,
+            5,
+            7,
+            9,
+            18
+          ],
+          "truth_back": [
+            2,
+            10
+          ],
+          "ticket_profit": 148.0,
+          "ticket_revenue": 150.0,
+          "priority_score": 405.00015,
+          "strategy_id": "baseline_window",
+          "candidate_label": "",
+          "source_family": "candidate_pool_topk_ceiling",
+          "source_scope": "candidate_pool_topk_ceiling",
+          "source_file": "candidate_pool_topk_ceiling_latest.json",
+          "source_path": "data\\reports\\candidate_pool_topk_ceiling\\candidate_pool_topk_ceiling_latest.json",
+          "line_no": 509
+        }
+      ]
+    }
+  ]
+}

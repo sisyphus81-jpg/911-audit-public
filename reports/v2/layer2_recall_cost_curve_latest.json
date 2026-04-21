@@ -1,0 +1,315 @@
+{
+  "created_at": "2026-04-21T17:40:28",
+  "source_file": "E:\\911\\data\\raw\\dlt_clean_20260420_26041_merged.json",
+  "source_sha256": "791d644c175874820b930fdb7db4055911723dae372fc2ae436578d17a323364",
+  "base_report": "E:\\911\\data\\reports\\window_combo_entity_feature_exact\\window_combo_entity_feature_exact_latest.json",
+  "sample_2025_issue_ids": [
+    "25005",
+    "25010",
+    "25014",
+    "25015",
+    "25023",
+    "25028",
+    "25035",
+    "25040",
+    "25042",
+    "25043",
+    "25045",
+    "25054",
+    "25055",
+    "25056",
+    "25064",
+    "25066",
+    "25070",
+    "25076",
+    "25083",
+    "25089",
+    "25104",
+    "25118",
+    "25119",
+    "25124",
+    "25129",
+    "25137",
+    "25142",
+    "25143"
+  ],
+  "sample_2026_issue_ids": [
+    "26002",
+    "26003",
+    "26004",
+    "26006",
+    "26010",
+    "26030",
+    "26033"
+  ],
+  "missing_sample_issue_ids": {
+    "2025": [],
+    "2026": []
+  },
+  "top_levels": [
+    500,
+    1000,
+    2000,
+    3000,
+    5000,
+    8000,
+    10000,
+    15000,
+    20000
+  ],
+  "support_window": 5000,
+  "skeleton_candidate_id": "clean_release_adjusted",
+  "definition": {
+    "exact_true_front4_protected_count": "A: at least one exact 4-of-5 truth front skeleton is in the protected front4 set.",
+    "truth_front4_present_in_surviving_front5_count": "B: any surviving front5 contains at least four truth front numbers, even if the exact truth-front4 skeleton was not itself protected.",
+    "surviving_ticket_count": "surviving_front5_count multiplied by all 66 back pairs; layer2 does not prune back pairs."
+  },
+  "level_summaries": [
+    {
+      "top_level": 500,
+      "sample_issue_count": 35,
+      "exact_true_front4_protected_count": 5,
+      "truth_front4_present_in_surviving_front5_count": 35,
+      "surviving_front4_count": 500,
+      "avg_surviving_front5_count": 13135.6,
+      "max_surviving_front5_count": 13608,
+      "avg_surviving_ticket_count": 866949.6,
+      "miss_issue_ids": [
+        "25005",
+        "25010",
+        "25014",
+        "25015",
+        "25023",
+        "25028",
+        "25035",
+        "25040",
+        "25042",
+        "25043",
+        "25045",
+        "25054",
+        "25055",
+        "25056",
+        "25064",
+        "25066",
+        "25070",
+        "25083",
+        "25089",
+        "25104",
+        "25118",
+        "25119",
+        "25124",
+        "25137",
+        "25142",
+        "25143",
+        "26003",
+        "26010",
+        "26030",
+        "26033"
+      ],
+      "front5_miss_issue_ids": [],
+      "best_possible_hit_pattern": {
+        "4+2": 30,
+        "5+2": 5
+      }
+    },
+    {
+      "top_level": 1000,
+      "sample_issue_count": 35,
+      "exact_true_front4_protected_count": 13,
+      "truth_front4_present_in_surviving_front5_count": 35,
+      "surviving_front4_count": 1000,
+      "avg_surviving_front5_count": 24761.914,
+      "max_surviving_front5_count": 25773,
+      "avg_surviving_ticket_count": 1634286.343,
+      "miss_issue_ids": [
+        "25010",
+        "25014",
+        "25015",
+        "25028",
+        "25035",
+        "25040",
+        "25042",
+        "25043",
+        "25054",
+        "25055",
+        "25056",
+        "25066",
+        "25070",
+        "25083",
+        "25089",
+        "25118",
+        "25119",
+        "25124",
+        "25137",
+        "25142",
+        "25143",
+        "26003"
+      ],
+      "front5_miss_issue_ids": [],
+      "best_possible_hit_pattern": {
+        "4+2": 22,
+        "5+2": 13
+      }
+    },
+    {
+      "top_level": 2000,
+      "sample_issue_count": 35,
+      "exact_true_front4_protected_count": 18,
+      "truth_front4_present_in_surviving_front5_count": 35,
+      "surviving_front4_count": 2000,
+      "avg_surviving_front5_count": 46021.6,
+      "max_surviving_front5_count": 48078,
+      "avg_surviving_ticket_count": 3037425.6,
+      "miss_issue_ids": [
+        "25010",
+        "25015",
+        "25028",
+        "25035",
+        "25040",
+        "25042",
+        "25043",
+        "25056",
+        "25066",
+        "25070",
+        "25083",
+        "25089",
+        "25118",
+        "25119",
+        "25124",
+        "25142",
+        "25143"
+      ],
+      "front5_miss_issue_ids": [],
+      "best_possible_hit_pattern": {
+        "4+2": 17,
+        "5+2": 18
+      }
+    },
+    {
+      "top_level": 3000,
+      "sample_issue_count": 35,
+      "exact_true_front4_protected_count": 23,
+      "truth_front4_present_in_surviving_front5_count": 35,
+      "surviving_front4_count": 3000,
+      "avg_surviving_front5_count": 65036.371,
+      "max_surviving_front5_count": 67758,
+      "avg_surviving_ticket_count": 4292400.514,
+      "miss_issue_ids": [
+        "25010",
+        "25015",
+        "25028",
+        "25035",
+        "25040",
+        "25042",
+        "25043",
+        "25083",
+        "25089",
+        "25118",
+        "25124",
+        "25143"
+      ],
+      "front5_miss_issue_ids": [],
+      "best_possible_hit_pattern": {
+        "4+2": 12,
+        "5+2": 23
+      }
+    },
+    {
+      "top_level": 5000,
+      "sample_issue_count": 35,
+      "exact_true_front4_protected_count": 27,
+      "truth_front4_present_in_surviving_front5_count": 35,
+      "surviving_front4_count": 5000,
+      "avg_surviving_front5_count": 99404.0,
+      "max_surviving_front5_count": 103664,
+      "avg_surviving_ticket_count": 6560664.0,
+      "miss_issue_ids": [
+        "25010",
+        "25015",
+        "25028",
+        "25035",
+        "25042",
+        "25089",
+        "25118",
+        "25143"
+      ],
+      "front5_miss_issue_ids": [],
+      "best_possible_hit_pattern": {
+        "4+2": 8,
+        "5+2": 27
+      }
+    },
+    {
+      "top_level": 8000,
+      "sample_issue_count": 35,
+      "exact_true_front4_protected_count": 31,
+      "truth_front4_present_in_surviving_front5_count": 35,
+      "surviving_front4_count": 8000,
+      "avg_surviving_front5_count": 143602.343,
+      "max_surviving_front5_count": 149143,
+      "avg_surviving_ticket_count": 9477754.629,
+      "miss_issue_ids": [
+        "25010",
+        "25028",
+        "25042",
+        "25143"
+      ],
+      "front5_miss_issue_ids": [],
+      "best_possible_hit_pattern": {
+        "4+2": 4,
+        "5+2": 31
+      }
+    },
+    {
+      "top_level": 10000,
+      "sample_issue_count": 35,
+      "exact_true_front4_protected_count": 33,
+      "truth_front4_present_in_surviving_front5_count": 35,
+      "surviving_front4_count": 10000,
+      "avg_surviving_front5_count": 169363.2,
+      "max_surviving_front5_count": 174893,
+      "avg_surviving_ticket_count": 11177971.2,
+      "miss_issue_ids": [
+        "25010",
+        "25143"
+      ],
+      "front5_miss_issue_ids": [],
+      "best_possible_hit_pattern": {
+        "4+2": 2,
+        "5+2": 33
+      }
+    },
+    {
+      "top_level": 15000,
+      "sample_issue_count": 35,
+      "exact_true_front4_protected_count": 35,
+      "truth_front4_present_in_surviving_front5_count": 35,
+      "surviving_front4_count": 15000,
+      "avg_surviving_front5_count": 221586.4,
+      "max_surviving_front5_count": 229248,
+      "avg_surviving_ticket_count": 14624702.4,
+      "miss_issue_ids": [],
+      "front5_miss_issue_ids": [],
+      "best_possible_hit_pattern": {
+        "5+2": 35
+      }
+    },
+    {
+      "top_level": 20000,
+      "sample_issue_count": 35,
+      "exact_true_front4_protected_count": 35,
+      "truth_front4_present_in_surviving_front5_count": 35,
+      "surviving_front4_count": 20000,
+      "avg_surviving_front5_count": 258022.829,
+      "max_surviving_front5_count": 264185,
+      "avg_surviving_ticket_count": 17029506.686,
+      "miss_issue_ids": [],
+      "front5_miss_issue_ids": [],
+      "best_possible_hit_pattern": {
+        "5+2": 35
+      }
+    }
+  ],
+  "row_count": 315,
+  "runtime_sec": 10.17
+}

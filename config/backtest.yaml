@@ -1,0 +1,154 @@
+backtest:
+  source_pattern: "data/raw/dlt_clean_*.json"
+  min_train_draws: 100
+  topk: 5
+  monte_carlo_runs: 3000
+  random_seed: 42
+  state_cache_enabled: true
+  state_cache_workers: 10
+  search_workers: 10
+  adaptive_lookback: 30
+  adaptive_start_method: "pair_dirichlet"
+  adaptive_pair_hybrid_lookback: 220
+  adaptive_pair_hybrid_short_lookback: 30
+  adaptive_pair_hybrid_short_weight: 0.25
+  adaptive_pair_hybrid_fallback_method: "pair_dirichlet"
+  adaptive_pair_hybrid_switch_margin: 0.0
+  adaptive_pair_pool_short_lookback: 35
+  adaptive_pair_pool_long_lookback: 300
+  adaptive_pair_pool_short_weight: 0.1
+  adaptive_pair_pool_switch_margin: 0.0003
+  adaptive_pair_pool_fallback_method: "pair_base"
+
+  rule_versions:
+    - rule_version_id: "default"
+      start_issue: "00000"
+
+  ewma:
+    window: 100
+    decay: 0.01
+    alpha: 1.0
+
+  hazard:
+    max_gap: 40
+    beta: 1.0
+
+  pair:
+    window: 100
+    decay: 0.01
+    gamma: 1.0
+
+  front:
+    window: 100
+    decay: 0.01
+    alpha: 1.0
+    gap_beta: 0.0
+    number_pool_size: 8
+
+  single_space:
+    enabled: true
+    require_combined_tail_digit_run: true
+    exclude_history_fronts_in_backtest: false
+    exclude_history_fronts_in_prediction: true
+    fixed_case: "both_short30_main100"
+    case_names:
+      - "both_short30_main100"
+
+  ticket_ranking:
+    strategy: "adaptive_recent"
+    fallback_name: "same_rank"
+    adaptive_variant_names:
+      - "same_rank"
+      - "repeat_front1"
+      - "front_repeat3"
+    adaptive_lookback: 12
+    adaptive_min_history: 3
+    adaptive_priority_bonus: 8.0
+    adaptive_same_rule_only: false
+    candidate_front_count: 30
+    candidate_back_count: 30
+    score_back_weight: 3.0
+    rank_penalty: 0.01
+    front_cap:
+    back_cap:
+    front_number_penalty: 0.0
+    back_number_penalty: 0.0
+    grid_front_count: 10
+    grid_back_count: 3
+    grid_order: "front_first"
+
+  window_pool:
+    enabled: true
+    case_names:
+      - "both_short30_main100"
+    fallback_name: "both_short30_main100"
+    adaptive_lookback: 24
+    adaptive_min_history: 6
+    adaptive_priority_bonus: 8.0
+    adaptive_same_rule_only: false
+
+  hybrid_pair_lgb:
+    blend: 0.1
+    pair_window: 300
+    pair_decay: 0.01
+    pair_gamma: 1.0
+    n_estimators: 80
+    learning_rate: 0.05
+    num_leaves: 31
+    max_depth: 6
+    subsample: 0.9
+    colsample_bytree: 0.8
+    reg_lambda: 2.0
+    retrain_every: 100
+    min_train_rows: 200
+
+  adaptive_pair_pool:
+    candidate_methods:
+      - "pair_base"
+      - "pair_alt"
+      - "hybrid_base"
+      - "hybrid_fast"
+    package_hit_bonus: 0.001
+    method_short_lookbacks:
+      pair_base: 50
+    method_long_lookbacks: {}
+    pair_base_window: 300
+    pair_base_decay: 0.01
+    pair_base_gamma: 1.0
+    pair_alt_window: 200
+    pair_alt_decay: 0.015
+    pair_alt_gamma: 1.0
+    pair_fast_window: 300
+    pair_fast_decay: 0.015
+    pair_fast_gamma: 1.0
+    hybrid_base_blend: 0.1
+    hybrid_alt_blend: 0.1
+    hybrid_fast_blend: 0.1
+
+  package88:
+    strategy: "heuristic"
+    singles_count: 5
+    exclude_pair7_from_singles: true
+    coverage_bonus: 0.0
+    pair_candidate_limit: 10
+    number_pool_limit: 7
+    exclude_selected_from_singles: true
+    profile_pool_size: 8
+    profile_source_limit: 18
+    profile_head_keep: 4
+    profile_tail_start: 6
+    profile_coverage_bonus: 0.1
+    profile_number_weight: 0.1
+    method_overrides:
+      hybrid_base:
+        strategy: "singles_cover"
+        profile_pool_size: 8
+        profile_source_limit: 18
+        profile_coverage_bonus: 0.1
+        profile_number_weight: 0.1
+      hybrid_fast:
+        strategy: "singles_cover"
+        profile_pool_size: 8
+        profile_source_limit: 18
+        profile_coverage_bonus: 0.1
+        profile_number_weight: 0.1

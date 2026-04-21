@@ -1,0 +1,6380 @@
+{
+  "created_at": "2026-04-20T18:26:58",
+  "source_file": "E:\\911\\data\\raw\\dlt_clean_20260418_023310.json",
+  "source_hash": "69ebabe2bbb4f61896449d8e1300e9a2435c63abc1d68e8fdd7ae3720023d3a0",
+  "base_report": "E:\\911\\data\\reports\\window_combo_entity_feature_exact\\window_combo_entity_feature_exact_latest.json",
+  "period": {
+    "phase": "validation",
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "selection_rule": "diagnostic only: current right-tail near-hit rows from candidate_pool_topk_issue_rows_latest",
+  "issue_count": 7,
+  "front_topm_levels": [
+    5,
+    10,
+    20,
+    50,
+    100,
+    150
+  ],
+  "back_topk_levels": [
+    4,
+    5,
+    6,
+    8,
+    12
+  ],
+  "singleton_modes": [
+    "pair_top3_log",
+    "pair_max_log",
+    "pair_mean_log",
+    "aux_singleton",
+    "blend_top3_aux",
+    "blend_max_aux"
+  ],
+  "combined_singleton_mode": "pair_mean_log",
+  "pair_alpha": 0.25,
+  "back_mode_summary": {
+    "pair_top3_log": {
+      "issue_count": 7,
+      "avg_true_singleton_rank": 5.857143,
+      "max_true_singleton_rank": 11,
+      "both_truth_in_top4_count": 0,
+      "any_truth_in_top4_count": 5,
+      "both_truth_in_top5_count": 1,
+      "any_truth_in_top5_count": 5,
+      "both_truth_in_top6_count": 2,
+      "any_truth_in_top6_count": 7,
+      "both_truth_in_top8_count": 4,
+      "any_truth_in_top8_count": 7,
+      "both_truth_in_top12_count": 7,
+      "any_truth_in_top12_count": 7
+    },
+    "pair_max_log": {
+      "issue_count": 7,
+      "avg_true_singleton_rank": 6.5,
+      "max_true_singleton_rank": 12,
+      "both_truth_in_top4_count": 1,
+      "any_truth_in_top4_count": 5,
+      "both_truth_in_top5_count": 1,
+      "any_truth_in_top5_count": 5,
+      "both_truth_in_top6_count": 2,
+      "any_truth_in_top6_count": 5,
+      "both_truth_in_top8_count": 3,
+      "any_truth_in_top8_count": 6,
+      "both_truth_in_top12_count": 7,
+      "any_truth_in_top12_count": 7
+    },
+    "pair_mean_log": {
+      "issue_count": 7,
+      "avg_true_singleton_rank": 5.928571,
+      "max_true_singleton_rank": 12,
+      "both_truth_in_top4_count": 2,
+      "any_truth_in_top4_count": 4,
+      "both_truth_in_top5_count": 2,
+      "any_truth_in_top5_count": 5,
+      "both_truth_in_top6_count": 3,
+      "any_truth_in_top6_count": 6,
+      "both_truth_in_top8_count": 3,
+      "any_truth_in_top8_count": 6,
+      "both_truth_in_top12_count": 7,
+      "any_truth_in_top12_count": 7
+    },
+    "aux_singleton": {
+      "issue_count": 7,
+      "avg_true_singleton_rank": 5.5,
+      "max_true_singleton_rank": 11,
+      "both_truth_in_top4_count": 0,
+      "any_truth_in_top4_count": 5,
+      "both_truth_in_top5_count": 1,
+      "any_truth_in_top5_count": 6,
+      "both_truth_in_top6_count": 3,
+      "any_truth_in_top6_count": 7,
+      "both_truth_in_top8_count": 5,
+      "any_truth_in_top8_count": 7,
+      "both_truth_in_top12_count": 7,
+      "any_truth_in_top12_count": 7
+    },
+    "blend_top3_aux": {
+      "issue_count": 7,
+      "avg_true_singleton_rank": 5.642857,
+      "max_true_singleton_rank": 11,
+      "both_truth_in_top4_count": 0,
+      "any_truth_in_top4_count": 5,
+      "both_truth_in_top5_count": 1,
+      "any_truth_in_top5_count": 5,
+      "both_truth_in_top6_count": 3,
+      "any_truth_in_top6_count": 7,
+      "both_truth_in_top8_count": 5,
+      "any_truth_in_top8_count": 7,
+      "both_truth_in_top12_count": 7,
+      "any_truth_in_top12_count": 7
+    },
+    "blend_max_aux": {
+      "issue_count": 7,
+      "avg_true_singleton_rank": 5.785714,
+      "max_true_singleton_rank": 11,
+      "both_truth_in_top4_count": 0,
+      "any_truth_in_top4_count": 5,
+      "both_truth_in_top5_count": 1,
+      "any_truth_in_top5_count": 5,
+      "both_truth_in_top6_count": 2,
+      "any_truth_in_top6_count": 6,
+      "both_truth_in_top8_count": 4,
+      "any_truth_in_top8_count": 7,
+      "both_truth_in_top12_count": 7,
+      "any_truth_in_top12_count": 7
+    }
+  },
+  "combined_inclusion_counts": {
+    "front5_back4": 0,
+    "front5_back5": 0,
+    "front5_back6": 0,
+    "front5_back8": 0,
+    "front5_back12": 0,
+    "front10_back4": 0,
+    "front10_back5": 0,
+    "front10_back6": 0,
+    "front10_back8": 0,
+    "front10_back12": 0,
+    "front20_back4": 0,
+    "front20_back5": 0,
+    "front20_back6": 0,
+    "front20_back8": 0,
+    "front20_back12": 0,
+    "front50_back4": 0,
+    "front50_back5": 0,
+    "front50_back6": 1,
+    "front50_back8": 1,
+    "front50_back12": 2,
+    "front100_back4": 0,
+    "front100_back5": 0,
+    "front100_back6": 1,
+    "front100_back8": 1,
+    "front100_back12": 4,
+    "front150_back4": 2,
+    "front150_back5": 2,
+    "front150_back6": 3,
+    "front150_back8": 3,
+    "front150_back12": 7
+  },
+  "minimum_inclusion_counts": {
+    "front150_back4": 2,
+    "front100_back12": 2,
+    "front50_back6": 1,
+    "front50_back12": 1,
+    "front150_back12": 1
+  },
+  "included_under_1000_count": 3,
+  "issue_details": [
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "candidate_id": "tail_structure_first",
+      "hit_pattern": "4+1",
+      "near_front": [
+        4,
+        8,
+        13,
+        15,
+        31
+      ],
+      "near_back": [
+        2,
+        8
+      ],
+      "truth_front": [
+        4,
+        8,
+        15,
+        20,
+        31
+      ],
+      "truth_back": [
+        7,
+        8
+      ],
+      "front_missing_from_near": [
+        20
+      ],
+      "front_extra_in_near": [
+        13
+      ],
+      "back_missing_from_near": [
+        7
+      ],
+      "back_extra_in_near": [
+        2
+      ],
+      "original_near_rank": 325,
+      "front_one_swap_pool_size": 150,
+      "truth_front_one_swap_rank": 127,
+      "truth_front_one_swap_row": {
+        "front": [
+          4,
+          8,
+          15,
+          20,
+          31
+        ],
+        "front_index": 144929,
+        "remove_number": 13,
+        "add_number": 20,
+        "score": -25.707215,
+        "front_raw_log": -18.42972,
+        "tail_front_mask_bonus": -0.371185,
+        "entity_front_pattern_bonus": 0.0,
+        "structure": {
+          "front_tail_digits": [
+            0,
+            1,
+            4,
+            5,
+            8
+          ],
+          "front_tail_len": 2,
+          "front_tail_mask": 307,
+          "combined_tail_group_count": 3,
+          "tail_bridge": 1,
+          "front_entity_run_len": 1,
+          "front_entity_group_count": 5,
+          "front_entity_pattern_id": 0,
+          "combined_entity_run_len": 1,
+          "combined_entity_group_count": 6,
+          "combined_entity_bridge": 0,
+          "combined_entity_has_run": false,
+          "simple_front_run_len": 1,
+          "simple_front_group_count": 5
+        },
+        "rank": 127
+      },
+      "back_singleton_modes": {
+        "pair_top3_log": {
+          "truth_singleton_ranks": [
+            6,
+            1
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              8,
+              2,
+              5,
+              4
+            ],
+            "5": [
+              8,
+              2,
+              5,
+              4,
+              12
+            ],
+            "6": [
+              8,
+              2,
+              5,
+              4,
+              12,
+              7
+            ],
+            "8": [
+              8,
+              2,
+              5,
+              4,
+              12,
+              7,
+              1,
+              9
+            ],
+            "12": [
+              8,
+              2,
+              5,
+              4,
+              12,
+              7,
+              1,
+              9,
+              10,
+              11,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": 8,
+            "8": 9,
+            "12": 9
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.284989,
+              "pair_log": -4.032217,
+              "rank": 8
+            },
+            "8": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.284989,
+              "pair_log": -4.032217,
+              "rank": 9
+            },
+            "12": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.284989,
+              "pair_log": -4.032217,
+              "rank": 9
+            }
+          }
+        },
+        "pair_max_log": {
+          "truth_singleton_ranks": [
+            8,
+            1
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              8,
+              2,
+              5,
+              4
+            ],
+            "5": [
+              8,
+              2,
+              5,
+              4,
+              1
+            ],
+            "6": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              12
+            ],
+            "8": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              12,
+              11,
+              7
+            ],
+            "12": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              12,
+              11,
+              7,
+              3,
+              6,
+              10,
+              9
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": 12,
+            "12": 13
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -7.889581,
+              "pair_log": -4.032217,
+              "rank": 12
+            },
+            "12": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -7.889581,
+              "pair_log": -4.032217,
+              "rank": 13
+            }
+          }
+        },
+        "pair_mean_log": {
+          "truth_singleton_ranks": [
+            2,
+            4
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              7,
+              12,
+              8
+            ],
+            "5": [
+              5,
+              7,
+              12,
+              8,
+              9
+            ],
+            "6": [
+              5,
+              7,
+              12,
+              8,
+              9,
+              4
+            ],
+            "8": [
+              5,
+              7,
+              12,
+              8,
+              9,
+              4,
+              11,
+              10
+            ],
+            "12": [
+              5,
+              7,
+              12,
+              8,
+              9,
+              4,
+              11,
+              10,
+              6,
+              3,
+              2,
+              1
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": 6,
+            "5": 6,
+            "6": 7,
+            "8": 7,
+            "12": 7
+          },
+          "truth_pair_detail_by_topk": {
+            "4": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.346117,
+              "pair_log": -4.032217,
+              "rank": 6
+            },
+            "5": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.346117,
+              "pair_log": -4.032217,
+              "rank": 6
+            },
+            "6": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.346117,
+              "pair_log": -4.032217,
+              "rank": 7
+            },
+            "8": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.346117,
+              "pair_log": -4.032217,
+              "rank": 7
+            },
+            "12": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.346117,
+              "pair_log": -4.032217,
+              "rank": 7
+            }
+          }
+        },
+        "aux_singleton": {
+          "truth_singleton_ranks": [
+            5,
+            3
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              5,
+              8,
+              12
+            ],
+            "5": [
+              2,
+              5,
+              8,
+              12,
+              7
+            ],
+            "6": [
+              2,
+              5,
+              8,
+              12,
+              7,
+              4
+            ],
+            "8": [
+              2,
+              5,
+              8,
+              12,
+              7,
+              4,
+              9,
+              10
+            ],
+            "12": [
+              2,
+              5,
+              8,
+              12,
+              7,
+              4,
+              9,
+              10,
+              1,
+              11,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": 9,
+            "6": 11,
+            "8": 11,
+            "12": 11
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.606574,
+              "pair_log": -4.032217,
+              "rank": 9
+            },
+            "6": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.606574,
+              "pair_log": -4.032217,
+              "rank": 11
+            },
+            "8": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.606574,
+              "pair_log": -4.032217,
+              "rank": 11
+            },
+            "12": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.606574,
+              "pair_log": -4.032217,
+              "rank": 11
+            }
+          }
+        },
+        "blend_top3_aux": {
+          "truth_singleton_ranks": [
+            5,
+            3
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              5,
+              8,
+              12
+            ],
+            "5": [
+              2,
+              5,
+              8,
+              12,
+              7
+            ],
+            "6": [
+              2,
+              5,
+              8,
+              12,
+              7,
+              4
+            ],
+            "8": [
+              2,
+              5,
+              8,
+              12,
+              7,
+              4,
+              9,
+              1
+            ],
+            "12": [
+              2,
+              5,
+              8,
+              12,
+              7,
+              4,
+              9,
+              1,
+              10,
+              11,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": 9,
+            "6": 11,
+            "8": 11,
+            "12": 11
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -7.883508,
+              "pair_log": -4.032217,
+              "rank": 9
+            },
+            "6": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -7.883508,
+              "pair_log": -4.032217,
+              "rank": 11
+            },
+            "8": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -7.883508,
+              "pair_log": -4.032217,
+              "rank": 11
+            },
+            "12": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -7.883508,
+              "pair_log": -4.032217,
+              "rank": 11
+            }
+          }
+        },
+        "blend_max_aux": {
+          "truth_singleton_ranks": [
+            6,
+            2
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              8,
+              5,
+              4
+            ],
+            "5": [
+              2,
+              8,
+              5,
+              4,
+              12
+            ],
+            "6": [
+              2,
+              8,
+              5,
+              4,
+              12,
+              7
+            ],
+            "8": [
+              2,
+              8,
+              5,
+              4,
+              12,
+              7,
+              1,
+              9
+            ],
+            "12": [
+              2,
+              8,
+              5,
+              4,
+              12,
+              7,
+              1,
+              9,
+              10,
+              11,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": 11,
+            "8": 11,
+            "12": 11
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -7.488101,
+              "pair_log": -4.032217,
+              "rank": 11
+            },
+            "8": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -7.488101,
+              "pair_log": -4.032217,
+              "rank": 11
+            },
+            "12": {
+              "pair": [
+                7,
+                8
+              ],
+              "pair_index": 51,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -7.488101,
+              "pair_log": -4.032217,
+              "rank": 11
+            }
+          }
+        }
+      },
+      "combined_mode": "pair_mean_log",
+      "combined_rescue": {
+        "grid": {
+          "front5_back4": {
+            "included": false,
+            "ticket_count": 30,
+            "local_order_rank": null
+          },
+          "front5_back5": {
+            "included": false,
+            "ticket_count": 50,
+            "local_order_rank": null
+          },
+          "front5_back6": {
+            "included": false,
+            "ticket_count": 75,
+            "local_order_rank": null
+          },
+          "front5_back8": {
+            "included": false,
+            "ticket_count": 140,
+            "local_order_rank": null
+          },
+          "front5_back12": {
+            "included": false,
+            "ticket_count": 330,
+            "local_order_rank": null
+          },
+          "front10_back4": {
+            "included": false,
+            "ticket_count": 60,
+            "local_order_rank": null
+          },
+          "front10_back5": {
+            "included": false,
+            "ticket_count": 100,
+            "local_order_rank": null
+          },
+          "front10_back6": {
+            "included": false,
+            "ticket_count": 150,
+            "local_order_rank": null
+          },
+          "front10_back8": {
+            "included": false,
+            "ticket_count": 280,
+            "local_order_rank": null
+          },
+          "front10_back12": {
+            "included": false,
+            "ticket_count": 660,
+            "local_order_rank": null
+          },
+          "front20_back4": {
+            "included": false,
+            "ticket_count": 120,
+            "local_order_rank": null
+          },
+          "front20_back5": {
+            "included": false,
+            "ticket_count": 200,
+            "local_order_rank": null
+          },
+          "front20_back6": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front20_back8": {
+            "included": false,
+            "ticket_count": 560,
+            "local_order_rank": null
+          },
+          "front20_back12": {
+            "included": false,
+            "ticket_count": 1320,
+            "local_order_rank": null
+          },
+          "front50_back4": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front50_back5": {
+            "included": false,
+            "ticket_count": 500,
+            "local_order_rank": null
+          },
+          "front50_back6": {
+            "included": false,
+            "ticket_count": 750,
+            "local_order_rank": null
+          },
+          "front50_back8": {
+            "included": false,
+            "ticket_count": 1400,
+            "local_order_rank": null
+          },
+          "front50_back12": {
+            "included": false,
+            "ticket_count": 3300,
+            "local_order_rank": null
+          },
+          "front100_back4": {
+            "included": false,
+            "ticket_count": 600,
+            "local_order_rank": null
+          },
+          "front100_back5": {
+            "included": false,
+            "ticket_count": 1000,
+            "local_order_rank": null
+          },
+          "front100_back6": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front100_back8": {
+            "included": false,
+            "ticket_count": 2800,
+            "local_order_rank": null
+          },
+          "front100_back12": {
+            "included": false,
+            "ticket_count": 6600,
+            "local_order_rank": null
+          },
+          "front150_back4": {
+            "included": true,
+            "ticket_count": 900,
+            "local_order_rank": 762
+          },
+          "front150_back5": {
+            "included": true,
+            "ticket_count": 1500,
+            "local_order_rank": 1266
+          },
+          "front150_back6": {
+            "included": true,
+            "ticket_count": 2250,
+            "local_order_rank": 1897
+          },
+          "front150_back8": {
+            "included": true,
+            "ticket_count": 4200,
+            "local_order_rank": 3535
+          },
+          "front150_back12": {
+            "included": true,
+            "ticket_count": 9900,
+            "local_order_rank": 8323
+          }
+        },
+        "minimum_inclusion": {
+          "front_topm": 150,
+          "back_topk": 4,
+          "ticket_count": 900,
+          "local_order_rank": 762
+        }
+      }
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "candidate_id": "repeat_safe",
+      "hit_pattern": "4+1",
+      "near_front": [
+        2,
+        4,
+        9,
+        11,
+        16
+      ],
+      "near_back": [
+        4,
+        5
+      ],
+      "truth_front": [
+        2,
+        9,
+        11,
+        15,
+        16
+      ],
+      "truth_back": [
+        2,
+        4
+      ],
+      "front_missing_from_near": [
+        15
+      ],
+      "front_extra_in_near": [
+        4
+      ],
+      "back_missing_from_near": [
+        2
+      ],
+      "back_extra_in_near": [
+        5
+      ],
+      "original_near_rank": 200,
+      "front_one_swap_pool_size": 150,
+      "truth_front_one_swap_rank": 55,
+      "truth_front_one_swap_row": {
+        "front": [
+          2,
+          9,
+          11,
+          15,
+          16
+        ],
+        "front_index": 248789,
+        "remove_number": 4,
+        "add_number": 15,
+        "score": -21.638557,
+        "front_raw_log": -17.298153,
+        "tail_front_mask_bonus": -0.371185,
+        "entity_front_pattern_bonus": 0.667726,
+        "structure": {
+          "front_tail_digits": [
+            1,
+            2,
+            5,
+            6,
+            9
+          ],
+          "front_tail_len": 2,
+          "front_tail_mask": 614,
+          "combined_tail_group_count": 3,
+          "tail_bridge": 1,
+          "front_entity_run_len": 2,
+          "front_entity_group_count": 4,
+          "front_entity_pattern_id": 1,
+          "combined_entity_run_len": 2,
+          "combined_entity_group_count": 5,
+          "combined_entity_bridge": 0,
+          "combined_entity_has_run": true,
+          "simple_front_run_len": 2,
+          "simple_front_group_count": 4
+        },
+        "rank": 55
+      },
+      "back_singleton_modes": {
+        "pair_top3_log": {
+          "truth_singleton_ranks": [
+            3,
+            5
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              8,
+              5,
+              2,
+              7
+            ],
+            "5": [
+              8,
+              5,
+              2,
+              7,
+              4
+            ],
+            "6": [
+              8,
+              5,
+              2,
+              7,
+              4,
+              1
+            ],
+            "8": [
+              8,
+              5,
+              2,
+              7,
+              4,
+              1,
+              12,
+              9
+            ],
+            "12": [
+              8,
+              5,
+              2,
+              7,
+              4,
+              1,
+              12,
+              9,
+              11,
+              10,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": 5,
+            "6": 6,
+            "8": 6,
+            "12": 6
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.197878,
+              "pair_log": -3.715838,
+              "rank": 5
+            },
+            "6": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.197878,
+              "pair_log": -3.715838,
+              "rank": 6
+            },
+            "8": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.197878,
+              "pair_log": -3.715838,
+              "rank": 6
+            },
+            "12": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.197878,
+              "pair_log": -3.715838,
+              "rank": 6
+            }
+          }
+        },
+        "pair_max_log": {
+          "truth_singleton_ranks": [
+            2,
+            4
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              8,
+              2,
+              5,
+              4
+            ],
+            "5": [
+              8,
+              2,
+              5,
+              4,
+              1
+            ],
+            "6": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              7
+            ],
+            "8": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              7,
+              11,
+              12
+            ],
+            "12": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              7,
+              11,
+              12,
+              3,
+              6,
+              10,
+              9
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": 2,
+            "5": 2,
+            "6": 2,
+            "8": 2,
+            "12": 2
+          },
+          "truth_pair_detail_by_topk": {
+            "4": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -7.46024,
+              "pair_log": -3.715838,
+              "rank": 2
+            },
+            "5": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -7.46024,
+              "pair_log": -3.715838,
+              "rank": 2
+            },
+            "6": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -7.46024,
+              "pair_log": -3.715838,
+              "rank": 2
+            },
+            "8": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -7.46024,
+              "pair_log": -3.715838,
+              "rank": 2
+            },
+            "12": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -7.46024,
+              "pair_log": -3.715838,
+              "rank": 2
+            }
+          }
+        },
+        "pair_mean_log": {
+          "truth_singleton_ranks": [
+            11,
+            5
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              7,
+              8,
+              12
+            ],
+            "5": [
+              5,
+              7,
+              8,
+              12,
+              4
+            ],
+            "6": [
+              5,
+              7,
+              8,
+              12,
+              4,
+              9
+            ],
+            "8": [
+              5,
+              7,
+              8,
+              12,
+              4,
+              9,
+              11,
+              10
+            ],
+            "12": [
+              5,
+              7,
+              8,
+              12,
+              4,
+              9,
+              11,
+              10,
+              6,
+              3,
+              2,
+              1
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 48
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -12.022738,
+              "pair_log": -3.715838,
+              "rank": 48
+            }
+          }
+        },
+        "aux_singleton": {
+          "truth_singleton_ranks": [
+            1,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              8,
+              5,
+              7
+            ],
+            "5": [
+              2,
+              8,
+              5,
+              7,
+              12
+            ],
+            "6": [
+              2,
+              8,
+              5,
+              7,
+              12,
+              4
+            ],
+            "8": [
+              2,
+              8,
+              5,
+              7,
+              12,
+              4,
+              9,
+              10
+            ],
+            "12": [
+              2,
+              8,
+              5,
+              7,
+              12,
+              4,
+              9,
+              10,
+              1,
+              11,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": 12,
+            "8": 12,
+            "12": 12
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.560405,
+              "pair_log": -3.715838,
+              "rank": 12
+            },
+            "8": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.560405,
+              "pair_log": -3.715838,
+              "rank": 12
+            },
+            "12": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.560405,
+              "pair_log": -3.715838,
+              "rank": 12
+            }
+          }
+        },
+        "blend_top3_aux": {
+          "truth_singleton_ranks": [
+            2,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              8,
+              2,
+              5,
+              7
+            ],
+            "5": [
+              8,
+              2,
+              5,
+              7,
+              12
+            ],
+            "6": [
+              8,
+              2,
+              5,
+              7,
+              12,
+              4
+            ],
+            "8": [
+              8,
+              2,
+              5,
+              7,
+              12,
+              4,
+              9,
+              1
+            ],
+            "12": [
+              8,
+              2,
+              5,
+              7,
+              12,
+              4,
+              9,
+              1,
+              10,
+              11,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": 10,
+            "8": 10,
+            "12": 10
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -7.829322,
+              "pair_log": -3.715838,
+              "rank": 10
+            },
+            "8": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -7.829322,
+              "pair_log": -3.715838,
+              "rank": 10
+            },
+            "12": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -7.829322,
+              "pair_log": -3.715838,
+              "rank": 10
+            }
+          }
+        },
+        "blend_max_aux": {
+          "truth_singleton_ranks": [
+            1,
+            5
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              8,
+              5,
+              7
+            ],
+            "5": [
+              2,
+              8,
+              5,
+              7,
+              4
+            ],
+            "6": [
+              2,
+              8,
+              5,
+              7,
+              4,
+              12
+            ],
+            "8": [
+              2,
+              8,
+              5,
+              7,
+              4,
+              12,
+              1,
+              9
+            ],
+            "12": [
+              2,
+              8,
+              5,
+              7,
+              4,
+              12,
+              1,
+              9,
+              11,
+              10,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": 5,
+            "6": 5,
+            "8": 5,
+            "12": 5
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -7.091685,
+              "pair_log": -3.715838,
+              "rank": 5
+            },
+            "6": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -7.091685,
+              "pair_log": -3.715838,
+              "rank": 5
+            },
+            "8": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -7.091685,
+              "pair_log": -3.715838,
+              "rank": 5
+            },
+            "12": {
+              "pair": [
+                2,
+                4
+              ],
+              "pair_index": 12,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -7.091685,
+              "pair_log": -3.715838,
+              "rank": 5
+            }
+          }
+        }
+      },
+      "combined_mode": "pair_mean_log",
+      "combined_rescue": {
+        "grid": {
+          "front5_back4": {
+            "included": false,
+            "ticket_count": 30,
+            "local_order_rank": null
+          },
+          "front5_back5": {
+            "included": false,
+            "ticket_count": 50,
+            "local_order_rank": null
+          },
+          "front5_back6": {
+            "included": false,
+            "ticket_count": 75,
+            "local_order_rank": null
+          },
+          "front5_back8": {
+            "included": false,
+            "ticket_count": 140,
+            "local_order_rank": null
+          },
+          "front5_back12": {
+            "included": false,
+            "ticket_count": 330,
+            "local_order_rank": null
+          },
+          "front10_back4": {
+            "included": false,
+            "ticket_count": 60,
+            "local_order_rank": null
+          },
+          "front10_back5": {
+            "included": false,
+            "ticket_count": 100,
+            "local_order_rank": null
+          },
+          "front10_back6": {
+            "included": false,
+            "ticket_count": 150,
+            "local_order_rank": null
+          },
+          "front10_back8": {
+            "included": false,
+            "ticket_count": 280,
+            "local_order_rank": null
+          },
+          "front10_back12": {
+            "included": false,
+            "ticket_count": 660,
+            "local_order_rank": null
+          },
+          "front20_back4": {
+            "included": false,
+            "ticket_count": 120,
+            "local_order_rank": null
+          },
+          "front20_back5": {
+            "included": false,
+            "ticket_count": 200,
+            "local_order_rank": null
+          },
+          "front20_back6": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front20_back8": {
+            "included": false,
+            "ticket_count": 560,
+            "local_order_rank": null
+          },
+          "front20_back12": {
+            "included": false,
+            "ticket_count": 1320,
+            "local_order_rank": null
+          },
+          "front50_back4": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front50_back5": {
+            "included": false,
+            "ticket_count": 500,
+            "local_order_rank": null
+          },
+          "front50_back6": {
+            "included": false,
+            "ticket_count": 750,
+            "local_order_rank": null
+          },
+          "front50_back8": {
+            "included": false,
+            "ticket_count": 1400,
+            "local_order_rank": null
+          },
+          "front50_back12": {
+            "included": false,
+            "ticket_count": 3300,
+            "local_order_rank": null
+          },
+          "front100_back4": {
+            "included": false,
+            "ticket_count": 600,
+            "local_order_rank": null
+          },
+          "front100_back5": {
+            "included": false,
+            "ticket_count": 1000,
+            "local_order_rank": null
+          },
+          "front100_back6": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front100_back8": {
+            "included": false,
+            "ticket_count": 2800,
+            "local_order_rank": null
+          },
+          "front100_back12": {
+            "included": true,
+            "ticket_count": 6600,
+            "local_order_rank": 3612
+          },
+          "front150_back4": {
+            "included": false,
+            "ticket_count": 900,
+            "local_order_rank": null
+          },
+          "front150_back5": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front150_back6": {
+            "included": false,
+            "ticket_count": 2250,
+            "local_order_rank": null
+          },
+          "front150_back8": {
+            "included": false,
+            "ticket_count": 4200,
+            "local_order_rank": null
+          },
+          "front150_back12": {
+            "included": true,
+            "ticket_count": 9900,
+            "local_order_rank": 3612
+          }
+        },
+        "minimum_inclusion": {
+          "front_topm": 100,
+          "back_topk": 12,
+          "ticket_count": 6600,
+          "local_order_rank": 3612
+        }
+      }
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "candidate_id": "clean_release_adjusted",
+      "hit_pattern": "4+0",
+      "near_front": [
+        3,
+        5,
+        18,
+        23,
+        32
+      ],
+      "near_back": [
+        2,
+        8
+      ],
+      "truth_front": [
+        5,
+        18,
+        23,
+        25,
+        32
+      ],
+      "truth_back": [
+        5,
+        9
+      ],
+      "front_missing_from_near": [
+        25
+      ],
+      "front_extra_in_near": [
+        3
+      ],
+      "back_missing_from_near": [
+        5,
+        9
+      ],
+      "back_extra_in_near": [
+        2,
+        8
+      ],
+      "original_near_rank": 364,
+      "front_one_swap_pool_size": 150,
+      "truth_front_one_swap_rank": 34,
+      "truth_front_one_swap_row": {
+        "front": [
+          5,
+          18,
+          23,
+          25,
+          32
+        ],
+        "front_index": 140915,
+        "remove_number": 3,
+        "add_number": 25,
+        "score": -19.311016,
+        "front_raw_log": -18.247533,
+        "tail_front_mask_bonus": 1.684154,
+        "entity_front_pattern_bonus": 1.125795,
+        "structure": {
+          "front_tail_digits": [
+            2,
+            3,
+            5,
+            8
+          ],
+          "front_tail_len": 2,
+          "front_tail_mask": 300,
+          "combined_tail_group_count": 3,
+          "tail_bridge": 1,
+          "front_entity_run_len": 1,
+          "front_entity_group_count": 5,
+          "front_entity_pattern_id": 0,
+          "combined_entity_run_len": 1,
+          "combined_entity_group_count": 7,
+          "combined_entity_bridge": 0,
+          "combined_entity_has_run": false,
+          "simple_front_run_len": 1,
+          "simple_front_group_count": 5
+        },
+        "rank": 34
+      },
+      "back_singleton_modes": {
+        "pair_top3_log": {
+          "truth_singleton_ranks": [
+            3,
+            8
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              8,
+              5,
+              4
+            ],
+            "5": [
+              2,
+              8,
+              5,
+              4,
+              7
+            ],
+            "6": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              1
+            ],
+            "8": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              1,
+              12,
+              9
+            ],
+            "12": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              1,
+              12,
+              9,
+              11,
+              10,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": 21,
+            "12": 24
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.547441,
+              "pair_log": -4.59523,
+              "rank": 21
+            },
+            "12": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.547441,
+              "pair_log": -4.59523,
+              "rank": 24
+            }
+          }
+        },
+        "pair_max_log": {
+          "truth_singleton_ranks": [
+            3,
+            12
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              8,
+              2,
+              5,
+              4
+            ],
+            "5": [
+              8,
+              2,
+              5,
+              4,
+              1
+            ],
+            "6": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              7
+            ],
+            "8": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              7,
+              11,
+              12
+            ],
+            "12": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              7,
+              11,
+              12,
+              3,
+              6,
+              10,
+              9
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 41
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -8.365874,
+              "pair_log": -4.59523,
+              "rank": 41
+            }
+          }
+        },
+        "pair_mean_log": {
+          "truth_singleton_ranks": [
+            1,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              7,
+              8,
+              12
+            ],
+            "5": [
+              5,
+              7,
+              8,
+              12,
+              4
+            ],
+            "6": [
+              5,
+              7,
+              8,
+              12,
+              4,
+              9
+            ],
+            "8": [
+              5,
+              7,
+              8,
+              12,
+              4,
+              9,
+              11,
+              10
+            ],
+            "12": [
+              5,
+              7,
+              8,
+              12,
+              4,
+              9,
+              11,
+              10,
+              6,
+              3,
+              2,
+              1
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": 12,
+            "8": 19,
+            "12": 20
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.575358,
+              "pair_log": -4.59523,
+              "rank": 12
+            },
+            "8": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.575358,
+              "pair_log": -4.59523,
+              "rank": 19
+            },
+            "12": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.575358,
+              "pair_log": -4.59523,
+              "rank": 20
+            }
+          }
+        },
+        "aux_singleton": {
+          "truth_singleton_ranks": [
+            3,
+            7
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              8,
+              5,
+              7
+            ],
+            "5": [
+              2,
+              8,
+              5,
+              7,
+              4
+            ],
+            "6": [
+              2,
+              8,
+              5,
+              7,
+              4,
+              12
+            ],
+            "8": [
+              2,
+              8,
+              5,
+              7,
+              4,
+              12,
+              9,
+              10
+            ],
+            "12": [
+              2,
+              8,
+              5,
+              7,
+              4,
+              12,
+              9,
+              10,
+              1,
+              11,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": 20,
+            "12": 25
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -1.012959,
+              "pair_log": -4.59523,
+              "rank": 20
+            },
+            "12": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -1.012959,
+              "pair_log": -4.59523,
+              "rank": 25
+            }
+          }
+        },
+        "blend_top3_aux": {
+          "truth_singleton_ranks": [
+            3,
+            7
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              8,
+              5,
+              4
+            ],
+            "5": [
+              2,
+              8,
+              5,
+              4,
+              7
+            ],
+            "6": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12
+            ],
+            "8": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12,
+              9,
+              1
+            ],
+            "12": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12,
+              9,
+              1,
+              10,
+              11,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": 20,
+            "12": 22
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -8.411592,
+              "pair_log": -4.59523,
+              "rank": 20
+            },
+            "12": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -8.411592,
+              "pair_log": -4.59523,
+              "rank": 22
+            }
+          }
+        },
+        "blend_max_aux": {
+          "truth_singleton_ranks": [
+            3,
+            8
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              8,
+              5,
+              4
+            ],
+            "5": [
+              2,
+              8,
+              5,
+              4,
+              7
+            ],
+            "6": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12
+            ],
+            "8": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12,
+              1,
+              9
+            ],
+            "12": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12,
+              1,
+              9,
+              11,
+              10,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": 22,
+            "12": 28
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -8.230025,
+              "pair_log": -4.59523,
+              "rank": 22
+            },
+            "12": {
+              "pair": [
+                5,
+                9
+              ],
+              "pair_index": 41,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -8.230025,
+              "pair_log": -4.59523,
+              "rank": 28
+            }
+          }
+        }
+      },
+      "combined_mode": "pair_mean_log",
+      "combined_rescue": {
+        "grid": {
+          "front5_back4": {
+            "included": false,
+            "ticket_count": 30,
+            "local_order_rank": null
+          },
+          "front5_back5": {
+            "included": false,
+            "ticket_count": 50,
+            "local_order_rank": null
+          },
+          "front5_back6": {
+            "included": false,
+            "ticket_count": 75,
+            "local_order_rank": null
+          },
+          "front5_back8": {
+            "included": false,
+            "ticket_count": 140,
+            "local_order_rank": null
+          },
+          "front5_back12": {
+            "included": false,
+            "ticket_count": 330,
+            "local_order_rank": null
+          },
+          "front10_back4": {
+            "included": false,
+            "ticket_count": 60,
+            "local_order_rank": null
+          },
+          "front10_back5": {
+            "included": false,
+            "ticket_count": 100,
+            "local_order_rank": null
+          },
+          "front10_back6": {
+            "included": false,
+            "ticket_count": 150,
+            "local_order_rank": null
+          },
+          "front10_back8": {
+            "included": false,
+            "ticket_count": 280,
+            "local_order_rank": null
+          },
+          "front10_back12": {
+            "included": false,
+            "ticket_count": 660,
+            "local_order_rank": null
+          },
+          "front20_back4": {
+            "included": false,
+            "ticket_count": 120,
+            "local_order_rank": null
+          },
+          "front20_back5": {
+            "included": false,
+            "ticket_count": 200,
+            "local_order_rank": null
+          },
+          "front20_back6": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front20_back8": {
+            "included": false,
+            "ticket_count": 560,
+            "local_order_rank": null
+          },
+          "front20_back12": {
+            "included": false,
+            "ticket_count": 1320,
+            "local_order_rank": null
+          },
+          "front50_back4": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front50_back5": {
+            "included": false,
+            "ticket_count": 500,
+            "local_order_rank": null
+          },
+          "front50_back6": {
+            "included": true,
+            "ticket_count": 750,
+            "local_order_rank": 507
+          },
+          "front50_back8": {
+            "included": true,
+            "ticket_count": 1400,
+            "local_order_rank": 943
+          },
+          "front50_back12": {
+            "included": true,
+            "ticket_count": 3300,
+            "local_order_rank": 2198
+          },
+          "front100_back4": {
+            "included": false,
+            "ticket_count": 600,
+            "local_order_rank": null
+          },
+          "front100_back5": {
+            "included": false,
+            "ticket_count": 1000,
+            "local_order_rank": null
+          },
+          "front100_back6": {
+            "included": true,
+            "ticket_count": 1500,
+            "local_order_rank": 507
+          },
+          "front100_back8": {
+            "included": true,
+            "ticket_count": 2800,
+            "local_order_rank": 943
+          },
+          "front100_back12": {
+            "included": true,
+            "ticket_count": 6600,
+            "local_order_rank": 2198
+          },
+          "front150_back4": {
+            "included": false,
+            "ticket_count": 900,
+            "local_order_rank": null
+          },
+          "front150_back5": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front150_back6": {
+            "included": true,
+            "ticket_count": 2250,
+            "local_order_rank": 507
+          },
+          "front150_back8": {
+            "included": true,
+            "ticket_count": 4200,
+            "local_order_rank": 943
+          },
+          "front150_back12": {
+            "included": true,
+            "ticket_count": 9900,
+            "local_order_rank": 2198
+          }
+        },
+        "minimum_inclusion": {
+          "front_topm": 50,
+          "back_topk": 6,
+          "ticket_count": 750,
+          "local_order_rank": 507
+        }
+      }
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "candidate_id": "tail_structure_first",
+      "hit_pattern": "4+0",
+      "near_front": [
+        2,
+        5,
+        18,
+        23,
+        35
+      ],
+      "near_back": [
+        2,
+        8
+      ],
+      "truth_front": [
+        5,
+        12,
+        18,
+        23,
+        35
+      ],
+      "truth_back": [
+        6,
+        12
+      ],
+      "front_missing_from_near": [
+        12
+      ],
+      "front_extra_in_near": [
+        2
+      ],
+      "back_missing_from_near": [
+        6,
+        12
+      ],
+      "back_extra_in_near": [
+        2,
+        8
+      ],
+      "original_near_rank": 177,
+      "front_one_swap_pool_size": 150,
+      "truth_front_one_swap_rank": 30,
+      "truth_front_one_swap_row": {
+        "front": [
+          5,
+          12,
+          18,
+          23,
+          35
+        ],
+        "front_index": 140860,
+        "remove_number": 2,
+        "add_number": 12,
+        "score": -22.014621,
+        "front_raw_log": -17.65881,
+        "tail_front_mask_bonus": 2.580962,
+        "entity_front_pattern_bonus": 0.0,
+        "structure": {
+          "front_tail_digits": [
+            2,
+            3,
+            5,
+            8
+          ],
+          "front_tail_len": 2,
+          "front_tail_mask": 300,
+          "combined_tail_group_count": 3,
+          "tail_bridge": 1,
+          "front_entity_run_len": 1,
+          "front_entity_group_count": 5,
+          "front_entity_pattern_id": 0,
+          "combined_entity_run_len": 1,
+          "combined_entity_group_count": 7,
+          "combined_entity_bridge": 0,
+          "combined_entity_has_run": false,
+          "simple_front_run_len": 1,
+          "simple_front_group_count": 5
+        },
+        "rank": 30
+      },
+      "back_singleton_modes": {
+        "pair_top3_log": {
+          "truth_singleton_ranks": [
+            10,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              8,
+              5,
+              4
+            ],
+            "5": [
+              2,
+              8,
+              5,
+              4,
+              7
+            ],
+            "6": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12
+            ],
+            "8": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12,
+              1,
+              9
+            ],
+            "12": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12,
+              1,
+              9,
+              11,
+              6,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 51
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                6,
+                12
+              ],
+              "pair_index": 50,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.915296,
+              "pair_log": -4.59523,
+              "rank": 51
+            }
+          }
+        },
+        "pair_max_log": {
+          "truth_singleton_ranks": [
+            10,
+            8
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              8,
+              2,
+              5,
+              4
+            ],
+            "5": [
+              8,
+              2,
+              5,
+              4,
+              1
+            ],
+            "6": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              7
+            ],
+            "8": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              7,
+              11,
+              12
+            ],
+            "12": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              7,
+              11,
+              12,
+              3,
+              6,
+              10,
+              9
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 61
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                6,
+                12
+              ],
+              "pair_index": 50,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -8.726359,
+              "pair_log": -4.59523,
+              "rank": 61
+            }
+          }
+        },
+        "pair_mean_log": {
+          "truth_singleton_ranks": [
+            9,
+            4
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              7,
+              8,
+              12
+            ],
+            "5": [
+              5,
+              7,
+              8,
+              12,
+              11
+            ],
+            "6": [
+              5,
+              7,
+              8,
+              12,
+              11,
+              9
+            ],
+            "8": [
+              5,
+              7,
+              8,
+              12,
+              11,
+              9,
+              4,
+              10
+            ],
+            "12": [
+              5,
+              7,
+              8,
+              12,
+              11,
+              9,
+              4,
+              10,
+              6,
+              3,
+              2,
+              1
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 34
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                6,
+                12
+              ],
+              "pair_index": 50,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.748946,
+              "pair_log": -4.59523,
+              "rank": 34
+            }
+          }
+        },
+        "aux_singleton": {
+          "truth_singleton_ranks": [
+            11,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              5,
+              8,
+              7
+            ],
+            "5": [
+              2,
+              5,
+              8,
+              7,
+              4
+            ],
+            "6": [
+              2,
+              5,
+              8,
+              7,
+              4,
+              12
+            ],
+            "8": [
+              2,
+              5,
+              8,
+              7,
+              4,
+              12,
+              9,
+              11
+            ],
+            "12": [
+              2,
+              5,
+              8,
+              7,
+              4,
+              12,
+              9,
+              11,
+              10,
+              1,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 50
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                6,
+                12
+              ],
+              "pair_index": 50,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -1.565436,
+              "pair_log": -4.59523,
+              "rank": 50
+            }
+          }
+        },
+        "blend_top3_aux": {
+          "truth_singleton_ranks": [
+            11,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              5,
+              8,
+              7
+            ],
+            "5": [
+              2,
+              5,
+              8,
+              7,
+              4
+            ],
+            "6": [
+              2,
+              5,
+              8,
+              7,
+              4,
+              12
+            ],
+            "8": [
+              2,
+              5,
+              8,
+              7,
+              4,
+              12,
+              9,
+              11
+            ],
+            "12": [
+              2,
+              5,
+              8,
+              7,
+              4,
+              12,
+              9,
+              11,
+              1,
+              10,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 48
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                6,
+                12
+              ],
+              "pair_index": 50,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -9.331924,
+              "pair_log": -4.59523,
+              "rank": 48
+            }
+          }
+        },
+        "blend_max_aux": {
+          "truth_singleton_ranks": [
+            11,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              2,
+              8,
+              5,
+              4
+            ],
+            "5": [
+              2,
+              8,
+              5,
+              4,
+              7
+            ],
+            "6": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12
+            ],
+            "8": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12,
+              11,
+              9
+            ],
+            "12": [
+              2,
+              8,
+              5,
+              4,
+              7,
+              12,
+              11,
+              9,
+              1,
+              10,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 53
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                6,
+                12
+              ],
+              "pair_index": 50,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -9.142987,
+              "pair_log": -4.59523,
+              "rank": 53
+            }
+          }
+        }
+      },
+      "combined_mode": "pair_mean_log",
+      "combined_rescue": {
+        "grid": {
+          "front5_back4": {
+            "included": false,
+            "ticket_count": 30,
+            "local_order_rank": null
+          },
+          "front5_back5": {
+            "included": false,
+            "ticket_count": 50,
+            "local_order_rank": null
+          },
+          "front5_back6": {
+            "included": false,
+            "ticket_count": 75,
+            "local_order_rank": null
+          },
+          "front5_back8": {
+            "included": false,
+            "ticket_count": 140,
+            "local_order_rank": null
+          },
+          "front5_back12": {
+            "included": false,
+            "ticket_count": 330,
+            "local_order_rank": null
+          },
+          "front10_back4": {
+            "included": false,
+            "ticket_count": 60,
+            "local_order_rank": null
+          },
+          "front10_back5": {
+            "included": false,
+            "ticket_count": 100,
+            "local_order_rank": null
+          },
+          "front10_back6": {
+            "included": false,
+            "ticket_count": 150,
+            "local_order_rank": null
+          },
+          "front10_back8": {
+            "included": false,
+            "ticket_count": 280,
+            "local_order_rank": null
+          },
+          "front10_back12": {
+            "included": false,
+            "ticket_count": 660,
+            "local_order_rank": null
+          },
+          "front20_back4": {
+            "included": false,
+            "ticket_count": 120,
+            "local_order_rank": null
+          },
+          "front20_back5": {
+            "included": false,
+            "ticket_count": 200,
+            "local_order_rank": null
+          },
+          "front20_back6": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front20_back8": {
+            "included": false,
+            "ticket_count": 560,
+            "local_order_rank": null
+          },
+          "front20_back12": {
+            "included": false,
+            "ticket_count": 1320,
+            "local_order_rank": null
+          },
+          "front50_back4": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front50_back5": {
+            "included": false,
+            "ticket_count": 500,
+            "local_order_rank": null
+          },
+          "front50_back6": {
+            "included": false,
+            "ticket_count": 750,
+            "local_order_rank": null
+          },
+          "front50_back8": {
+            "included": false,
+            "ticket_count": 1400,
+            "local_order_rank": null
+          },
+          "front50_back12": {
+            "included": true,
+            "ticket_count": 3300,
+            "local_order_rank": 1948
+          },
+          "front100_back4": {
+            "included": false,
+            "ticket_count": 600,
+            "local_order_rank": null
+          },
+          "front100_back5": {
+            "included": false,
+            "ticket_count": 1000,
+            "local_order_rank": null
+          },
+          "front100_back6": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front100_back8": {
+            "included": false,
+            "ticket_count": 2800,
+            "local_order_rank": null
+          },
+          "front100_back12": {
+            "included": true,
+            "ticket_count": 6600,
+            "local_order_rank": 1948
+          },
+          "front150_back4": {
+            "included": false,
+            "ticket_count": 900,
+            "local_order_rank": null
+          },
+          "front150_back5": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front150_back6": {
+            "included": false,
+            "ticket_count": 2250,
+            "local_order_rank": null
+          },
+          "front150_back8": {
+            "included": false,
+            "ticket_count": 4200,
+            "local_order_rank": null
+          },
+          "front150_back12": {
+            "included": true,
+            "ticket_count": 9900,
+            "local_order_rank": 1948
+          }
+        },
+        "minimum_inclusion": {
+          "front_topm": 50,
+          "back_topk": 12,
+          "ticket_count": 3300,
+          "local_order_rank": 1948
+        }
+      }
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "candidate_id": "baseline_window",
+      "hit_pattern": "4+1",
+      "near_front": [
+        2,
+        3,
+        5,
+        13,
+        18
+      ],
+      "near_back": [
+        2,
+        8
+      ],
+      "truth_front": [
+        2,
+        3,
+        13,
+        18,
+        26
+      ],
+      "truth_back": [
+        2,
+        9
+      ],
+      "front_missing_from_near": [
+        26
+      ],
+      "front_extra_in_near": [
+        5
+      ],
+      "back_missing_from_near": [
+        9
+      ],
+      "back_extra_in_near": [
+        8
+      ],
+      "original_near_rank": 75,
+      "front_one_swap_pool_size": 150,
+      "truth_front_one_swap_rank": 66,
+      "truth_front_one_swap_row": {
+        "front": [
+          2,
+          3,
+          13,
+          18,
+          26
+        ],
+        "front_index": 155424,
+        "remove_number": 5,
+        "add_number": 26,
+        "score": -26.559357,
+        "front_raw_log": -16.56723,
+        "tail_front_mask_bonus": 0.0,
+        "entity_front_pattern_bonus": 0.0,
+        "structure": {
+          "front_tail_digits": [
+            2,
+            3,
+            6,
+            8
+          ],
+          "front_tail_len": 2,
+          "front_tail_mask": 332,
+          "combined_tail_group_count": 3,
+          "tail_bridge": 1,
+          "front_entity_run_len": 2,
+          "front_entity_group_count": 4,
+          "front_entity_pattern_id": 1,
+          "combined_entity_run_len": 2,
+          "combined_entity_group_count": 5,
+          "combined_entity_bridge": 1,
+          "combined_entity_has_run": true,
+          "simple_front_run_len": 2,
+          "simple_front_group_count": 4
+        },
+        "rank": 66
+      },
+      "back_singleton_modes": {
+        "pair_top3_log": {
+          "truth_singleton_ranks": [
+            3,
+            9
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              8,
+              5,
+              2,
+              7
+            ],
+            "5": [
+              8,
+              5,
+              2,
+              7,
+              4
+            ],
+            "6": [
+              8,
+              5,
+              2,
+              7,
+              4,
+              11
+            ],
+            "8": [
+              8,
+              5,
+              2,
+              7,
+              4,
+              11,
+              12,
+              1
+            ],
+            "12": [
+              8,
+              5,
+              2,
+              7,
+              4,
+              11,
+              12,
+              1,
+              9,
+              6,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 26
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                9
+              ],
+              "pair_index": 17,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.571365,
+              "pair_log": -4.086125,
+              "rank": 26
+            }
+          }
+        },
+        "pair_max_log": {
+          "truth_singleton_ranks": [
+            2,
+            12
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              8,
+              2,
+              5,
+              4
+            ],
+            "5": [
+              8,
+              2,
+              5,
+              4,
+              1
+            ],
+            "6": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              11
+            ],
+            "8": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              11,
+              7,
+              12
+            ],
+            "12": [
+              8,
+              2,
+              5,
+              4,
+              1,
+              11,
+              7,
+              12,
+              3,
+              6,
+              10,
+              9
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 19
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                9
+              ],
+              "pair_index": 17,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -8.210311,
+              "pair_log": -4.086125,
+              "rank": 19
+            }
+          }
+        },
+        "pair_mean_log": {
+          "truth_singleton_ranks": [
+            11,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              12,
+              8,
+              7
+            ],
+            "5": [
+              5,
+              12,
+              8,
+              7,
+              11
+            ],
+            "6": [
+              5,
+              12,
+              8,
+              7,
+              11,
+              9
+            ],
+            "8": [
+              5,
+              12,
+              8,
+              7,
+              11,
+              9,
+              4,
+              10
+            ],
+            "12": [
+              5,
+              12,
+              8,
+              7,
+              11,
+              9,
+              4,
+              10,
+              6,
+              3,
+              2,
+              1
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 52
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                9
+              ],
+              "pair_index": 17,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -12.185809,
+              "pair_log": -4.086125,
+              "rank": 52
+            }
+          }
+        },
+        "aux_singleton": {
+          "truth_singleton_ranks": [
+            3,
+            8
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              8,
+              2,
+              12
+            ],
+            "5": [
+              5,
+              8,
+              2,
+              12,
+              7
+            ],
+            "6": [
+              5,
+              8,
+              2,
+              12,
+              7,
+              11
+            ],
+            "8": [
+              5,
+              8,
+              2,
+              12,
+              7,
+              11,
+              4,
+              9
+            ],
+            "12": [
+              5,
+              8,
+              2,
+              12,
+              7,
+              11,
+              4,
+              9,
+              10,
+              6,
+              1,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": 21,
+            "12": 24
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": {
+              "pair": [
+                2,
+                9
+              ],
+              "pair_index": 17,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -1.025276,
+              "pair_log": -4.086125,
+              "rank": 21
+            },
+            "12": {
+              "pair": [
+                2,
+                9
+              ],
+              "pair_index": 17,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -1.025276,
+              "pair_log": -4.086125,
+              "rank": 24
+            }
+          }
+        },
+        "blend_top3_aux": {
+          "truth_singleton_ranks": [
+            3,
+            8
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              8,
+              2,
+              12
+            ],
+            "5": [
+              5,
+              8,
+              2,
+              12,
+              7
+            ],
+            "6": [
+              5,
+              8,
+              2,
+              12,
+              7,
+              11
+            ],
+            "8": [
+              5,
+              8,
+              2,
+              12,
+              7,
+              11,
+              4,
+              9
+            ],
+            "12": [
+              5,
+              8,
+              2,
+              12,
+              7,
+              11,
+              4,
+              9,
+              10,
+              1,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": 21,
+            "12": 25
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": {
+              "pair": [
+                2,
+                9
+              ],
+              "pair_index": 17,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -8.575109,
+              "pair_log": -4.086125,
+              "rank": 21
+            },
+            "12": {
+              "pair": [
+                2,
+                9
+              ],
+              "pair_index": 17,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -8.575109,
+              "pair_log": -4.086125,
+              "rank": 25
+            }
+          }
+        },
+        "blend_max_aux": {
+          "truth_singleton_ranks": [
+            3,
+            9
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              8,
+              2,
+              11
+            ],
+            "5": [
+              5,
+              8,
+              2,
+              11,
+              7
+            ],
+            "6": [
+              5,
+              8,
+              2,
+              11,
+              7,
+              12
+            ],
+            "8": [
+              5,
+              8,
+              2,
+              11,
+              7,
+              12,
+              4,
+              1
+            ],
+            "12": [
+              5,
+              8,
+              2,
+              11,
+              7,
+              12,
+              4,
+              1,
+              9,
+              10,
+              6,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 22
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                9
+              ],
+              "pair_index": 17,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -8.214056,
+              "pair_log": -4.086125,
+              "rank": 22
+            }
+          }
+        }
+      },
+      "combined_mode": "pair_mean_log",
+      "combined_rescue": {
+        "grid": {
+          "front5_back4": {
+            "included": false,
+            "ticket_count": 30,
+            "local_order_rank": null
+          },
+          "front5_back5": {
+            "included": false,
+            "ticket_count": 50,
+            "local_order_rank": null
+          },
+          "front5_back6": {
+            "included": false,
+            "ticket_count": 75,
+            "local_order_rank": null
+          },
+          "front5_back8": {
+            "included": false,
+            "ticket_count": 140,
+            "local_order_rank": null
+          },
+          "front5_back12": {
+            "included": false,
+            "ticket_count": 330,
+            "local_order_rank": null
+          },
+          "front10_back4": {
+            "included": false,
+            "ticket_count": 60,
+            "local_order_rank": null
+          },
+          "front10_back5": {
+            "included": false,
+            "ticket_count": 100,
+            "local_order_rank": null
+          },
+          "front10_back6": {
+            "included": false,
+            "ticket_count": 150,
+            "local_order_rank": null
+          },
+          "front10_back8": {
+            "included": false,
+            "ticket_count": 280,
+            "local_order_rank": null
+          },
+          "front10_back12": {
+            "included": false,
+            "ticket_count": 660,
+            "local_order_rank": null
+          },
+          "front20_back4": {
+            "included": false,
+            "ticket_count": 120,
+            "local_order_rank": null
+          },
+          "front20_back5": {
+            "included": false,
+            "ticket_count": 200,
+            "local_order_rank": null
+          },
+          "front20_back6": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front20_back8": {
+            "included": false,
+            "ticket_count": 560,
+            "local_order_rank": null
+          },
+          "front20_back12": {
+            "included": false,
+            "ticket_count": 1320,
+            "local_order_rank": null
+          },
+          "front50_back4": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front50_back5": {
+            "included": false,
+            "ticket_count": 500,
+            "local_order_rank": null
+          },
+          "front50_back6": {
+            "included": false,
+            "ticket_count": 750,
+            "local_order_rank": null
+          },
+          "front50_back8": {
+            "included": false,
+            "ticket_count": 1400,
+            "local_order_rank": null
+          },
+          "front50_back12": {
+            "included": false,
+            "ticket_count": 3300,
+            "local_order_rank": null
+          },
+          "front100_back4": {
+            "included": false,
+            "ticket_count": 600,
+            "local_order_rank": null
+          },
+          "front100_back5": {
+            "included": false,
+            "ticket_count": 1000,
+            "local_order_rank": null
+          },
+          "front100_back6": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front100_back8": {
+            "included": false,
+            "ticket_count": 2800,
+            "local_order_rank": null
+          },
+          "front100_back12": {
+            "included": true,
+            "ticket_count": 6600,
+            "local_order_rank": 4342
+          },
+          "front150_back4": {
+            "included": false,
+            "ticket_count": 900,
+            "local_order_rank": null
+          },
+          "front150_back5": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front150_back6": {
+            "included": false,
+            "ticket_count": 2250,
+            "local_order_rank": null
+          },
+          "front150_back8": {
+            "included": false,
+            "ticket_count": 4200,
+            "local_order_rank": null
+          },
+          "front150_back12": {
+            "included": true,
+            "ticket_count": 9900,
+            "local_order_rank": 4342
+          }
+        },
+        "minimum_inclusion": {
+          "front_topm": 100,
+          "back_topk": 12,
+          "ticket_count": 6600,
+          "local_order_rank": 4342
+        }
+      }
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "candidate_id": "entity_structure_first",
+      "hit_pattern": "4+0",
+      "near_front": [
+        2,
+        5,
+        13,
+        22,
+        28
+      ],
+      "near_back": [
+        1,
+        6
+      ],
+      "truth_front": [
+        2,
+        13,
+        22,
+        28,
+        34
+      ],
+      "truth_back": [
+        5,
+        12
+      ],
+      "front_missing_from_near": [
+        34
+      ],
+      "front_extra_in_near": [
+        5
+      ],
+      "back_missing_from_near": [
+        5,
+        12
+      ],
+      "back_extra_in_near": [
+        1,
+        6
+      ],
+      "original_near_rank": 370,
+      "front_one_swap_pool_size": 150,
+      "truth_front_one_swap_rank": 127,
+      "truth_front_one_swap_row": {
+        "front": [
+          2,
+          13,
+          22,
+          28,
+          34
+        ],
+        "front_index": 131341,
+        "remove_number": 5,
+        "add_number": 34,
+        "score": -24.634796,
+        "front_raw_log": -18.441981,
+        "tail_front_mask_bonus": -0.371185,
+        "entity_front_pattern_bonus": 1.04833,
+        "structure": {
+          "front_tail_digits": [
+            2,
+            3,
+            4,
+            8
+          ],
+          "front_tail_len": 3,
+          "front_tail_mask": 284,
+          "combined_tail_group_count": 3,
+          "tail_bridge": 1,
+          "front_entity_run_len": 1,
+          "front_entity_group_count": 5,
+          "front_entity_pattern_id": 0,
+          "combined_entity_run_len": 2,
+          "combined_entity_group_count": 6,
+          "combined_entity_bridge": 1,
+          "combined_entity_has_run": true,
+          "simple_front_run_len": 1,
+          "simple_front_group_count": 5
+        },
+        "rank": 127
+      },
+      "back_singleton_modes": {
+        "pair_top3_log": {
+          "truth_singleton_ranks": [
+            3,
+            8
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              1,
+              8,
+              5,
+              4
+            ],
+            "5": [
+              1,
+              8,
+              5,
+              4,
+              2
+            ],
+            "6": [
+              1,
+              8,
+              5,
+              4,
+              2,
+              7
+            ],
+            "8": [
+              1,
+              8,
+              5,
+              4,
+              2,
+              7,
+              6,
+              12
+            ],
+            "12": [
+              1,
+              8,
+              5,
+              4,
+              2,
+              7,
+              6,
+              12,
+              11,
+              9,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": 17,
+            "12": 20
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.657479,
+              "pair_log": -4.135983,
+              "rank": 17
+            },
+            "12": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.657479,
+              "pair_log": -4.135983,
+              "rank": 20
+            }
+          }
+        },
+        "pair_max_log": {
+          "truth_singleton_ranks": [
+            4,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              6,
+              1,
+              8,
+              5
+            ],
+            "5": [
+              6,
+              1,
+              8,
+              5,
+              4
+            ],
+            "6": [
+              6,
+              1,
+              8,
+              5,
+              4,
+              12
+            ],
+            "8": [
+              6,
+              1,
+              8,
+              5,
+              4,
+              12,
+              7,
+              9
+            ],
+            "12": [
+              6,
+              1,
+              8,
+              5,
+              4,
+              12,
+              7,
+              9,
+              10,
+              2,
+              11,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": 13,
+            "8": 19,
+            "12": 26
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -8.464315,
+              "pair_log": -4.135983,
+              "rank": 13
+            },
+            "8": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -8.464315,
+              "pair_log": -4.135983,
+              "rank": 19
+            },
+            "12": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -8.464315,
+              "pair_log": -4.135983,
+              "rank": 26
+            }
+          }
+        },
+        "pair_mean_log": {
+          "truth_singleton_ranks": [
+            1,
+            2
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              12,
+              11,
+              7
+            ],
+            "5": [
+              5,
+              12,
+              11,
+              7,
+              8
+            ],
+            "6": [
+              5,
+              12,
+              11,
+              7,
+              8,
+              6
+            ],
+            "8": [
+              5,
+              12,
+              11,
+              7,
+              8,
+              6,
+              4,
+              9
+            ],
+            "12": [
+              5,
+              12,
+              11,
+              7,
+              8,
+              6,
+              4,
+              9,
+              10,
+              3,
+              1,
+              2
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": 4,
+            "5": 5,
+            "6": 5,
+            "8": 5,
+            "12": 5
+          },
+          "truth_pair_detail_by_topk": {
+            "4": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.297374,
+              "pair_log": -4.135983,
+              "rank": 4
+            },
+            "5": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.297374,
+              "pair_log": -4.135983,
+              "rank": 5
+            },
+            "6": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.297374,
+              "pair_log": -4.135983,
+              "rank": 5
+            },
+            "8": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.297374,
+              "pair_log": -4.135983,
+              "rank": 5
+            },
+            "12": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -9.297374,
+              "pair_log": -4.135983,
+              "rank": 5
+            }
+          }
+        },
+        "aux_singleton": {
+          "truth_singleton_ranks": [
+            2,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              1,
+              5,
+              7,
+              11
+            ],
+            "5": [
+              1,
+              5,
+              7,
+              11,
+              8
+            ],
+            "6": [
+              1,
+              5,
+              7,
+              11,
+              8,
+              12
+            ],
+            "8": [
+              1,
+              5,
+              7,
+              11,
+              8,
+              12,
+              2,
+              6
+            ],
+            "12": [
+              1,
+              5,
+              7,
+              11,
+              8,
+              12,
+              2,
+              6,
+              4,
+              9,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": 12,
+            "8": 12,
+            "12": 12
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.724744,
+              "pair_log": -4.135983,
+              "rank": 12
+            },
+            "8": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.724744,
+              "pair_log": -4.135983,
+              "rank": 12
+            },
+            "12": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -0.724744,
+              "pair_log": -4.135983,
+              "rank": 12
+            }
+          }
+        },
+        "blend_top3_aux": {
+          "truth_singleton_ranks": [
+            2,
+            6
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              1,
+              5,
+              8,
+              7
+            ],
+            "5": [
+              1,
+              5,
+              8,
+              7,
+              11
+            ],
+            "6": [
+              1,
+              5,
+              8,
+              7,
+              11,
+              12
+            ],
+            "8": [
+              1,
+              5,
+              8,
+              7,
+              11,
+              12,
+              2,
+              4
+            ],
+            "12": [
+              1,
+              5,
+              8,
+              7,
+              11,
+              12,
+              2,
+              4,
+              6,
+              9,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": 10,
+            "8": 11,
+            "12": 12
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -8.348226,
+              "pair_log": -4.135983,
+              "rank": 10
+            },
+            "8": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -8.348226,
+              "pair_log": -4.135983,
+              "rank": 11
+            },
+            "12": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -8.348226,
+              "pair_log": -4.135983,
+              "rank": 12
+            }
+          }
+        },
+        "blend_max_aux": {
+          "truth_singleton_ranks": [
+            2,
+            7
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              1,
+              5,
+              8,
+              7
+            ],
+            "5": [
+              1,
+              5,
+              8,
+              7,
+              11
+            ],
+            "6": [
+              1,
+              5,
+              8,
+              7,
+              11,
+              6
+            ],
+            "8": [
+              1,
+              5,
+              8,
+              7,
+              11,
+              6,
+              12,
+              2
+            ],
+            "12": [
+              1,
+              5,
+              8,
+              7,
+              11,
+              6,
+              12,
+              2,
+              4,
+              9,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": 12,
+            "12": 13
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -8.155063,
+              "pair_log": -4.135983,
+              "rank": 12
+            },
+            "12": {
+              "pair": [
+                5,
+                12
+              ],
+              "pair_index": 44,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -8.155063,
+              "pair_log": -4.135983,
+              "rank": 13
+            }
+          }
+        }
+      },
+      "combined_mode": "pair_mean_log",
+      "combined_rescue": {
+        "grid": {
+          "front5_back4": {
+            "included": false,
+            "ticket_count": 30,
+            "local_order_rank": null
+          },
+          "front5_back5": {
+            "included": false,
+            "ticket_count": 50,
+            "local_order_rank": null
+          },
+          "front5_back6": {
+            "included": false,
+            "ticket_count": 75,
+            "local_order_rank": null
+          },
+          "front5_back8": {
+            "included": false,
+            "ticket_count": 140,
+            "local_order_rank": null
+          },
+          "front5_back12": {
+            "included": false,
+            "ticket_count": 330,
+            "local_order_rank": null
+          },
+          "front10_back4": {
+            "included": false,
+            "ticket_count": 60,
+            "local_order_rank": null
+          },
+          "front10_back5": {
+            "included": false,
+            "ticket_count": 100,
+            "local_order_rank": null
+          },
+          "front10_back6": {
+            "included": false,
+            "ticket_count": 150,
+            "local_order_rank": null
+          },
+          "front10_back8": {
+            "included": false,
+            "ticket_count": 280,
+            "local_order_rank": null
+          },
+          "front10_back12": {
+            "included": false,
+            "ticket_count": 660,
+            "local_order_rank": null
+          },
+          "front20_back4": {
+            "included": false,
+            "ticket_count": 120,
+            "local_order_rank": null
+          },
+          "front20_back5": {
+            "included": false,
+            "ticket_count": 200,
+            "local_order_rank": null
+          },
+          "front20_back6": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front20_back8": {
+            "included": false,
+            "ticket_count": 560,
+            "local_order_rank": null
+          },
+          "front20_back12": {
+            "included": false,
+            "ticket_count": 1320,
+            "local_order_rank": null
+          },
+          "front50_back4": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front50_back5": {
+            "included": false,
+            "ticket_count": 500,
+            "local_order_rank": null
+          },
+          "front50_back6": {
+            "included": false,
+            "ticket_count": 750,
+            "local_order_rank": null
+          },
+          "front50_back8": {
+            "included": false,
+            "ticket_count": 1400,
+            "local_order_rank": null
+          },
+          "front50_back12": {
+            "included": false,
+            "ticket_count": 3300,
+            "local_order_rank": null
+          },
+          "front100_back4": {
+            "included": false,
+            "ticket_count": 600,
+            "local_order_rank": null
+          },
+          "front100_back5": {
+            "included": false,
+            "ticket_count": 1000,
+            "local_order_rank": null
+          },
+          "front100_back6": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front100_back8": {
+            "included": false,
+            "ticket_count": 2800,
+            "local_order_rank": null
+          },
+          "front100_back12": {
+            "included": false,
+            "ticket_count": 6600,
+            "local_order_rank": null
+          },
+          "front150_back4": {
+            "included": true,
+            "ticket_count": 900,
+            "local_order_rank": 760
+          },
+          "front150_back5": {
+            "included": true,
+            "ticket_count": 1500,
+            "local_order_rank": 1265
+          },
+          "front150_back6": {
+            "included": true,
+            "ticket_count": 2250,
+            "local_order_rank": 1895
+          },
+          "front150_back8": {
+            "included": true,
+            "ticket_count": 4200,
+            "local_order_rank": 3533
+          },
+          "front150_back12": {
+            "included": true,
+            "ticket_count": 9900,
+            "local_order_rank": 8321
+          }
+        },
+        "minimum_inclusion": {
+          "front_topm": 150,
+          "back_topk": 4,
+          "ticket_count": 900,
+          "local_order_rank": 760
+        }
+      }
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "candidate_id": "baseline_window",
+      "hit_pattern": "4+0",
+      "near_front": [
+        3,
+        4,
+        5,
+        9,
+        18
+      ],
+      "near_back": [
+        1,
+        6
+      ],
+      "truth_front": [
+        3,
+        5,
+        7,
+        9,
+        18
+      ],
+      "truth_back": [
+        2,
+        10
+      ],
+      "front_missing_from_near": [
+        7
+      ],
+      "front_extra_in_near": [
+        4
+      ],
+      "back_missing_from_near": [
+        2,
+        10
+      ],
+      "back_extra_in_near": [
+        1,
+        6
+      ],
+      "original_near_rank": 140,
+      "front_one_swap_pool_size": 150,
+      "truth_front_one_swap_rank": 141,
+      "truth_front_one_swap_row": {
+        "front": [
+          3,
+          5,
+          7,
+          9,
+          18
+        ],
+        "front_index": 321584,
+        "remove_number": 4,
+        "add_number": 7,
+        "score": -27.632623,
+        "front_raw_log": -17.114491,
+        "tail_front_mask_bonus": 0.0,
+        "entity_front_pattern_bonus": 0.0,
+        "structure": {
+          "front_tail_digits": [
+            3,
+            5,
+            7,
+            8,
+            9
+          ],
+          "front_tail_len": 3,
+          "front_tail_mask": 936,
+          "combined_tail_group_count": 3,
+          "tail_bridge": 1,
+          "front_entity_run_len": 1,
+          "front_entity_group_count": 5,
+          "front_entity_pattern_id": 0,
+          "combined_entity_run_len": 3,
+          "combined_entity_group_count": 5,
+          "combined_entity_bridge": 1,
+          "combined_entity_has_run": true,
+          "simple_front_run_len": 1,
+          "simple_front_group_count": 5
+        },
+        "rank": 141
+      },
+      "back_singleton_modes": {
+        "pair_top3_log": {
+          "truth_singleton_ranks": [
+            6,
+            11
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              1,
+              5,
+              12,
+              7
+            ],
+            "5": [
+              1,
+              5,
+              12,
+              7,
+              8
+            ],
+            "6": [
+              1,
+              5,
+              12,
+              7,
+              8,
+              2
+            ],
+            "8": [
+              1,
+              5,
+              12,
+              7,
+              8,
+              2,
+              4,
+              6
+            ],
+            "12": [
+              1,
+              5,
+              12,
+              7,
+              8,
+              2,
+              4,
+              6,
+              9,
+              11,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 35
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                10
+              ],
+              "pair_index": 18,
+              "score_mode": "pair_top3_log",
+              "pair_alpha": 0.25,
+              "score": -8.766348,
+              "pair_log": -3.82515,
+              "rank": 35
+            }
+          }
+        },
+        "pair_max_log": {
+          "truth_singleton_ranks": [
+            10,
+            9
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              6,
+              1,
+              7,
+              5
+            ],
+            "5": [
+              6,
+              1,
+              7,
+              5,
+              12
+            ],
+            "6": [
+              6,
+              1,
+              7,
+              5,
+              12,
+              8
+            ],
+            "8": [
+              6,
+              1,
+              7,
+              5,
+              12,
+              8,
+              4,
+              9
+            ],
+            "12": [
+              6,
+              1,
+              7,
+              5,
+              12,
+              8,
+              4,
+              9,
+              10,
+              2,
+              11,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 44
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                10
+              ],
+              "pair_index": 18,
+              "score_mode": "pair_max_log",
+              "pair_alpha": 0.25,
+              "score": -8.606588,
+              "pair_log": -3.82515,
+              "rank": 44
+            }
+          }
+        },
+        "pair_mean_log": {
+          "truth_singleton_ranks": [
+            12,
+            9
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              12,
+              7,
+              11
+            ],
+            "5": [
+              5,
+              12,
+              7,
+              11,
+              8
+            ],
+            "6": [
+              5,
+              12,
+              7,
+              11,
+              8,
+              6
+            ],
+            "8": [
+              5,
+              12,
+              7,
+              11,
+              8,
+              6,
+              9,
+              4
+            ],
+            "12": [
+              5,
+              12,
+              7,
+              11,
+              8,
+              6,
+              9,
+              4,
+              10,
+              3,
+              1,
+              2
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 59
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                10
+              ],
+              "pair_index": 18,
+              "score_mode": "pair_mean_log",
+              "pair_alpha": 0.25,
+              "score": -12.285123,
+              "pair_log": -3.82515,
+              "rank": 59
+            }
+          }
+        },
+        "aux_singleton": {
+          "truth_singleton_ranks": [
+            5,
+            11
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              12,
+              1,
+              7
+            ],
+            "5": [
+              5,
+              12,
+              1,
+              7,
+              2
+            ],
+            "6": [
+              5,
+              12,
+              1,
+              7,
+              2,
+              8
+            ],
+            "8": [
+              5,
+              12,
+              1,
+              7,
+              2,
+              8,
+              11,
+              6
+            ],
+            "12": [
+              5,
+              12,
+              1,
+              7,
+              2,
+              8,
+              11,
+              6,
+              9,
+              4,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 41
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                10
+              ],
+              "pair_index": 18,
+              "score_mode": "aux_singleton",
+              "pair_alpha": 0.25,
+              "score": -1.382091,
+              "pair_log": -3.82515,
+              "rank": 41
+            }
+          }
+        },
+        "blend_top3_aux": {
+          "truth_singleton_ranks": [
+            6,
+            11
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              1,
+              12,
+              7
+            ],
+            "5": [
+              5,
+              1,
+              12,
+              7,
+              8
+            ],
+            "6": [
+              5,
+              1,
+              12,
+              7,
+              8,
+              2
+            ],
+            "8": [
+              5,
+              1,
+              12,
+              7,
+              8,
+              2,
+              11,
+              6
+            ],
+            "12": [
+              5,
+              1,
+              12,
+              7,
+              8,
+              2,
+              11,
+              6,
+              4,
+              9,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 45
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                10
+              ],
+              "pair_index": 18,
+              "score_mode": "blend_top3_aux",
+              "pair_alpha": 0.25,
+              "score": -9.192151,
+              "pair_log": -3.82515,
+              "rank": 45
+            }
+          }
+        },
+        "blend_max_aux": {
+          "truth_singleton_ranks": [
+            7,
+            11
+          ],
+          "top_numbers_by_level": {
+            "4": [
+              5,
+              1,
+              7,
+              12
+            ],
+            "5": [
+              5,
+              1,
+              7,
+              12,
+              8
+            ],
+            "6": [
+              5,
+              1,
+              7,
+              12,
+              8,
+              6
+            ],
+            "8": [
+              5,
+              1,
+              7,
+              12,
+              8,
+              6,
+              2,
+              11
+            ],
+            "12": [
+              5,
+              1,
+              7,
+              12,
+              8,
+              6,
+              2,
+              11,
+              9,
+              4,
+              10,
+              3
+            ]
+          },
+          "truth_pair_rank_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": 49
+          },
+          "truth_pair_detail_by_topk": {
+            "4": null,
+            "5": null,
+            "6": null,
+            "8": null,
+            "12": {
+              "pair": [
+                2,
+                10
+              ],
+              "pair_index": 18,
+              "score_mode": "blend_max_aux",
+              "pair_alpha": 0.25,
+              "score": -9.032391,
+              "pair_log": -3.82515,
+              "rank": 49
+            }
+          }
+        }
+      },
+      "combined_mode": "pair_mean_log",
+      "combined_rescue": {
+        "grid": {
+          "front5_back4": {
+            "included": false,
+            "ticket_count": 30,
+            "local_order_rank": null
+          },
+          "front5_back5": {
+            "included": false,
+            "ticket_count": 50,
+            "local_order_rank": null
+          },
+          "front5_back6": {
+            "included": false,
+            "ticket_count": 75,
+            "local_order_rank": null
+          },
+          "front5_back8": {
+            "included": false,
+            "ticket_count": 140,
+            "local_order_rank": null
+          },
+          "front5_back12": {
+            "included": false,
+            "ticket_count": 330,
+            "local_order_rank": null
+          },
+          "front10_back4": {
+            "included": false,
+            "ticket_count": 60,
+            "local_order_rank": null
+          },
+          "front10_back5": {
+            "included": false,
+            "ticket_count": 100,
+            "local_order_rank": null
+          },
+          "front10_back6": {
+            "included": false,
+            "ticket_count": 150,
+            "local_order_rank": null
+          },
+          "front10_back8": {
+            "included": false,
+            "ticket_count": 280,
+            "local_order_rank": null
+          },
+          "front10_back12": {
+            "included": false,
+            "ticket_count": 660,
+            "local_order_rank": null
+          },
+          "front20_back4": {
+            "included": false,
+            "ticket_count": 120,
+            "local_order_rank": null
+          },
+          "front20_back5": {
+            "included": false,
+            "ticket_count": 200,
+            "local_order_rank": null
+          },
+          "front20_back6": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front20_back8": {
+            "included": false,
+            "ticket_count": 560,
+            "local_order_rank": null
+          },
+          "front20_back12": {
+            "included": false,
+            "ticket_count": 1320,
+            "local_order_rank": null
+          },
+          "front50_back4": {
+            "included": false,
+            "ticket_count": 300,
+            "local_order_rank": null
+          },
+          "front50_back5": {
+            "included": false,
+            "ticket_count": 500,
+            "local_order_rank": null
+          },
+          "front50_back6": {
+            "included": false,
+            "ticket_count": 750,
+            "local_order_rank": null
+          },
+          "front50_back8": {
+            "included": false,
+            "ticket_count": 1400,
+            "local_order_rank": null
+          },
+          "front50_back12": {
+            "included": false,
+            "ticket_count": 3300,
+            "local_order_rank": null
+          },
+          "front100_back4": {
+            "included": false,
+            "ticket_count": 600,
+            "local_order_rank": null
+          },
+          "front100_back5": {
+            "included": false,
+            "ticket_count": 1000,
+            "local_order_rank": null
+          },
+          "front100_back6": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front100_back8": {
+            "included": false,
+            "ticket_count": 2800,
+            "local_order_rank": null
+          },
+          "front100_back12": {
+            "included": false,
+            "ticket_count": 6600,
+            "local_order_rank": null
+          },
+          "front150_back4": {
+            "included": false,
+            "ticket_count": 900,
+            "local_order_rank": null
+          },
+          "front150_back5": {
+            "included": false,
+            "ticket_count": 1500,
+            "local_order_rank": null
+          },
+          "front150_back6": {
+            "included": false,
+            "ticket_count": 2250,
+            "local_order_rank": null
+          },
+          "front150_back8": {
+            "included": false,
+            "ticket_count": 4200,
+            "local_order_rank": null
+          },
+          "front150_back12": {
+            "included": true,
+            "ticket_count": 9900,
+            "local_order_rank": 9299
+          }
+        },
+        "minimum_inclusion": {
+          "front_topm": 150,
+          "back_topk": 12,
+          "ticket_count": 9900,
+          "local_order_rank": 9299
+        }
+      }
+    }
+  ],
+  "back_singleton_rows": [
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 7,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.759437
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 8,
+      "truth_singleton_rank": 1,
+      "truth_singleton_score": -3.517498
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 7,
+      "truth_singleton_rank": 8,
+      "truth_singleton_score": -3.741628
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 8,
+      "truth_singleton_rank": 1,
+      "truth_singleton_score": -3.139899
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 7,
+      "truth_singleton_rank": 2,
+      "truth_singleton_score": -4.154428
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 8,
+      "truth_singleton_rank": 4,
+      "truth_singleton_score": -4.183635
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 7,
+      "truth_singleton_rank": 5,
+      "truth_singleton_score": 0.099398
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 8,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": 0.302082
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 7,
+      "truth_singleton_rank": 5,
+      "truth_singleton_score": -3.660038
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 8,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.215416
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 7,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.64223
+    },
+    {
+      "issue_id": "26002",
+      "draw_date": "2026-01-05",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 8,
+      "truth_singleton_rank": 2,
+      "truth_singleton_score": -2.837817
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.545739
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 4,
+      "truth_singleton_rank": 5,
+      "truth_singleton_score": -3.723179
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 2,
+      "truth_singleton_score": -3.147557
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 4,
+      "truth_singleton_rank": 4,
+      "truth_singleton_score": -3.383723
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 11,
+      "truth_singleton_score": -6.821229
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 4,
+      "truth_singleton_rank": 5,
+      "truth_singleton_score": -4.272549
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 1,
+      "truth_singleton_score": 0.393839
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 4,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -0.025284
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 2,
+      "truth_singleton_score": -3.1519
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 4,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.748462
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 1,
+      "truth_singleton_score": -2.753718
+    },
+    {
+      "issue_id": "26003",
+      "draw_date": "2026-01-07",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 4,
+      "truth_singleton_rank": 5,
+      "truth_singleton_score": -3.409007
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.54269
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 8,
+      "truth_singleton_score": -3.855943
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.390735
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 12,
+      "truth_singleton_score": -3.826331
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 1,
+      "truth_singleton_score": -4.134206
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -4.292344
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": 0.307679
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 7,
+      "truth_singleton_score": -0.17183
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.235011
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 7,
+      "truth_singleton_score": -4.027773
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.083056
+    },
+    {
+      "issue_id": "26004",
+      "draw_date": "2026-01-10",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 8,
+      "truth_singleton_score": -3.998161
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 6,
+      "truth_singleton_rank": 10,
+      "truth_singleton_score": -3.967609
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.798879
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 6,
+      "truth_singleton_rank": 10,
+      "truth_singleton_score": -3.800482
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 8,
+      "truth_singleton_score": -3.777069
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 6,
+      "truth_singleton_rank": 9,
+      "truth_singleton_score": -4.388
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 4,
+      "truth_singleton_score": -4.212138
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 6,
+      "truth_singleton_rank": 11,
+      "truth_singleton_score": -0.418576
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": 0.001948
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 6,
+      "truth_singleton_rank": 11,
+      "truth_singleton_score": -4.386185
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.796931
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 6,
+      "truth_singleton_rank": 11,
+      "truth_singleton_score": -4.219058
+    },
+    {
+      "issue_id": "26006",
+      "draw_date": "2026-01-14",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.775121
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.631712
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 9,
+      "truth_singleton_score": -3.918122
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 2,
+      "truth_singleton_score": -3.330709
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 12,
+      "truth_singleton_score": -3.858071
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 11,
+      "truth_singleton_score": -6.884244
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -4.280034
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": 0.166311
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 8,
+      "truth_singleton_score": -0.170056
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.465401
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 8,
+      "truth_singleton_score": -4.088177
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.164398
+    },
+    {
+      "issue_id": "26010",
+      "draw_date": "2026-01-24",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 9,
+      "truth_singleton_rank": 9,
+      "truth_singleton_score": -4.028127
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 3,
+      "truth_singleton_score": -3.746807
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 8,
+      "truth_singleton_score": -3.876676
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 4,
+      "truth_singleton_score": -3.644584
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.785735
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 1,
+      "truth_singleton_score": -4.123978
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 2,
+      "truth_singleton_score": -4.1394
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 2,
+      "truth_singleton_score": 0.232723
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": 0.076529
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 2,
+      "truth_singleton_score": -3.514083
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.800147
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 5,
+      "truth_singleton_rank": 2,
+      "truth_singleton_score": -3.411861
+    },
+    {
+      "issue_id": "26030",
+      "draw_date": "2026-03-23",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 12,
+      "truth_singleton_rank": 7,
+      "truth_singleton_score": -3.709206
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.835646
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "pair_top3_log",
+      "truth_back_number": 10,
+      "truth_singleton_rank": 11,
+      "truth_singleton_score": -3.974414
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 10,
+      "truth_singleton_score": -3.82515
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "pair_max_log",
+      "truth_back_number": 10,
+      "truth_singleton_rank": 9,
+      "truth_singleton_score": -3.82515
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 12,
+      "truth_singleton_score": -6.982429
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "pair_mean_log",
+      "truth_back_number": 10,
+      "truth_singleton_rank": 9,
+      "truth_singleton_score": -4.346406
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 5,
+      "truth_singleton_score": -0.040335
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "aux_singleton",
+      "truth_back_number": 10,
+      "truth_singleton_rank": 11,
+      "truth_singleton_score": -0.385468
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 6,
+      "truth_singleton_score": -3.875981
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "blend_top3_aux",
+      "truth_back_number": 10,
+      "truth_singleton_rank": 11,
+      "truth_singleton_score": -4.359882
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 2,
+      "truth_singleton_rank": 7,
+      "truth_singleton_score": -3.865485
+    },
+    {
+      "issue_id": "26033",
+      "draw_date": "2026-03-30",
+      "singleton_mode": "blend_max_aux",
+      "truth_back_number": 10,
+      "truth_singleton_rank": 11,
+      "truth_singleton_score": -4.210618
+    }
+  ]
+}
